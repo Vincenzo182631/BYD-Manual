@@ -1,0 +1,1076 @@
+Vehicle Data
+Specifications
+Dimensions
+Item
+
+Parameter
+
+Length (mm)
+
+4330
+
+Width (mm, excluding side mirrors)
+
+1830
+
+Height (mm)
+
+1675
+
+Wheelbase (mm)
+
+2620
+
+Front track (mm)
+
+1580
+
+Rear track (mm)
+
+1570
+
+Front overhang (mm)
+
+883
+
+Rear overhang (mm)
+
+827
+
+Approach angle (°)
+
+18
+
+Departure angle (°)
+
+23
+
+Vehicle mass
+Item
+
+Parameter
+
+Product Version
+
+A
+
+B
+
+Curb weight (kg)
+
+1510
+
+1620
+
+Front axle load (kg)
+
+930
+
+965
+
+Rear axle load (kg)
+
+580
+
+655
+
+Maximum allowable total
+mass (kg)
+
+2000
+
+2110
+
+Front axle load at maximum
+allowable total mass (kg)
+
+1030
+
+1080
+
+Rear axle load at maximum
+allowable total mass (kg)
+
+970
+
+1030
+
+Number of occupants
+(persons)
+
+236
+
+5
+
+Engine
+Item
+
+Parameter
+
+Model
+
+BYD472QA
+
+Type
+
+Four-stroke ignition
+
+Displacement (L)
+
+1.498
+
+Rated power (kW/rpm)
+
+72/6000
+
+Maximum net power (kW/rpm)
+
+72/6000
+
+Maximum torque (N•m/rpm)
+
+122/(4000-4500)
+
+Emission standard
+
+EU 6E
+
+High-voltage battery
+Item
+
+Parameter
+
+Product Version
+Type
+
+A
+
+B
+
+Lithium iron phosphate battery
+
+High-voltage battery rated
+capacity (Ah)
+
+41
+
+54
+
+Drive motor
+
+08
+
+Parameter
+
+Model
+
+TZ220XYE
+
+Type
+
+Permanent magnet synchronous motor
+
+Drive type
+
+Front-wheel drive
+
+Rated power/speed/torque (kW/rpm/N·m)
+
+60/4775/120
+
+Peak power/revolving speed/torque
+(kW/rpm/N•m)
+
+145/15000/300
+
+Vehicle power performance and economic efficiency
+Item
+Product Version
+
+Parameter
+A
+
+B
+
+Maximum design speed
+(km/h)
+
+180
+
+Maximum gradeability (%)
+
+30
+
+237
+
+TECHNICAL DATA
+
+Item
+
+Item
+
+Parameter
+
+Product Version
+
+A
+
+Fuel consumption (L/100km)
+
+B
+5.1 (WLTC)
+
+Wheels and tires
+Item
+
+Parameter
+
+Product Version
+
+A
+
+B
+
+Tire specification
+
+215/65 R16
+
+215/60 R17
+
+Tire pressure (kPa)
+
+250
+
+Wheel dynamic balance
+requirement (g)
+
+＜ 10
+
+Wheel alignment values (at curb weight)
+Item
+
+Parameter
+
+Front camber (°)
+
+-0.52±0.75
+
+Total front wheel toe-in (°)
+
+0.34±0.16
+
+Kingpin inclination angle (°)
+
+12.09±0.75
+
+Kingpin caster angle (°)
+
+4.69±0.75
+
+Rear camber (°)
+
+-1.37±0.75
+
+Total rear wheel toe-in (°)
+
+0.11±0.50
+
+Braking system
+Item
+
+Parameter
+
+Free stroke of brake pedal (mm)
+
+1-5
+
+Standard thickness of front brake disc (mm)
+
+26
+
+Minimum thickness of front brake disc (mm)
+
+24
+
+Standard thickness of rear brake disc (mm)
+
+10
+
+Minimum thickness of rear brake disc (mm)
+
+8
+
+Standard thickness of front friction plate
+(mm)
+
+10
+
+Minimum thickness of front friction plate
+(mm)
+
+2
+
+238
+
+Item
+
+Parameter
+
+Standard thickness of rear friction plate
+(mm)
+
+8.5
+
+Minimum thickness of rear friction plate
+(mm)
+
+2.5
+
+Seats
+Item
+
+Parameter
+
+Seatback angle set for front seats
+
+23°±1°
+
+Forward and backward moving spaces for
+front seats
+
+200 mm forward and 60 mm backward from
+designed position; slide rail inclination: 4.5°
+
+Normal service conditions of front
+seatbacks
+
+7.5° forward and 41° backward from the
+designed position
+
+Seatback angle set for rear seats
+
+27°±1°
+
+Forward and backward moving spaces for
+rear seats
+
+4.25° forward
+
+Normal service conditions of rear seatbacks
+
+27°±1°
+
+Recommended oil/fluid types and amount
+Parameter
+
+Engine oil type for BYD472QA
+
+SP 0W-20 or higher
+
+Engine oil amount for BYD472QA (L)
+
+08
+
+3.5 (with engine oil filter replacement)
+3.3 (without engine oil filter replacement)
+
+EHS special transmission gear oil type
+
+FUCHS-BluEV-EG-DHTF
+
+EHS special transmission gear oil amount
+(L)
+
+After replacement: 3.5
+
+Brake fluid type
+
+HZY6
+
+Brake fluid amount (mL)
+
+780±50
+
+Motor and motor controller coolant type
+
+Ethylene glycol aqueous solution
+
+Motor and motor controller coolant amount
+(L)
+
+4.7±0.5
+
+Engine coolant type
+
+Ethylene glycol aqueous solution
+
+After overhaul: 4.1
+
+239
+
+TECHNICAL DATA
+
+Item
+
+Item
+
+Parameter
+
+Engine coolant amount (L)
+
+7.0±0.5
+
+CAUTION
+●
+
+The recommended oil types have
+been tested and approved by
+BYD. Using other oil types may
+compromise vehicle performance,
+and could cause malfunctions or
+damage to components.
+
+⑦ On the sheet metal surface inside the
+left rear door sill
+⑧ On the sheet metal surface at the lower
+left corner of the front left door
+
+Other Information
+Vehicle Identification
+Vehicle Identification Number (VIN)
+
+Position of engraved VIN:
+
+Positions of attached VIN:
+
+VIN is engraved under the front
+passenger's seat.
+
+① Besides the lock ring of the front hood
+inner panel
+② On the left of the front windshield
+cross sill
+③ On the back of the rear motor
+
+After connecting the VDS, Vehicle
+Identification Number(VIN) can be found
+in the upper right corner of the screen
+for the corresponding model. For details,
+please refer to the VDS operation manual.
+
+④ On the front bumper beam
+
+Vehicle Nameplate
+⑤ On the inner panel of the trunk lid
+⑥ On the sheet metal surface of the left
+rear wheel envelope
+
+240
+
+The vehicle nameplate is located on the
+lower part of the right B-pillar.
+
+Model and Serial Number of Engine and
+Drive Motor
+
+The airbag warning label is printed on the
+right sun visor.
+
+① The engine model and serial number
+are affixed to the right of the hood latch
+on the inner panel of the hood.
+② The engine model and serial number
+are engraved on the intake side of the
+cylinder block joint surface.
+③ The drive motor model and serial
+number are engraved on the motor
+housing.
+④ The drive motor model and serial
+number are affixed to the left of the hood
+latch on the inner panel of the hood.
+
+08
+
+The child protection lock label is
+engraved on the metal sheet surface on
+the left/right rear door.
+
+A/C system and cooling fan sticker
+
+241
+
+TECHNICAL DATA
+
+Warning Labels
+
+The tire pressure label is attached below
+the left B-pillar lock ring.
+
+The charging warning label is attached on
+the inside of the charge port door.
+
+The gasoline indication label is attached
+on the inner side of the fuel door.
+Warnings on Strut Mechanisms
+Support mechanisms on this vehicle can
+be dangerous. Do not disassemble or
+service them yourself. Labels on these
+products are defined as follows:
+
+Label
+
+Definition
+Warning
+
+Pressurized cylinder
+
+Refer to owner's manual
+
+No open flame
+
+Not to be serviced by users
+Recycle separately
+(Note: Contact a BYD authorized dealer or
+service provider.)
+
+242
+
+Label
+
+Definition
+No shaking or cranking
+
+Transponder Mounting
+Position
+
+CAUTION
+●
+
+The transponder mounting position is
+located in the upper right of the front
+windshield.
+
+Do not overlap the sticker
+transponder with the glass frame
+or other objects.
+
+Declarations of Conformity
+08
+
+Declarations of Conformity
+
+The vehicle has different types of radio
+equipment. The manufacturers of the radio
+equipment declare that the RF Modules are
+in compliance with Directive 2014/53/EU.
+The full text of the EU declaration
+of conformity is available at https://cn–
+prod.byd.com/eu/eu–doc.
+Component Name
+
+Frequency
+
+Maximum Power
+
+Wireless charger module
+
+127±20 kHz
+
+50 W
+
+Tire pressure monitoring
+transmitter module
+
+434 MHz
+
+10 mW
+
+Interior detection antenna
+
+125 KHz
+
+10 W
+
+243
+
+TECHNICAL DATA
+
+Radio Frequency
+
+Component Name
+
+Frequency
+
+Maximum Power
+
+Electronic smart key
+
+434 MHz
+
+10 dBm
+
+ECALL 4G antenna
+
+824–960 MHz
+1.71–2.69 GHz
+
+23 dBm
+
+NFC device
+
+13.56 MHz
+
+2W
+
+Bluetooth antenna
+
+2.4–2.48 GHz
+
+9 dBm
+
+4G antenna
+
+Wi-Fi antenna
+
+824–960 MHz
+1.71–2.69 GHz
+2.412–2.472 GHz
+5.180–5.825 GHz
+
+23 dBm
+
+16 dBm
+
+Front mmWave radar
+
+76–77 GHz
+
+3.162 W
+
+Corner mmWave radar
+
+76–77 GHz
+
+1W
+
+Smart Key
+Uzbekistan
+Model: D1–92
+
+EU countries
+Model: D1–92
+
+Brazil
+Model: D1–92
+This equipment is not entitled to protection
+against harmful interference and does
+not cause interference to duly authorized
+systems.
+
+244
+
+Japan
+Model: D1–315
+
+Corner MmWave Radars
+
+EU countries
+Certificate ID: T.2023.12.0013
+
+EU R10
+Certificate ID: E24*10R06/02*6114*00
+
+Front MmWave Radars
+
+08
+
+EU countries
+
+TECHNICAL DATA
+
+Certificate ID: T.2023.12.0012
+
+EU R10
+Certificate ID: E24*10R06/02*6116*00
+
+245
+
+246
+
+Numerics
+
+D
+
+12 V Auxiliary Power..................... 199
+
+Data Collection and Processing..... 31
+Discharging Instructions*............... 92
+Door Bins....................................... 195
+Door Open Warning...................... 156
+Driver Monitoring Systems (DMS) 163
+Driving........................................... 113
+Driving Precautions...................... 121
+Driving Safety Precautions........... 103
+Driving Safety Systems................. 172
+
+A
+A/C System Maintenance.............. 219
+Acoustic Vehicle Alerting System
+(AVAS)............................................ 166
+Adaptive Cruise Control*.............. 130
+Adaptive Front Light (AFL)*............ 74
+Adjusting Side Mirrors.................... 71
+Adjusting the Steering Wheel
+Manually.......................................... 67
+Airbag Overview.............................. 14
+Anti-theft Alarm System................. 30
+Around View Monitor (AVM)*........ 166
+Auto Power On/Off*...................... 112
+Automatic Emergency Braking*... 144
+Automatic Vehicle Hold (AVH)...... 120
+Automatic Vehicle Washing.......... 210
+
+B
+Blind Spot Detection*................... 155
+Brake Fluid.................................... 218
+Break-in Period............................. 101
+BYD Assistant*............................... 182
+
+C
+Carrying Luggage.......................... 107
+Center Console Cubby.................. 196
+Charging Port Immobilizer System 96
+Charging Precautions..................... 85
+Charging Safety Warnings.............. 84
+Check Before Charging................... 88
+Child Protection Lock..................... 60
+Child Restraint System................... 21
+Coolant.......................................... 217
+Corrosion Prevention................... 208
+
+E
+Electronic Smart Key...................... 50
+Emergency Lane Keeping Assist
+(ELKA)*.......................................... 152
+Emergency Vehicle Locking with
+Mechanical Key............................... 58
+Engaging EPB Manually................ 117
+Engine Oil...................................... 216
+EPB Switch.................................... 117
+Eyeglass Case*.............................. 196
+
+F
+Fire Prevention............................. 110
+Front Collision Warning*.............. 141
+Front Cup Holder.......................... 197
+Front Interior Lights........................ 80
+Front Passenger Airbag Switch...... 77
+Fuel Selection............................... 104
+Fuel-Efficient Driving.................... 115
+Function Definition....................... 192
+Fuses.............................................. 222
+
+G
+Gear Shift Controls....................... 116
+General Charging Troubleshooting 87
+Gestures and Responses.............. 183
+Glove Box...................................... 196
+Grab Handles................................ 197
+
+247
+
+H
+
+O
+
+Hazard Warning Light Switch......... 78
+High-Voltage Battery...................... 98
+
+Opening and Closing the Hood.... 215
+Other Instrument Cluster Fault
+Prompts........................................... 48
+
+I
+If a Tire Goes Flat.......................... 230
+If Smart Key Battery Is Exhausted 226
+If the Engine Fails to Start While
+Driving........................................... 227
+If the Vehicle Needs Towing......... 228
+Indicators/Warning Lights.............. 39
+Indicators/Warning Lights
+Description...................................... 41
+Infotainment Touchscreen........... 180
+Installing Child Restraint Systems. 21
+Intelligent Cruise Control (ICC)*... 138
+Intelligent Speed Limit Control
+(ISLC)*............................................ 141
+Interior Cleaning........................... 211
+Interior Rearview Mirror................. 71
+Introduction of Dual-Mode System
+Working Mode................................. 26
+
+L
+Lane Departure Assist (LDA)*....... 150
+LCD Instrument Cluster.................. 38
+Light Switches................................. 72
+Locking/Unlocking with Mechanical
+Key................................................... 54
+Low-Voltage Battery..................... 100
+
+M
+Maintenance Cycle and Items...... 204
+Maintenance Plan......................... 204
+Maintenance Schedule Requirements
+....................................................... 204
+Manual Vehicle Washing............... 209
+My Car*.......................................... 184
+
+248
+
+P
+Paint Maintenance Tips................ 208
+Parking Assist System................... 169
+PIN to Drive*.................................... 31
+Power Window Switches................ 75
+
+R
+Rear Collision Warning*................ 158
+Rear Cross Traffic Alert (RCTA)*.... 160
+Rear Cross Traffic Braking (RCTB)*....
+161
+Refueling....................................... 104
+Regular Maintenance.................... 207
+Replacing Wiper Blades.................. 70
+Risk of Carbon Monoxide (CO)
+Poisoning...................................... 108
+
+S
+Saving Fuel and Extending Vehicle
+Service Life.................................... 105
+SD Card Slot.................................. 198
+Seat Belt Overview......................... 12
+Seat Precautions............................. 61
+Seatback Pockets.......................... 196
+Self-Maintenance.......................... 212
+Smart Access and Start System...... 59
+Smart Charging............................... 91
+Snow Chains................................. 123
+Starting the Vehicle....................... 111
+Steering Assist Mode Settings........ 68
+Steering Wheel Switches................ 65
+Suggestions for Vehicle Use......... 103
+Sun Visor....................................... 197
+
+T
+Target SOC Setting.......................... 95
+Tire Pressure Monitoring.............. 164
+Tires............................................... 220
+Traffic Sign Recognition (TSR)...... 148
+Transponder Mounting................. 243
+
+U
+USB Ports...................................... 198
+Using AC Charging Piles*................ 90
+Using Mode 2 Charging Cable*....... 88
+Using Seat Belts.............................. 12
+
+V
+Vehicle Cleaning........................... 209
+Vehicle Identification Number (VIN)
+....................................................... 240
+Vehicle Servicing........................... 207
+Vehicle Storage Precautions......... 214
+
+W
+Wading into Water........................ 108
+Warning Labels............................. 241
+Window Control Switch on Passenger
+Side.................................................. 77
+Windshield Washer....................... 218
+Windshield Wipers and Washer...... 68
+Wiper Blades................................. 219
+Wireless Phone Charger*.............. 199
+
+249
+
+250
+
+Abbreviations
+Abbreviations
+Termin
+ology
+
+Full Name
+
+Termin
+ology
+
+Full Name
+
+EDR
+
+Event Data Recorder
+
+EPB
+
+Electronic Parking Brake
+
+AVH
+
+Auto Vehicle Hold
+
+ECU
+
+Electronic Control Unit
+
+ISOFIX
+
+International Standards
+Organization Fix
+
+HEV
+
+Hybrid Electric Vehicles
+
+Electric Vehicle
+
+NORM
+AL
+
+Normal
+
+SPORT Sport
+
+ECO
+
+Ecology, Conservation,
+Optimization
+
+MAX
+
+Maximum
+
+E-Call
+
+Emergency Call
+
+SOC
+
+State of Charge
+
+ACC
+
+Adaptive Cruise Control
+
+FCW
+
+Forward Collision Warning
+
+TSR
+
+Traffic Sign Recognition
+
+ELKA
+
+Emergent Lane Keeping Assist
+
+LDP
+
+Lane Departure Prevention
+
+LDW
+
+Lane Departure Warning
+
+LDA
+
+Lane Departure Assist
+
+RCTB
+
+Rear Cross Traffic Braking
+
+DOW
+
+Door Open Warning
+
+BSD
+
+Blind Spot Detection
+
+DMS
+
+Driver Monitoring System
+
+TPMS
+
+Tire Pressure Monitoring System
+
+AVM
+
+Around View Monitor
+
+AVAS
+
+Acoustic Vehicle Alerting System
+
+TCS
+
+Traction Control System
+
+MCB
+
+Multi-Collision Brake
+
+ABS
+
+Antilock Braking System
+
+ESC
+
+Electronic Stability Controller
+
+VDC
+
+Vehicle Dynamics Control
+
+HHC
+
+Hill Hold Control
+
+MIN
+
+Minimum
+
+HBA
+
+Hydraulic Brake Assist
+
+HDC
+
+Hill Descent Control
+
+CDP
+
+Controlled Deceleration for
+Parking Brake
+
+CST
+
+Comfort Parking
+
+VIN
+
+Vehicle Identification Number
+
+EV
+
+251
+
+252
+
+Edition date: 11.2025
+
+EN_V0
+
+

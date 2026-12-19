@@ -1,0 +1,3162 @@
+Doors and Keys
+Keys
+The vehicle is equipped with
+keys, including electronic smart key,
+mechanical key (installed in the
+electronic smart key), bluetooth digital
+key* and NFC key*.
+
+WARNING
+●
+
+●
+
+Electronic Smart Key
+Press the front door microswitch, while
+carrying the smart key, to unlock or lock
+all doors, or press smart key buttons to
+lock/unlock doors, unlock the trunk, or
+start the vehicle remotely.
+
+If swallowed or placed inside any
+part of the body, a lithium button
+battery can cause severe or fatal
+injuries in two hours or less.
+Medical attention should be
+sought immediately if it is
+suspected the button battery has
+been swallowed or placed inside
+any part of the body.
+CAUTION
+
+●
+
+① Indicator
+
+The smart key is an
+electronic component. Observe
+the following instructions to
+prevent damage to the key:
+●
+
+② Lock button
+③ Unlock button
+●
+
+④ Trunk release button
+⑤ Start/Stop button
+
+●
+
+⑥ Mechanical Key
+●
+
+●
+
+●
+
+WARNING
+●
+
+50
+
+The button (coin) battery in the
+smart key is hazardous and both
+new and used batteries are to be
+kept away from children at all
+times.
+
+●
+
+●
+
+Do not expose the smart key to
+high temperatures, such as on
+the dashboard.
+Do not disassemble the smart
+key.
+Do not let the smart key hit
+other objects or fall down.
+Do not immerse the key in water
+or clean it in the ultrasonic
+scrubber.
+Do not place smart keys
+with devices that emit
+electromagnetic waves, such as
+the mobile phone.
+Do not attach to the smart
+key any objects (such as a
+metal seal) capable of cutting off
+electromagnetic wave signals.
+You can register a spare key for
+the same vehicle. In this case,
+contact a BYD authorized dealer
+or service provider immediately.
+
+If the electronic smart key cannot
+operate the door within the
+
+CAUTION
+
+CAUTION
+normal distance, or the key
+indicator light is dim or off:
+●
+
+●
+
+●
+
+●
+
+●
+
+Check for nearby radio stations
+or airport radio transmitters
+that interfere with the normal
+operation of electronic smart
+keys.
+
+●
+
+The smart key battery may be
+exhausted. Check the battery
+inside the electronic smart key.
+It is recommended to contact a
+BYD authorized dealer or service
+provider for battery change.
+
+●
+
+If the smart key is lost or fails,
+it is recommended to contact a
+BYD authorized dealer or service
+provider as soon as possible to
+reduce the risk of vehicle theft or
+accidents.
+Do not change the transmission
+frequency arbitrarily, increase the
+transmission power (including
+additional transmission frequency
+amplifier), or arbitrarily connect
+the external detection antenna
+or switch other transmitting
+detection antennas.
+The use of the smart key must
+not cause harmful interference
+to legal radio communication
+services. Once interference is
+found, stop using the key
+immediately and take measures to
+eliminate the interference before
+continuing to use.
+The use of micropower
+radio equipment must endure
+the interference of various
+radio services or the
+radiation interference of
+industrial, scientific, and medical
+equipment.
+
+●
+
+Do not use it near aircraft or
+airports.
+People implanted with
+pacemakers or defibrillators
+should stay away from the
+detection antennas of intelligent
+entry and start systems, as
+electromagnetic waves can affect
+the normal use of such devices.
+
+03
+
+In addition to people
+implanted with pacemakers
+or defibrillators, those who
+use other electronic medical
+devices should also consult the
+manufacturer on the use of
+such devices under the influence
+of electromagnetic waves.
+Electromagnetic waves may bring
+unknown consequences to the
+use of such medical devices.
+
+CONTROLLER OPERATION
+
+●
+
+●
+
+When leaving the vehicle, always
+carry your key and lock the
+vehicle. Never leave anyone
+(especially children) alone in the
+vehicle.
+
+Mechanical Key
+Use the mechanical key (inside the smart
+key) to lock or unlock the driver's door.
+Insert the mechanical key back into the
+smart key when it is not in use.
+●
+
+Press the "PUSH" button ① on
+the smart key, and take out the
+mechanical key in the direction
+indicated by ②.
+
+51
+
+●
+
+●
+
+●
+
+To put the mechanical key back, press
+the PUSH button and then insert the
+mechanical key.
+
+The specific functions supported
+by the key are subject to the
+vehicle configuration. The Bluetooth
+key operates through a Bluetooth
+connection and sends control
+commands to the vehicle, without
+relying on mobile network status.
+When you unbind the vehicle or cancel
+the cloud service, your Bluetooth key
+will be deleted.
+CAUTION
+●
+
+Bluetooth Digital Key*
+Mobile Phone Bluetooth Digital Key*
+The BYD Bluetooth digital key allows
+you to control the vehicle via a shortrange Bluetooth connection between the
+smartphone and the vehicle, including
+functions such as unlocking and locking
+the car doors.
+●
+
+●
+
+You can download and install the
+latest BYD App in the app market. The
+function of Bluetooth digital key can be
+found in the app.
+If you are using a vehicle equipped
+with the Bluetooth digital key function,
+follow these steps to set up the key
+near the vehicle:
+
+●
+
+●
+
+●
+
+1. Open the BYD app.
+2. Switch on the Bluetooth of your
+phone.
+
+●
+
+3. Select the corresponding vehicle.
+4. Tap the "Bluetooth Key Setup"
+button on the vehicle page to
+activate the Bluetooth key.
+●
+
+Turn on the Bluetooth on your phone,
+approach the vehicle, and open the
+BYD App for automatic Bluetooth
+digital key connection. You can also
+connect it manually. The key is
+effective after Bluetooth is connected.
+
+52
+
+●
+
+Before activating the Bluetooth
+key, ensure that the vehicle
+network signal is good. If the
+activation fails, try to move the
+vehicle to a place with good
+network and activate the key
+again in the application.
+After the vehicle is unlocked with
+a Bluetooth digital key, the doors
+may lock automatically if there is
+no operation in a short time.
+When the Bluetooth key
+connection or operation fails for
+many times, you can turn the
+Bluetooth off and then on, or
+restart the application.
+Limited by the vehicle
+environment and mobile phone
+performance, the effective
+distance of the key will be reduced
+in case of dense vehicles.
+The Bluetooth digital key requires
+your smartphone's Bluetooth and
+location services to be turned
+on. If you encounter any issues,
+please contact a BYD authorized
+dealer or service provider.
+The operating system versions
+supported by the mobile
+Bluetooth car key are iOS 16
+and above, and Android 6.0 and
+above.
+
+NFC Digital Key*
+●
+
+●
+
+●
+
+The NFC digital key is a digital
+key solution provided by BYD. You
+can register smartphones or wearable
+devices as vehicle keys to unlock, lock,
+and start the vehicle.
+Before activating the NFC digital key,
+ensure that:
+●
+
+●
+
+Your vehicle supports NFC digital key.
+
+●
+
+Using the NFC digital key
+Ensure the NFC function is enabled on
+your device before using the NFC digital
+key. Here is how to use:
+●
+
+Your smartphone or wearable device
+supports BYD NFC digital key (consult
+a BYD authorized dealer or service
+provider for supported devices).
+
+Activating the NFC digital key on
+smartphones
+
+●
+
+Via the BYD app:
+●
+
+Download BYD App from the App
+Store, then register and log in.
+Navigate to Digital Key and follow
+the instructions to activate the key.
+
+Activating the NFC digital key on
+wearable devices
+Supported wearable devices include
+Apple Watch (consult a BYD authorized
+dealer or service provider for other
+supported devices), and there are two
+ways of activation:
+●
+
+Carry a mobile phone or wearable
+device with a valid NFC digital key,
+put its NFC antenna area close to NFC
+sensor area on the driver's side mirror,
+and unlock or lock the vehicle. Consult
+the manufacturers for details of the
+NFC antenna area.
+CAUTION
+
+When activating the NFC digital key on
+smartphones, ensure the vehicle is in a
+safe gear. Follow the instructions bellow
+to activate:
+●
+
+Synchronize the key from iPhone to
+Apple Watch:
+●
+
+After successful key activation on
+iPhone, the device prompts to add
+the NFC digital key to a paired Apple
+Watch which is nearby and unlocked.
+Follow the prompts to complete
+activation.
+
+If the iPhone NFC key is active but
+not synced to Apple Watch, open the
+Watch app on iPhone, select Wallet,
+find the key, and tap Add to activate
+the key following the instructions.
+
+After authorizing vehicle start with
+the NFC digital key, start the
+vehicle promptly, If the vehicle
+is not started in time, place the
+mobile phone or wearable device
+close to NFC sensor area on the
+driver's side mirror again to obtain
+the permission.
+
+Removing the NFC digital key
+You can remove the NFC digital key in any
+of the two ways:
+●
+
+Via the BYD app:
+●
+
+●
+
+Open the BYD app and navigate to
+the digital key management screen,
+select the key to remove, and enter
+the password to remove it.
+
+Via the Wallet app:
+●
+
+Open the Wallet app on the phone,
+select the digital key, and remove it
+following the instructions.
+
+53
+
+03
+CONTROLLER OPERATION
+
+●
+
+You have registered BYD Cloud
+Service for the vehicle.
+
+Via the Watch app:
+
+Locking/Unlocking Doors
+Locking/Unlocking with Mechanical
+Key
+Insert the key into the lock hole, turn and
+remove the key, return the door handle to
+the initial position and pull the handle to
+open the door.
+●
+
+●
+
+Unlock the driver's door: Turn the key
+clockwise.
+
+WARNING
+
+Lock the driver's door: Turn the key
+counterclockwise.
+
+●
+
+●
+
+Do not allow children to play with
+the door handle, so as to avoid
+door opening while driving.
+If there are children in the vehicle,
+make sure to enable the child
+protection lock function.
+CAUTION
+
+●
+
+CAUTION
+●
+
+●
+
+After removing the mechanical
+key, pull the driver's door handle
+to open the door.
+
+Opening with Interior Door Handle
+●
+
+●
+
+When the vehicle is unlocked, pull the
+handle once to open the door from
+inside the vehicle.
+
+Using mechanical connections,
+the interior door handles remain
+can open the doors even when the
+vehicle is powered off.
+As this vehicle is equipped with a
+mechanical child protection lock,
+the rear doors can only be opened
+with the interior door handle
+when the child protection lock is
+disabled.
+
+Locking/Unlocking with Smart Key
+●
+
+When the vehicle is locked, pull the
+handle twice to open the door from
+inside the vehicle.
+●
+
+The wireless remote control is used
+to unlock or lock all doors at a close
+distance, and complete additional
+functions.
+When you enter the active area while
+carrying a registered smart key, press
+the button on the smart key slowly and
+firmly to lock or unlock all doors.
+
+Locking:
+
+54
+
+●
+
+When all the doors, the trunk, and the
+hood are closed, press the lock button
+to lock all the doors. Check whether all
+doors are securely locked.
+●
+
+If the ignition is switched off, the
+side mirrors fold in* (when side
+mirror auto fold* is enabled on
+the infotainment system) with turn
+signals flashing once.
+
+vehicle automatically unlocks and the
+turn signals will flash twice.
+Finding the Vehicle with Smart Key
+●
+
+●
+
+With the anti-theft alarm system
+armed, pressing the lock button
+sounds a long beep and makes turn
+signals flash 15 times. Use this function
+to locate the vehicle when it cannot be
+found.
+
+Raising/Lowering Windows with Smart
+Key*
+●
+
+●
+
+●
+
+If the ignition is switched on, the
+side mirrors will not fold, the turn
+signals will not flash, and the alarm
+will sound once.
+If any door, the hood or the trunk is
+not closed, the side mirrors do not
+fold, the turn signals do not flash and
+the alarm sounds once.
+
+Unlocking:
+●
+
+●
+
+●
+
+Press the unlock button to unlock all
+the doors at the same time. The turn
+signals flash twice.
+When you unlock all the doors with the
+smart key, even if no door is opened,
+the interior lights may stay on for 15
+seconds and then go out.
+If the anti-theft alarm system is armed,
+open any door within 30 seconds
+after unlocking with the smart key.
+Otherwise, all the doors will lock
+automatically.
+
+Lockout prevention function
+●
+
+If the key is in the vehicle when
+the doors are closed and locked, the
+
+When the ignition is switched off:
+●
+
+●
+
+●
+
+Press and hold the lock button on the
+smart key to raise the four windows.
+Press and hold the unlock button
+on the smart key to lower the four
+windows.
+
+To enable or disable key window
+locking and closing/unlocking and
+opening functions, go to the
+infotainment touchscreen →
+→
+Locks → Windows (configurations of
+the actual vehicle prevail).
+WARNING
+●
+
+When using the remote control
+function to raise windows, pay
+attention to the safety of
+occupants in the vehicle, and use
+this function only after making
+sure the windows are clear from
+pinching anyone.
+
+Locking/Unlocking with Microswitch
+Locking
+
+55
+
+03
+CONTROLLER OPERATION
+
+When the vehicle is in car search
+mode, press the lock button again.
+The vehicle enters the next car search
+mode.
+
+●
+
+●
+
+When the ignition is switched off and
+all doors are closed but not locked,
+press the microswitch on the front
+door handle while carrying the smart
+key. All doors will be locked and turn
+signals flash once.
+If a door, the hood or the trunk is
+not closed, pressing the microswitch
+will still lock the closed doors, but the
+horn will only sound once, and the turn
+signals will not flash.
+
+Raising/Lowering Windows with
+Microswitch
+●
+
+●
+
+With the ignition off, press and
+hold the microswitch while carrying
+the smart key to roll up or down
+all windows (By default, lifting the
+window function is activated and
+lowering the window function is
+disabled).
+To enable or disable microswitch
+window locking and closing/unlocking
+and opening functions, go to the
+→
+infotainment touchscreen →
+Locks → Windows.
+
+Locking/Unlocking with NFC Key*
+Locking doors
+●
+
+Unlocking
+●
+
+●
+
+●
+
+When doors are locked, press the
+microswitch on the front door handle
+while carrying the smart key close to
+the activated area. All doors unlock
+and turn signals flash twice.
+If the anti-theft alarm system is armed,
+open a door within 30 seconds after
+the unlocking. Otherwise, all the doors
+will relock automatically.
+Pressing the microswitch does not
+work if:
+●
+
+●
+
+●
+
+When doors are closed but unlocked,
+hold the NFC key close to the
+designated area on the driver's side
+mirror. All doors can then be locked at
+the same time. The turn signals flash
+once when the vehicle is powered off.
+
+This is performed while a door is
+being opened or closed.
+The smart key is left in the vehicle.
+
+Unlocking doors
+●
+
+If the smart key is too close to an
+exterior door handle or window, it may
+not be possible to activate the entry
+function.
+●
+
+56
+
+When doors are locked, hold the NFC
+key close to the designated area on the
+driver's side mirror. Then all doors can
+be unlocked at the same time. The turn
+signals flash twice.
+Putting the effective NFC key close to
+designated area on the driver's side
+mirror does not work if:
+
+●
+
+●
+
+This is performed while the door is
+opened or closed.
+
+To use the NFC digital key* on the
+phone, enable the NFC function of the
+phone and hold the top back part of
+the phone close to the designated area
+on the driver's side mirror.
+CAUTION
+●
+
+●
+
+The NFC digital key may not work
+on some phones when they are
+turned off.
+
+Unlocking the Trunk with Microswitch
+●
+
+●
+
+REMINDER
+●
+
+●
+
+If the anti-theft alarm system is
+armed, open a door within 30
+seconds after the unlocking with
+the NFC key, or all doors will
+relock automatically.
+Unlocking with the NFC key allows
+starting the vehicle without a
+key in a stipulated period, while
+this will be disabled after a valid
+locking operation.
+
+Unlocking the Trunk
+
+When the anti-theft alarm system is
+disarmed, press the rear microswitch
+to open the trunk.
+WARNING
+●
+
+In order to prevent serious
+injury, make sure to observe the
+following precautions:
+●
+
+●
+
+●
+
+Unlocking the trunk with smart key
+●
+
+Double-press the trunk release button
+on the smart key. The turn signals then
+flash twice.
+
+●
+
+●
+
+●
+
+Make sure to alert people nearby
+of the lid motion.
+Make sure fingers or other
+objects are clear from the lid
+area when it is closing.
+Make sure the surrounding area
+is safe when opening or closing
+the trunk.
+Make sure the trunk is properly
+closed when the vehicle is in
+motion.
+Be mindful of windy conditions
+when opening or closing the
+trunk.
+The lid may start closing
+before fully opening. Opening
+or closing the trunk on slopes
+is more difficult than on level
+ground. Be mindful of the
+
+57
+
+03
+CONTROLLER OPERATION
+
+Avoid using the NFC digital key of
+your phone for extended periods
+or frequently when it is out of
+battery or turned off.
+
+With the ignition off and the antitheft alarm system armed, approach
+and press the rear microswitch while
+carrying a valid key to unlock the
+trunk.
+
+WARNING
+possibility of the lid to move
+on its own in such conditions.
+Before loading or unloading the
+trunk, make sure the lid is fully
+open and secure.
+
+●
+
+Locking/unlocking all doors
+concurrently
+●
+
+Emergency Trunk Releasing from the
+Inside
+There is an emergency unlocking cover
+just above the trunk lock. Open the cover
+and pull the emergency unlocking rope or
+lever to open the trunk in an emergency.
+
+Press the START/STOP button to switch
+the ignition off. All doors unlock
+automatically.
+
+●
+
+When the vehicle is not in anti-theft
+mode, the backlight of the central
+locking button turns on if the vehicle
+is locked and turns off if the vehicle is
+unlocked.
+Pressing the central lock button locks
+all doors so that any attempt to open
+any door from the outside fails. At this
+time, pull the interior handle to unlock
+a door and pull a second time to open
+it.
+REMINDER
+●
+
+REMINDER
+●
+
+When the vehicle is powered off,
+the trunk lid can be unlocked from
+the inside in case of emergency.
+
+All doors unlock automatically
+when the vehicle suffers a strong
+impact, depending on the impact
+intensity and accident type.
+
+Emergency Vehicle Locking with
+Mechanical Key
+When the central locking system or the
+smart key fails, use the mechanical key
+for emergency locking or unlocking.
+Locking
+
+Locking/Unlocking with Central
+Locking
+
+1. Remove the mechanical key from the
+smart key.
+
+Locking or unlocking with central
+locking
+
+2. Open all doors other than the driver's
+door and move down the slider with
+the mechanical key as shown. You can
+then lock the doors by closing the
+them.
+
+See P77 in "Driver's Door Switches" in
+this chapter.
+Locking or unlocking doors
+automatically
+●
+
+All doors automatically lock at vehicle
+speeds above 8 km/h.
+
+58
+
+Start-up
+With the smart key inside, press the brake
+pedal and the START/STOP button to start
+the vehicle (see P111).
+Antenna positions
+① Interior antenna
+② Exterior antenna
+3. After locking the three doors, open the
+driver's door.
+
+03
+
+Unlocking
+1. Remove the mechanical key from the
+smart key.
+2. Insert the mechanical key into the
+keyhole, turn it clockwise as far as it
+can go, return it to the initial position
+and pull it out.
+3. Pull the interior handle twice to unlock
+the three other doors.
+REMINDER
+●
+
+Prevent excessive force from
+distorting or breaking the key
+during the operation.
+
+Active area
+The smart access and start functions take
+effect only when the registered smart key
+is within the active area.
+① Active area of the access function:
+about one meter from the front door
+handle and the exterior trunk switch.
+② Active area of the start function: inside
+the cabin.
+If another smart key is near this vehicle's
+smart key, unlocking may take longer
+than usual, which is normal.
+
+Smart Access and Start
+System
+Use the smart key to unlock or lock the
+vehicle doors and start the vehicle.
+Access
+Use the smart key to unlock or lock the
+vehicle doors (see P54).
+
+59
+
+CONTROLLER OPERATION
+
+4. Insert the mechanical key into the
+keyhole, turn it counterclockwise as
+far as it can go, return it to the initial
+position and pull it out (see Locking/
+Unlocking with Mechanical Key in this
+Chapter).
+
+REMINDER
+
+●
+
+In the following situation, smart
+access and start system may not
+work normally:
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+There is a strong electromagnetic
+field nearby, such as TV towers,
+power stations, and broadcasting
+stations.
+●
+
+The smart key is being
+carried along with a two-way
+radio, mobile phone or other
+communication devices.
+The smart key is in contact with or
+covered by a metal object.
+
+●
+
+The door handle is operated too
+quickly.
+The smart key is too close to the
+handle.
+
+●
+
+Another wireless remote control
+function is being used nearby.
+When the smart key battery runs
+out.
+
+●
+
+●
+
+●
+
+The smart key is close to highvoltage equipment or equipment
+that produces noise.
+The smart key is being carried
+along with another smart key or
+radio-wave-emitting device.
+Even within the active area, the
+smart key may not work properly
+in certain locations, for example,
+on the dashboard, in the glove
+box, or on the floor.
+
+If the smart access system is not
+working properly and it is impossible
+to enter the vehicle, use the
+mechanical key in the smart key to
+lock/unlock the driver's door, or lock/
+unlock all doors with the wireless
+remote control function.
+
+60
+
+Smart key failure. If the smart
+key warning light comes on and
+a message ("Low key battery,
+please replace the battery soon") is
+displayed on the instrument cluster,
+the battery of the key may be
+exhausted.
+The vehicle has been started
+repeatedly in a short time. Wait for 10
+seconds before starting the vehicle
+again.
+
+If the smart access and start system
+cannot work properly due to system
+failures, bring all smart keys to a BYD
+authorized dealer or service provider
+for repair.
+
+Saving battery power
+
+●
+
+●
+
+Pressing the START/STOP button may
+not enable the start function due to:
+
+The smart key communicates with the
+vehicle even when the vehicle is not
+running. Therefore, do not leave the
+smart key in the vehicle or within two
+meters from the vehicle.
+Receiving strong electromagnetic
+waves for a long time drains the
+battery of the smart key quickly. The
+smart key must be kept at least one
+meter away from electrical equipment
+that generates a magnetic field, such
+as the following devices:
+●
+
+Television
+
+●
+
+Personal computer
+
+●
+
+Phone charger
+
+●
+
+Electroliers
+
+●
+
+Fluorescent desk lamp
+
+Child Protection Lock
+Child protection locks are designed to
+prevent children in rear seats from
+accidentally opening rear doors. Such
+
+locks are provided on the sides of the left
+and right rear doors.
+
+●
+
+① Locking
+② Unlocking
+The door cannot be opened from inside
+the vehicle while the latch is locked. Use
+the exterior door handle to open this
+door.
+
+●
+
+●
+
+●
+
+While driving, the most effective
+safeguard is to keep the seatback
+upright, always rest well on the
+seatback, and adjust the seat belt to
+the right position.
+Do not fold or unfold the rear seats
+when the vehicle is in motion.
+Secure your luggage appropriately to
+prevent it from skidding or moving.
+Luggage in the vehicle should not be
+higher than seatbacks.
+
+WARNING
+●
+
+WARNING
+●
+
+●
+
+Before driving, especially when
+a child is in the vehicle, ensure
+that the doors are closed and the
+child protection lock function is
+enabled.
+Proper use of seat belts and
+the child protection lock helps
+prevent the driver and passengers
+from being thrown out of the
+vehicle in the event of an
+accident, and prevent the doors
+from being opened accidentally.
+
+●
+
+●
+
+Seats
+Seat Precautions
+●
+
+Adjust the driver's seat so that the
+pedals, steering wheel, and dashboard
+controls are within the driver's easy
+control.
+
+●
+
+●
+
+Sitting on a folded seatback,
+in the trunk, or on the cargo
+is prohibited. Improper seating
+position or improperly fastened
+seat belts can result in personal
+injuries in case of emergency
+braking or a collision.
+Do not place any items under
+the seats. The driver may lose
+control of the vehicle because
+items placed there affect the seat
+locking mechanism, causing the
+seat to move suddenly.
+When adjusting the seat, ensure
+sufficient space around the seat
+and in the rear seating area
+for children, passengers, or pets.
+Avoid squeezing or trapping
+children, occupants, or pets in the
+rear seat area.
+Maintain a safe distance from
+surrounding occupants' foot areas
+when adjusting the seat to avoid
+compression or entrapment.
+When adjusting the seat, do not
+place your hand under the seat or
+
+61
+
+03
+CONTROLLER OPERATION
+
+The head support can only protect
+your head when it is in the proper
+position. Remember to adjust it to the
+proper position if it has been moved.
+
+WARNING
+
+① Seat position adjustment switch
+●
+
+near its operating parts to prevent
+being crushed.
+●
+
+●
+
+●
+
+●
+
+●
+
+After adjusting the seatback, lean
+back to confirm the seatback
+is locked. Seatbacks that are
+not fully locked can cause
+personal injuries in an accident or
+emergency braking.
+Do not put the seatback down
+while driving or riding in the
+vehicle. This makes the shoulder
+strap of the seat belt not properly
+attached to the body. As a result,
+occupants in the vehicle could hit
+the strap in an accident, causing
+injuries to the neck or other parts;
+or they may slip out of the waist
+belt, resulting in other serious
+injuries.
+
+●
+
+●
+
+Do not adjust the driver's seat
+while the vehicle is in motion, as
+unpredictable seat movement can
+cause the loss of vehicle control.
+
+Toggle the upper end of the seatback
+angle adjustment switch to adjust the
+seatback angle.
+CAUTION
+●
+
+Do not drive the vehicle until
+occupants are seated properly.
+Do not allow children to adjust the
+seat without adult supervision to
+avoid any injury.
+
+Adjust the seat position before
+fastening seat belts.
+
+Adjusting Front Seats
+Adjusting Front Seat with Power*
+Power front seat adjustments allow
+you to adjust seatback recline, cushion
+height, and seatback angle. Choose the
+following adjustments according to the
+actual configuration of your vehicle.
+
+62
+
+Move the rear end of the switch up or
+down to adjust cushion height.
+
+② Seatback angle adjustment switch
+
+●
+
+CAUTION
+●
+
+Move the seat position adjustment
+switch back or forth to slide the seat
+backward or forward.
+
+Releasing the switch stops the
+seat in this position. Do not
+place anything under the seat as
+this may prevent the seat from
+operating.
+Do not move the front seats too
+far forward to avoid contact with
+the roof or sun visor.
+
+Adjusting Front Seats Manually*
+Manual front seat adjustment include
+seat position adjustment, seat height
+adjustment, and seatback angle
+adjustment. Choose the following
+methods according to the actual
+configuration of your vehicle.
+Seat position adjustment lever
+●
+
+To move forward or backward, hold
+the middle of the adjustment lever to
+
+pull it up, slide the seat to the desired
+position, and release.
+●
+
+After adjusting the seat, always check
+that it is securely locked into place
+(i.e., a locking sound is heard) by
+attempting to push it forward and
+backward.
+
+Seat Heating*
+●
+
+●
+
+●
+
+Pull up the height adjustment
+handle to adjust the seat to a
+comfortable height as needed. (Note:
+The passenger seat does not have the
+height adjustment mechanism.)
+Pulling up means raising and pressing
+down means lowering.
+
+Heating adjustment
+●
+
+Seat heating: On the infotainment
+touchscreen, tap the seat heating icon
+to control the heating level.
+
+Folding Rear Seats
+●
+
+Flipping and lowering the seatback
+●
+
+●
+
+Pull the cord to straighten the
+seatback.
+Push the seatback forward/backward
+to fold it. You can fold the seatback
+forward until the back touches the
+cushion, or you can fold it backward
+until reaching the locking position
+(with a locking click).
+
+Seatback adjustment handle
+●
+
+Pull up the adjustment handle, and
+lean back or forward to adjust the
+seatback angle. Release when you
+have found the desired position.
+
+63
+
+03
+CONTROLLER OPERATION
+
+Adjusting Seats Height
+
+Enable or disable seat heating via the
+shortcut menu by swiping down from
+the top status bar of the infotainment
+touchscreen or via the infotainment
+touchscreen →
+.
+
+REMINDER
+●
+
+●
+
+●
+
+●
+
+Please fold or unfold the rear
+seats at a moderate speed. Avoid
+quickly lowering or pulling up seat
+backs to prevent damages to or
+malfunction of rear seats and the
+seat belts.
+When unfolding a rear seat, do
+not push the seatback hard;
+otherwise, the seatback will be
+pre-stressed and impossible to
+unlock.
+When unfolding a seatback, check
+that the buckle position is proper
+to expose the reserved opening
+on the seat.
+Do not turn over the seat when
+the seat belt latch is inserted into
+the buckle.
+
+Head Supports
+●
+
+Removing a head support
+Press and hold the head support
+adjustment button, remove the head
+support, and release the button.
+
+●
+
+Installing a head support
+Insert the head support post into
+the bushing with the grooves facing
+forward. Press and hold the head
+support adjustment button, lower the
+head support to a proper position,
+slightly lift the head support and
+release the button after hearing a
+locking sound.
+
+Lifting a head support
+Lift the head support to a proper
+position, and release it after hearing a
+locking sound.
+
+●
+
+●
+
+REMINDER
+●
+
+Lowering a head support
+Press and hold the head support
+adjustment button, lower the head
+support to a proper position, and then
+release the button after hearing a
+locking sound.
+●
+
+●
+
+64
+
+Head supports protect vehicle
+occupants from head and neck
+injuries. Adjust the head support
+so that its center aligns with
+the back of your head for
+maximum protection. Adjust the
+head support to the proper
+position based on your actual
+height.
+When adjusting head support
+height, align the occupant's ear
+tip line with the center line of the
+head support.
+After the adjustment, press down
+the head support to make sure
+that it is locked.
+
+●
+
+●
+
+REMINDER
+
+Steering Wheel
+
+Do not drive the vehicle without
+head supports.
+
+Steering Wheel Switches
+
+Do not attach any objects to the
+head support levers.
+
+03
+CONTROLLER OPERATION
+
+1
+
+Distance -
+
+7
+
+Scroll button
+
+2
+
+Rocker switch
+
+8
+
+Right
+
+3
+
+Distance +
+
+9
+
+Instrument cluster/Back
+
+4
+
+ACC
+
+10
+
+Call
+
+5
+
+AVM*
+
+11
+
+Speech recognition*
+
+6
+
+Driving information
+
+12
+
+Left
+
+Left-hand buttons
+Rocker switch
+
+●
+
+Reset/+: Restores the speed stored
+before exiting from the cruise system
+last time.
+
+65
+
+●
+
+Setup -: Sets to cruise at the current
+speed.
+
+●
+
+Distance +
+●
+
+●
+
+Increases the distance by one level
+when the ACC function is enabled. A
+total of four levels are available.
+
+●
+
+Distance ●
+
+Reduces the distance from the vehicle
+ahead by one level when the ACC
+function is enabled. A total of four
+levels are available.
+
+●
+
+Press this button to enable or disable
+the adaptive cruise control (ACC)
+system.
+
+AVM*
+●
+
+Press this button to enable or disable
+the around view monitor (AVM) system.
+
+●
+
+●
+
+●
+
+Scroll button
+●
+
+●
+
+●
+
+●
+
+●
+
+Roll the button downward to
+decrease the volume. The button is
+non-operational when the volume
+reaches the lowest.
+Press down the button to mute.
+
+When the instrument cluster is in menu
+mode:
+
+66
+
+●
+
+Roll the button upward to increase
+the volume. The button is nonoperational when the volume
+reaches the highest.
+
+●
+
+●
+
+to select the previous radio
+Press
+station.
+Press
+to select the next radio
+station.
+
+In USB/Bluetooth music/third-party
+music app/other modes:
+●
+
+Adjusting infotainment system volume
+when the instrument cluster is not in
+menu mode:
+●
+
+The infotainment system is muted
+once the instrument cluster is set
+to the menu mode. To adjust
+infotainment system volume, exit
+the instrument cluster menu
+mode first.
+
+When the infotainment system is in
+radio mode:
+●
+
+Press this button to switch the
+driving information interface. Press
+and hold to clear the relevant driving
+information.
+
+Right-hand buttons
+
+Press down the button to go to
+the next-level menu or confirm the
+current setting.
+
+Left/Right button
+
+Driving information
+●
+
+Roll the button downward to select
+the lower level-2 or level-3 menu
+items.
+
+CAUTION
+
+ACC
+●
+
+Roll the button upward to select the
+upper level-2 or level-3 menu items.
+
+Press
+to play the previous track
+(track number -1).
+Press
+to select a record upward
+on the Bluetooth call record or
+phonebook screen.
+Press
+to play the next track (track
+number +1).
+to select a record
+Press
+downward on the Bluetooth call
+record or phonebook screen.
+
+In the menu mode:
+●
+
+Press
+to switch to the previous
+menu and its submenus on the left.
+
+●
+
+Press
+to switch to the next menu
+and its submenus on the right.
+
+●
+
+Press the horn button area to honk the
+horn, and release to stop honking.
+
+Instrument cluster/Back
+●
+
+●
+
+●
+
+When the instrument cluster is not
+in the menu mode, press Instrument
+cluster/Back to show the instrument
+cluster menu.
+
+When on the Bluetooth call screen,
+press this button to end the call.
+
+●
+
+●
+
+Press this button to make or receive a
+call (the audio system is muted at the
+same time).
+When a Bluetooth-unrelated screen is
+currently displayed, press this button
+to switch to the phone selection screen
+if Bluetooth is disconnected, or to the
+Dial screen if Bluetooth is connected.
+After entering a phone number on the
+Dial screen or selecting a record on the
+Call Log or Contacts screen, press this
+button to dial the number.
+
+Avoid prolonged honking to
+prevent damage to the horn.
+REMINDER
+
+●
+
+Observe the traffic laws and use
+the horn properly.
+
+03
+
+Adjusting the Steering
+Wheel
+Adjusting the Steering Wheel Manually
+To adjust the steering wheel position,
+hold it and operate as follows:
+●
+
+Press the steering wheel adjustment
+handle, move the steering wheel to
+the desired angle, or adjust it to the
+desired axial position, and restore the
+handle to the locked position.
+
+When Bluetooth is connected, but no
+phone number is entered on the Dial
+screen, press this button to switch to
+the call log screen. Press this button
+again to call the first dialed number on
+the call history.
+
+Speech recognition*
+●
+
+●
+
+Press this button to activate speech
+recognition on the infotainment
+touchscreen, with which you can
+record voice commands.
+Press a second time to exit speech
+recognition.
+
+WARNING
+●
+
+Never adjust the steering wheel
+while driving, as this is under risk
+of impaired vehicle control, which
+can lead to accidents.
+
+Horn
+
+67
+
+CONTROLLER OPERATION
+
+●
+
+●
+
+When the instrument cluster is in menu
+mode, press this button to return to
+the upper-level screen, or to exit the
+menu if there is no upper-level screen.
+
+Call
+●
+
+CAUTION
+
+●
+
+WARNING
+
+Wipers
+
+After adjusting the steering wheel,
+move it up and down to verify that
+it is securely locked.
+
+Wiper Switch
+
+Steering Assist Mode Settings
+●
+
+●
+
+The level of steering assistance can be
+adjusted to individual preferences.
+
+Windshield Wipers and Washer
+Front wipers
+●
+
+You can set Comfort or Sport pedal
+feel on the infotainment touchscreen
+by tapping
+→ Drive → Driving
+Control.
+
+: OFF
+
+●
+
+●
+
+level 1
+
+REMINDER
+●
+
+The lever is used to control the front
+windshield wipers and washer among
+the following five modes:
+
+●
+
+level 2
+
+Setting the steering mode to sport
+mode is suggested if the steering
+wheel feels light when the vehicle
+is running at a high speed.
+●
+
+Steering Wheel Heating*
+
+: Auto/Intermittent wipers
+: Auto/Intermittent wipers
+
+●
+
+: Continuous, slow
+
+●
+
+: Continuous, fast
+
+Toggle down or up the rocker switch
+on the rear side of the lever to select a
+mode.
+
+Enable steering wheel heating by any of
+the following methods:
+●
+
+●
+
+●
+
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ the steering wheel heating icon.
+Go to the drop-down shortcut menu,
+and tap the steering wheel heating
+icon to turn on or off the heating.
+Voice control*: activates the voice
+control to enable or disable steering
+wheel heating.
+
+●
+
+●
+
+68
+
+You can enable Auto Wiper on the
+infotainment touchscreen by tapping
+→ Drive → Comfort Driving. Once
+enabled, the wipers will swipe once
+and then switch to the auto wiper
+mode, adjusting the speed according
+to the amount of rainfall.
+In auto mode, toggle down or up the
+rocker switch on the rear side of the
+lever to select a mode.
+
+lever to the second position. The
+washer spray continuously, and the
+wipers will start working afterward.
+
+WARNING
+●
+
+If the ignition is on, and the wipers
+are set to auto mode, touching
+or wiping the glass on the sensor
+area may activate the wipers and
+cause an accident.
+
+●
+
+If the control lever is released, or if the
+operation lasts longer than 10 seconds,
+the washer stops spraying, and the
+wipers will complete 1 to 2 wiping
+cycles before stopping.
+
+CAUTION
+●
+
+●
+
+●
+
+If snow or other debris causes the
+wipers to stop mid-operation, turn
+off the wipers and park the vehicle
+in a safe location. Then clear the
+snow or debris to allow the wipers
+to function correctly.
+The sensor may occasionally fail
+to properly detect snowflakes, as
+they have various shapes, which
+could lead to wiper malfunction.
+After the snow melts, the wipers
+may automatically activate.
+
+To operate the wipers in point-wiping
+mode, press the button at the end of
+the control lever to the first position.
+The wipers wipe at a low speed until
+the button is released.
+
+03
+
+Rear wiper
+●
+
+●
+
+●
+
+●
+
+Front windshield washer
+●
+
+To clean the front windshield, press
+the button at the end of the control
+
+Set the rear wiper switch to
+to
+enable the intermittent rear wiper
+function.
+Set the rear wiper switch to
+or open
+the trunk to stop the rear wiper.
+Set the rear wiper switch to
+and
+hold it to activate the rear wiper and
+washer simultaneously.
+
+Set the rear wiper switch to
+and
+release it. The wiper will operate once
+or twice after washing fluid has been
+sprayed.
+
+69
+
+CONTROLLER OPERATION
+
+●
+
+Turn off the auto wipers vehicle
+washes, in dry weather, or on rainfree days, to prevent inadvertent
+wiper operation.
+
+CAUTION
+●
+
+●
+
+●
+
+●
+
+●
+
+Check and clean the wiper blades
+at regular intervals.
+Do not start the wipers while
+rain is starting, as the windshield
+cannot be cleaned and rainwater
+mixed with sand and dust may
+instantly blur your view, affecting
+driving safety.
+
+1. Pull up the wiper arm at the driver
+side, and then pull up the other at the
+passenger side.
+2. Press the wiper lock button ①.
+3. Hold the wiper blade and pull it out
+along the indicated direction ②.
+4. When installing a new wiper blade,
+follow the reverse procedure.
+
+If snow or other debris causes the
+wipers to stop mid-operation, turn
+off the wipers and park the vehicle
+in a safe location. Then clear the
+snow or debris to allow the wipers
+to function correctly.
+Use cleaning agent for glass. The
+use of water, or another type
+of detergent, may damage the
+washer motor.
+Do not operate the washer for
+over 10 seconds, or when the
+washer fluid tank is empty,
+as those may cause motor
+overheating or damage.
+
+Replacing Wiper Blades
+
+Replacing the rear wiper
+1. Pull up the wiper arm.
+2. Hold the wiper in position ①, and pull
+the blade out along direction ②.
+3. When installing a new wiper blade,
+follow the reverse procedure.
+
+Inspect wiper blades for cracks or partial
+hardening at least every six months. If
+they are noted, replace wiper blades.
+Otherwise, the windshield will streak or
+will be left unclean after wiping.
+Replacing Wiper Blades
+When the vehicle is powered on,
+enable or disable the front wiper check
+on the infotainment touchscreen by
+tapping
+→ Drive → Overhaul.
+When the corresponding wiper check
+function is enabled, the wipers rotate out
+automatically for easy maintenance and
+replacement.
+Replacing front wipers
+
+70
+
+CAUTION
+●
+
+Do not open the hood when the
+wiper arms are pulled up, as this
+may damage the hood and wiper
+arms.
+
+CAUTION
+●
+
+●
+
+●
+
+WARNING
+
+Lower the wipers slowly and avoid
+direct impact onto the windshield.
+
+●
+
+Do not bend the wiper blade, and
+do not obstruct the wiper blade
+when the wiper is in operation.
+
+Mirrors
+
+Manual Anti-glare Interior Rearview
+Mirror*
+
+03
+
+The mirror has two working modes:
+normal and anti-glare.
+●
+
+●
+
+Interior Rearview Mirrors
+
+Normal mode: turn the lever to
+position ① to have the clearest rear
+view from the mirror.
+Anti-glare mode: turn the lever to
+position ②, which reduces interference
+from headlights of rear vehicles at
+night. Be aware that this glare
+reduction also compromises the clarity
+of the rear view.
+
+Move the interior rearview mirror up or
+down, left or right to a suitable position.
+
+Side Mirrors
+
+●
+
+●
+
+WARNING
+
+Adjusting Side Mirrors
+
+Do not hang heavy objects from
+the interior rearview mirror, or
+shake or drag it with force.
+
+Use the associated switches to adjust
+the side mirrors to see the sides of the
+vehicle.
+
+When manually adjusting the
+interior rearview mirror, do not
+forcibly adjust the stuck mirror to
+avoid the mirror falling off.
+
+●
+
+Selection switches: selects the side
+mirror to be adjusted.
+●
+
+: left side mirror
+
+71
+
+CONTROLLER OPERATION
+
+When replacing the wiper blade,
+after raising the wiper arm, hold
+it steady and gently lower it
+after replacing the wiper blade.
+Otherwise, before the wiper blade
+is installed, any external force
+could make the wiper arm snap
+back on the glass and risk
+breaking it.
+
+Adjusting the rearview mirror
+before driving. Do not adjust
+the rearview mirror while driving.
+This may distract your attention,
+causing personal injury or death
+from accidents.
+
+●
+
+●
+
+: right side mirror
+
+WARNING
+
+Side mirror adjustment buttons
+:
+Press this button to adjust the side
+mirror lens to an appropriate position.
+
+●
+
+Adjust the side mirrors before
+driving. Do not adjust the side
+mirrors while driving. This may
+distract your attention, causing
+accidents.
+REMINDER
+
+●
+
+Folding Side Mirrors
+●
+
+Folding side mirrors manually*
+●
+
+Push the outer edge of a side mirror
+to rotate it around the folding axis to
+the locked position.
+
+Do not operate the controller
+or scrape the surfaces of frozen
+side mirrors. Use de-icer spray to
+remove the ice.
+
+Side Mirror Defrosters*
+Tap this button on the A/C operation
+interface to activate the function, and the
+heating panel in side mirrors will quickly
+clear the side mirrors.
+REMINDER
+●
+
+●
+
+Folding side mirrors with power*
+●
+
+●
+
+●
+
+72
+
+Fold switch
+: Press it to fold the
+side mirrors with power. Press again
+to unfold the mirrors.
+Both side mirrors fold automatically
+when the anti-theft alarm system
+is armed, and extend automatically
+when the system is disarmed.
+To enable or disable side mirror
+auto fold, go to the infotainment
+touchscreen →
+→ Drive →
+Comfort Driving.
+
+Using the side mirror electric
+heating defrosting function for a
+long time may cause the mirror
+to wear out faster. Turn off the
+defrost button when it is not
+needed.
+
+Switches
+Light Switches
+●
+
+●
+
+Auto lights, position lights, low beam
+lights, rear fog lights, and daytime
+running lights can be controlled on the
+infotainment system.
+To turn on or off any of these lights
+or turn off all of them, go to the
+infotainment touchscreen →
+→
+Light → Exterior.
+
+Turn signals
+●
+
+REMINDER
+
+Push up the lever to turn on the right
+turn signal and push down the lever to
+turn on the left turn signal.
+
+windshield. Do not block the
+sensor or let anything splash on it.
+Auto light off
+●
+
+●
+
+●
+
+When the auto light or low
+beam function is activated in the
+infotainment system, push the lever to
+turn on or off the high beams.
+●
+
+●
+
+Push the lever forward (away from
+the steering wheel) to turn on the
+high beams and then they are solid
+on.
+Pull the lever back (close to the
+steering wheel) and the high beam
+flashes. Release the lever for the light
+switch to automatically reset and the
+high beams turn off.
+
+●
+
+●
+
+●
+
+●
+
+REMINDER
+●
+
+The light intensity sensor is
+located on the top of the
+
+When the auto light off function
+is activated, the headlights, position
+lights, rear fog lights, and high beams
+turn off in 10 seconds if the driver's
+door is closed.
+When the auto light off function
+is activated, the headlights, position
+lights, rear fog lights, and high beams
+turn off in 10 minutes if the driver's
+door is open.
+After the lights turn off automatically,
+if the light status changes, these lights
+come on in the new status. If the
+conditions to activate the auto light off
+function are still met, the function is
+activated again.
+Disabling the auto light off function:
+When the vehicle is powered on, the
+auto light off function is disabled,
+and the light switch can be operated
+normally.
+If the auto light off function has turned
+off the lights and the anti-theft alarm
+system has been armed, disarming the
+alarm system makes the lights come
+on again automatically. If the driver's
+door remains closed, the lights go off
+again after 10 seconds. But if any door
+is open, it turns off the lights in 10
+minutes.
+
+Headlights after exit and headlights
+before enter
+●
+
+Headlights after exit:
+
+73
+
+03
+CONTROLLER OPERATION
+
+High beam
+
+Conditions to activate the auto light
+off function: to activate this function,
+set the switch to "Position Lamp" or
+"Dipped Beam" and switch off the
+vehicle power.
+
+●
+
+●
+
+Set the time for "Headlights
+after Exit" on the infotainment
+touchscreen →
+→ Light →
+Courtesy Light (default: 10 seconds).
+With the lights switch set to "AUTO",
+"Position Lamp" or "Dipped Beam",
+when you power off the vehicle,
+lock four doors, and are leaving the
+vehicle, the corresponding lights will
+continue to light up for 10 seconds
+(or the set time period).
+
+●
+
+Headlights before enter:
+●
+
+Set the time for "Headlights
+before Enter" on the infotainment
+→ Light →
+touchscreen →
+Courtesy Light (default: 10 seconds).
+With the light switch set to "Auto",
+"Position Lamp" or "Dipped Beam",
+when you unlock the vehicle and
+approach it, the corresponding lights
+will light up for 10 seconds (or the set
+time period).
+
+Adaptive front light (AFL) is a driver
+assistance function that helps the
+driver use the high beams correctly
+in the dark. In the dark, the system
+switches from low beam to high
+beam to provide the driver with
+the maximum field of vision. When
+an oncoming vehicle is detected,
+the system automatically switches
+from high beam to low beam to
+prevent dazzling other drivers. It also
+automatically switches to low beam in
+urban areas or under other conditions.
+
+Function settings
+●
+
+●
+
+●
+
+Headlight Height
+●
+
+Adaptive Front Light (AFL)*
+
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ Light → Exterior.
+When the vehicle is started, the system
+defaults to previous settings.
+AFL indicators:
+
+To adjust headlight height, go to the
+infotainment touchscreen →
+→
+Lights → Exterior Light.
+AFL standby
+
+AFL activated
+
+AFL on/off conditions
+●
+
+●
+
+●
+
+●
+
+suppresses the high beam when
+sufficient ambient lighting is
+detected on the road.
+
+Auto activation conditions:
+●
+
+The light switch is in the AUTO
+position.
+
+Auto off conditions:
+●
+
+74
+
+●
+
+The vehicle speed is 35 km/h ≤
+140km/h.
+The area in front of the vehicle is
+dark.
+
+During daylight or nighttime
+conditions, the system automatically
+
+AFL fault
+
+●
+
+At night, the system automatically
+suppresses the high beam when
+other vehicles or pedestrians are
+detected within a certain range in
+front of the vehicle.
+At night, turning on turn signal
+suppresses the high beam. After the
+turn signal is turned off, the high
+beam is activated again if conditions
+are met.
+
+WARNING
+
+REMINDER
+
+Due to a variety of environmental
+factors and conditions, AFL may be
+triggered or disabled by mistake.
+Typical scenarios include, but are not
+limited to:
+●
+
+●
+
+●
+
+There are traffic participants with
+poor lighting (such as pedestrians
+and bicycles), railways or
+waterways nearby, or wild
+animals on the roads.
+
+●
+
+System malfunctions or lighting
+system failures can affect the AFL
+function.
+Activating the high beam
+manually will suppress the AFL
+function.
+
+Driver's Door Switches
+
+03
+
+Power Window Switches
+●
+
+There are strongly reflective
+objects around, such as traffic
+signs on highways and water
+reflection on the road surface.
+
+When the vehicle is in "ON"/"OK", all
+window switches can roll up or down
+the window.
+●
+
+The front windshield is dirty,
+covered in mist, or blocked by
+stickers or decorations.
+
+●
+
+Press a window switch to roll the
+window down.
+Pull up a window switch to roll the
+window up.
+
+CAUTION
+●
+
+●
+
+AFL is an auxiliary light control
+function and cannot completely
+replace the driver's judgement.
+The driver must observe road
+regulations and actively switch
+between high and low beams
+according to road condition
+changes at all times.
+In case the vehicle has been
+involved in a collision or the
+sensor has been reassembled,
+go to a BYD authorized dealer
+or service provider for sensor
+calibration so as to avoid affecting
+system performance.
+
+Manual operation
+●
+
+Press or pull a window switch to
+position ① and hold to lower or raise
+the associated window. Release the
+switch to stop the window where you
+want it.
+
+Automatic up/down function
+●
+
+Press or pull a window switch
+to position ② and release to
+automatically lower or raise the
+associated window. During the
+process, operate the switch in any
+direction to stop the window midway.
+
+75
+
+CONTROLLER OPERATION
+
+●
+
+The weather, such as fog, rain
+or snow, is extremely terrible for
+driving.
+
+●
+
+Anti-pinch feature*
+●
+
+CAUTION
+
+If someone or an object is caught
+by the window when it is rolling up,
+the window stops and rolls down
+automatically.
+
+●
+
+Anti-pinch initialization
+●
+
+Pull the switch to close the window,
+then release immediately. Repeat the
+first step and hold the switch for at
+least 400 ms.
+
+Delay function*
+●
+
+WARNING
+●
+
+●
+
+Never try to deliberately activate
+the anti-pinch function.
+Follow the precautions below to
+prevent serious injuries or death
+from window closing:
+●
+
+●
+
+Before operating the power
+windows, ensure that all
+passengers do not have any
+body parts that can be caught in
+the window.
+
+●
+
+●
+
+●
+
+76
+
+Excessively frequent activation
+of the anti-pinch function can
+activate the regulator motor's
+overheat protection.
+The anti-pinch function may not
+work if an object is jammed into
+the window when it is almost
+completely closed.
+If the low-voltage battery is
+disconnected while a window
+is being rolled up or down,
+the automatic rolling-up and antipinch functions both cease to
+work.
+
+After the vehicle is powered off, if the
+front doors are not open, the four-door
+window controller has a roll-up/down
+delay period of 10 minutes. During this
+period, the windows can still be rolled
+up and down. If either of the front
+doors is opened during this period,
+the delay function is canceled, and
+the switches can no longer be used to
+operate the windows.
+WARNING
+●
+
+Do not allow a child to operate
+the power windows.
+
+CAUTION
+
+Contacting a BYD authorized
+dealer or service provider for
+maintenance is recommended if
+the windows' automatic closing
+function or anti-pinch function is
+not working normally.
+
+Before closing a power window,
+ensure occupants' hands are not
+placed upon the window glass;
+pinching of hands or fingers can
+result in serious injuries.
+
+Window Lock Button*
+●
+
+●
+
+Pressing this button deactivates the
+window switches on the rear row. The
+window switches on the sides of the
+driver and the front passenger remain
+operational.
+Press the switch a second time.
+The indicator goes out, and the
+window switches on the rear row work
+normally.
+
+Central Locking
+
+●
+
+① Unlocking
+Press the central unlock button. All doors
+are unlocked and the red lock indicator
+turns off.
+
+●
+
+② Locking
+
+03
+
+The front passenger airbag can be
+activated or deactivated with a front
+passenger airbag switch.
+The switch is located on the
+passenger's side of the dashboard and
+is accessible when the passenger's
+door is open.
+
+Press the central lock button. All doors
+are locked and the red lock indicator
+lights up.
+
+●
+
+●
+
+Window Control Switch
+on Passenger's Side
+When the ignition is on, use the
+front passenger and rear door window
+switches to operate the respective
+windows.
+
+●
+
+The front passenger airbag indicator is
+located on the ceiling.
+Check that the switch is in the required
+position.
+Enable or disable the front passenger
+airbag according to the use of the front
+passenger seat:
+●
+
+When the switch is ON, the front
+passenger airbag is activated. The
+front passenger airbag indicator
+"PASSENGER AIRBAG" is solid on,
+"ON" and
+
+come on, and "OFF"
+
+77
+
+CONTROLLER OPERATION
+
+The driver's door is equipped with power
+door switches. Both switches can lock or
+unlock all doors.
+
+Front Passenger Airbag
+Switch
+
+and
+
+are off. The front passenger
+
+CAUTION
+
+airbag deploys in the event of a
+moderate to severe collision that
+meets the necessary deployment
+conditions.
+●
+
+When the switch is OFF, the front
+passenger airbag is deactivated.
+The passenger airbag indicator
+"PASSENGER AIRBAG" is solid on,
+"ON" and
+
+are off, and "OFF" and
+
+come on. The front passenger
+airbag do not deploys in the event of
+a moderate to severe collision that
+meets the necessary deployment
+conditions.
+
+airbag switch is in the correct
+position for the person sitting in
+the front passenger seat.
+
+Hazard Warning Light
+Switch
+When the
+button is pressed, all turn
+signals and turn signal indicators on the
+instrument cluster start flashing. They
+all stop flashing when the
+button is
+pressed again.
+
+WARNING
+●
+
+●
+
+●
+
+Never use a rear-facing child
+restraint on the front passenger
+seat with an activated passenger
+airbag. Failure to do so can result
+in serious personal injuries or
+death.
+When the front passenger seat
+is occupied with an adult, the
+passenger airbag switch must be
+turned to "ON" to always keep the
+front passenger airbag active.
+If the front passenger airbag
+remains active when the front
+passenger airbag switch is off,
+immediately contact a BYD
+authorized dealer or service
+provider.
+
+CAUTION
+●
+
+Emergency Call (E-Call)
+●
+
+CAUTION
+●
+
+●
+
+78
+
+To prevent damage to the
+airbag system, operate the front
+passenger airbag switch when the
+vehicle is on "OFF".
+It is the driver's responsibility to
+confirm that the front passenger
+
+The hazard warning lights are
+used to alert drivers and
+pedestrians of possible risks of
+dangerous accidents.
+
+●
+
+E-Call refers to emergency call.
+Pressing and holding the SOS button
+for 2-10 seconds triggers the E-Call
+system, and pressing and holding the
+button for 10-20 seconds does not.
+To cancel an emergency call made
+by mistake, press the SOS button a
+second time within five seconds.
+●
+
+Configuration 1
+
+●
+
+When triggered, the system
+automatically makes an emergency
+call and communicates the related
+vehicle and accident information to a
+public safety answering point.
+CAUTION
+●
+
+●
+
+Configuration 2
+●
+
+The dialed emergency call cannot
+be canceled manually. The ECall system will begin 60-minute
+callback time after the call is hung
+up by the public safety answering
+point or is not answered when it
+has been dialed 10 consecutive
+times.
+
+The E-Call system activates
+automatically in the event of airbag
+deployment.
+Status
+
+LED Indicator
+
+Beeping
+
+Ignition off or E-Call system
+failure
+
+Off
+
+\
+
+Power-on self-check mode
+
+Flashing fast - 2 Hz
+
+\
+
+Ignition on and self-check
+passed
+
+Solid on if self-check is
+passed
+
+\
+
+E-Call connecting
+
+Flashing—1 Hz
+
+A beep
+
+E-Call connected
+
+Flashing—1 Hz
+
+A beep
+
+E-Call ended
+
+Solid on
+
+Two beeps after E-Call ends
+
+Callback time (60 minutes by
+default)
+
+Slow flashing—0.2 Hz
+
+\
+
+Panoramic Glass Roof*
+Opening/Closing the Sunshade*
+
+●
+
+Press and hold the sunshade open
+button ① to open the sunshade
+manually. Release the button midway
+to stop the sunshade.
+
+Opening the sunshade
+
+79
+
+03
+CONTROLLER OPERATION
+
+●
+
+If pressed and held for over 20
+seconds, the SOS button will be
+considered to be short-circuited
+(stuck). In that case, E-Call cannot
+be triggered.
+
+●
+
+Release the sunshade open button
+① immediately after touching it. The
+sunshade opens automatically. For
+the sunshade to stop at its current
+position, touch the ① or ② button
+midway.
+
+the sunroof/sunshade close button,
+and release it when the sunroof/
+sunshade stops moving. Hold the
+button again for at least seven
+seconds, and release it until the
+sunroof/sunshade is fully closed and
+a click sound is heard.
+
+Interior Light Switches
+Front Interior Lights
+●
+
+Touch the interior lights to turn on or
+off the corresponding lights.
+
+Closing the sunshade
+●
+
+●
+
+Press and hold the sunshade close
+button ② to close the sunshade.
+Release the button midway to stop the
+sunshade at its current position.
+If the sunshade has been initialized,
+releasing the button ② immediately
+after touching it closes the sunshade
+automatically. For the sunshade to
+stop at its current position, press
+button ① or ② midway.
+
+●
+
+CAUTION
+●
+
+When opening or closing the
+sunroof sunshade, avoid forceful
+contact with its curtain to prevent
+damage.
+
+Initialization
+●
+
+With the ignition on, try the following
+steps for initialization:
+●
+
+●
+
+80
+
+Press the close button to the fully
+closed position and hold on for at
+least 0.5 seconds to initialize the
+sunshade.
+If the sunshade does not close fully,
+calibrate manually. Press and hold
+
+●
+
+●
+
+To enable or disable "Auto Interior
+Lights", swipe down from the top
+status bar on the infotainment
+touchscreen to access the shortcut
+screen.
+When the vehicle is not powered
+off, "Auto Interior Lights" is enabled,
+opening any door and touching the
+interior light will switch the brightness
+between high and low levels instead of
+turning the light off.
+When the vehicle is powered off and
+"Auto Interior Lights" is enabled, the
+interior lights will automatically turn
+off after the door has been open for
+a period of time. Any other operations
+during this period restart the timer.
+
+Rear side interior lights*
+●
+
+Touch the rear side interior light to
+turn the light on. Touch again to turn
+it off.
+
+03
+CONTROLLER OPERATION
+
+Rear Interior Lights*
+●
+
+Touch the rear interior light to turn the
+light on. Touch again to turn it off.
+
+81
+
+82
+
+04
+
+USING AND
+DRIVING
+Charging/Discharging Instructions
+...........................................................84
+Batteries............................................ 98
+Usage Precautions..........................101
+Starting and Driving........................111
+Driver Assistance............................ 124
+
+

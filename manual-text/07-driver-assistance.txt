@@ -1,0 +1,6721 @@
+REMINDER
+
+WARNING
+
+hazard warning lights, and place a
+warning triangle at the rear of the
+vehicle.
+
+guide, general system limitations,
+descriptions of each function,
+applicable scenarios, operating
+methods, and precautions.
+Strict compliance with the
+operating instructions is required;
+otherwise, accidents, property
+damage, or personal injury
+may occur. Unless otherwise
+required by applicable laws and
+regulations, BYD assumes no
+liability for property damage,
+personal injury, or other
+consequences caused by the
+driver's non-compliance with this
+manual, relevant agreements, or
+accompanying documents.
+
+Before installing snow chains,
+engage the parking brake.
+
+●
+
+Do not install snow chains with
+insufficient tire pressure.
+
+●
+
+When using snow chains, be
+careful not to damage the wheel
+rims.
+
+●
+
+Driver Assistance
+Driver Assistance System
+●
+
+●
+
+The functions of the driver assistance
+system are divided into two categories:
+driving assist and safety assist.
+●
+
+●
+
+Driving assist: It includes two
+functions with varying levels of
+intelligence: adaptive cruise control
+(ACC) and intelligent cruise control
+(ICC), designed to assist the driver in
+driving.
+Safety assist: provides front*, side*,
+and rear* safety assistance functions
+to help the driver maintain safe
+driving.
+●
+
+WARNING
+●
+
+124
+
+Before using the driver assistance
+system, the driver should
+carefully read, understand, and
+comply with the relevant
+agreements and accompanying
+documents. The driver should
+fully understand the systemrelated information, including
+but not limited to: the user
+
+The system is designed to assist
+the driver, not to replace your
+judgment and operation. When
+using the system, the driver must
+comply with local traffic laws
+and regulations, always keep their
+hands on the steering wheel,
+remain alert, and continuously
+monitor the surroundings for
+potential hazards. The driver must
+intervene or take control of the
+vehicle whenever necessary to
+ensure safe driving. Failure to
+do so may result in accidents,
+property damage, or personal
+injury.
+The terms and expressions related
+to vehicle control in this manual
+are intended to provide clear
+and concise instructions during
+system operation. During system
+operation, the driver remains the
+sole operator of the vehicle and
+must continuously monitor the
+vehicle status, system operation,
+surrounding environment, and
+relevant targets. In the event of
+system limitations or unexpected
+scenarios, immediate manual
+
+●
+
+WARNING
+
+CAUTION
+
+intervention and control are
+mandatory to ensure driving
+safety. Otherwise, accidents,
+property damage, or personal
+injury may occur.
+
+driver remains fully responsible
+for all driving decisions and must
+ensure compliance with local
+traffic laws and regulations at all
+times.
+
+CAUTION
+●
+
+The driver assistance system
+is only designed to assist
+the driver in driving, not an
+automatic or unmanned driving
+system. The system is designed
+to assist the driver, not to
+replace your judgment and
+operation. Although the system
+provides a certain level of
+assistance, it cannot address
+all scenarios that may arise
+due to traffic, road conditions,
+visibility, adverse weather, or
+other environmental changes
+during driving. Therefore, the
+
+Sensors of the Driver Assistance System
+The vehicle is equipped with sensors such
+as MmWave radars and cameras.
+Sensor cleaning and maintenance
+●
+
+●
+
+●
+
+Ensure that all radars and cameras
+are clean and the front windshield is
+clean and free from frost or fog. Dirt,
+obstructions, or attachments on the
+radar or camera surface, or dirt, frost,
+or fog on the front windshield may
+affect the system working.
+When a radar or camera is
+blocked or dirty, the instrument or
+infotainment touchscreen may display
+a message prompt. Clean and maintain
+accordingly. Contact a BYD authorized
+dealer or service provider when
+necessary.
+Common radar or camera occlusion
+or dirty scenes and corresponding
+treatment suggestions:
+●
+
+●
+
+If the radar or camera lens housing
+is covered with ice or frost, it is
+recommended to melt it using warm
+water or a antifreeze-containing
+cleaning solution. After melting, wipe
+the surface dry with a clean optical
+cloth, cotton cloth, or velvet cloth
+until no visible residue remains.
+If the radar or camera lens housing
+surface is adhered with dust,
+mud spots (including muddy water
+stains), bird droppings, or other
+contaminants, it is recommended
+to rinse with running water or
+windshield-specific cleaning solution
+
+125
+
+04
+USING AND DRIVING
+
+The driver shall use the driver
+assistance system in accordance
+with local laws and regulations,
+and shall not add functions,
+Apps, or tools to the system
+for any improper or illegal acts,
+nor shall they illegally collect
+and use personal information
+and geographic data through the
+system. BYD bear no responsibility
+for any illegal activities resulting
+from misuse, improper use, or
+unauthorized modification of the
+system functions or services. BYD
+reserves the right to temporarily
+disable system functions or even
+terminate services to the user.
+Additionally, BYD reserves the
+right to retain data related
+to the user's illegal activities
+for submission to authorized
+agencies in accordance with legal
+procedures.
+
+until the dirt and adhered
+contaminants soften or detach.
+Afterward, wipe the surface clean
+with a dry optical cloth, cotton cloth,
+or velvet cloth until no visible residue
+remains.
+●
+
+●
+
+●
+
+●
+
+●
+
+If the radar or camera lens
+housing surface has moisture or
+condensation, it is recommended to
+wipe it clean with a dry optical cloth,
+cotton cloth, or velvet cloth until no
+visible water stains remain.
+
+●
+
+When driving in environments with
+poor lighting or obstructions, such
+as single-sided overpasses, tunnels,
+deserts, grasslands, or snowy areas,
+it is recommended to drive the
+vehicle away from the current
+environment so as to resolve the
+sensoring faults due to obstructions,
+with no further actions required.
+
+●
+
+●
+
+Cleaning and maintenance tips:
+●
+
+When the windshield fogs up or
+there is a risk of fogging, it
+is recommended to turn on the
+windshield defrosting function to
+prevent fogging or frosting on the
+windshield.
+
+●
+
+●
+
+●
+
+Using a neutral cleaning agent (such
+as soap water) to clean stains on the
+radar surface is recommended. After
+cleaning, rinse the radar housing
+surface with clean water first, and
+then wipe it dry with a clean lint-free
+cloth.
+
+126
+
+Do not use metal or other hard
+objects to scrape the contaminants
+or ice and snow on the surface of
+the lens housing and casing to avoid
+damage.
+Avoid spraying directly on the radars
+and cameras when washing the
+vehicle body with high-pressure
+water.
+The mmWave radars are installed in
+the front and rear bumpers. To avoid
+affecting radar performance, keep
+the bumpers clean. Do not paint, add
+body kits, or install metal or alloy
+(including electroplated) decorative
+parts on the bumpers, as this may
+impair radar functionality.
+
+Limitations of radar and camera
+include but are not limited to:
+
+●
+
+Do not apply films, wax, non-OEM
+paint, vehicle wraps, or coatings to
+the radar housing area, as these
+actions may impair radar sensing
+performance.
+Do not use a cleaning brush to clean
+the radar or camera, as sand or
+debris mixed into the brush may
+cause scratches on the lens housing
+and casing.
+
+Do not wipe the radar cover forcefully
+to avoid damaging the optical
+coating of the lens housing.
+
+Sensor limitations
+
+●
+●
+
+Do not use hot water to remove ice
+or snow from the lens housing, as it
+may cause the lens housing to crack.
+
+●
+
+●
+
+Radars and cameras may
+have detection blind spots
+when perceiving the surrounding
+environment.
+Radars and cameras may detect
+falsely such as incorrectly identifying
+the distance or speed of objects,
+or detecting objects when none are
+present.
+Radar and camera sensors may
+miss a target, such as partially
+identifying or failing to detect
+vehicles, pedestrians, animals, or
+other obstacles. M
+
+Many factors can affect sensor
+performance, leading to false
+detection or missed detection.
+
+Carefully read the limitations of the
+driver assistance system.
+WARNING
+●
+
+●
+
+●
+
+●
+
+●
+
+Contact a BYD authorized dealer
+or service provider if a radar or
+camera needs to be replaced.
+Do not install or use parts
+not approved by BYD or make
+modifications not approved by
+BYD.
+If the front windshield, fender,
+side mirror, bumper or trunk
+lid need to be replaced, contact
+a BYD authorized dealer or
+service provider to ensure proper
+disposal of radars and cameras.
+
+Driver assistance features employee
+multi-sensor fusion algorithm. Various
+factors can impair their performance.
+These include but are not limited
+to device issues (including improper
+operations), environment of use (such
+as weather and road conditions), and
+influence of vehicles around and other
+road users.
+Device issues (including user-related
+reasons)
+●
+
+●
+
+●
+
+If the area where a sensor (radar
+or camera) is installed is damaged
+or collided with, causing the
+sensors to become misaligned or
+damaged, the system may fail
+to work. In that case, contact a
+BYD authorized dealer or service
+provider to check.
+
+There are strongly reflective objects
+around, such as highway traffic signs,
+metal railings, and water reflection on
+the road.
+Make sure to go to a BYD authorized
+dealer or service provider for
+professional calibration and checkup
+of the system in any of the following
+situations:
+●
+
+●
+
+●
+
+After a radar or camera is
+replaced, calibrate in time
+according to this manual. An
+unsuccessful calibration may
+affect the proper operation of the
+system.
+Failure to observe this precaution
+could impair driving safety,
+resulting in an accident and even
+property loss or personal injuries.
+
+The mmWave radars or cameras
+are not calibrated, are damaged, or
+covered by objects such as ice, water,
+frost, mud, or dust.
+
+●
+
+●
+
+The front camera or front windshield
+has been removed.
+Wheel alignment has been carried
+out.
+Scrapes, collisions, or other impacts
+have led to sensor or vehicle
+structural error, especially sensor
+displacement due to deformation
+or damage of the bumper, front
+windshield, side mirrors, body panels
+(for example, fenders and tailgate),
+frame, or other components.
+
+Trailer hitches or loaded objects
+protrude from the vehicle.
+Interference or obstruction is caused
+by bike rack or other non-standard
+accessories installed at the rear of the
+vehicle.
+
+127
+
+04
+USING AND DRIVING
+
+●
+
+It is strictly prohibited to
+use strong alkali, strong acid,
+ammonia-containing cleaning
+solvent, bleaching agent, cement
+cleaner, asphalt cleaning agent,
+glue remover, polishing agent or
+paint remover to clean radar and
+camera lens housings and casings.
+
+General Limitations of the Driver
+Assistance System
+
+●
+
+●
+
+●
+
+Do not use steering wheel cover
+on vehicles equipped with capacitive
+sensors. They could give rise to
+malfunctions.
+
+●
+
+Tires are improperly inflated or worn
+out.
+Unqualified tires are installed.
+
+●
+
+Snow chains are installed.
+
+●
+
+A small spare tire or tire repair kit is
+used.
+
+●
+
+●
+
+●
+
+The vehicle is heavily loaded.
+
+Environment of use
+
+●
+
+●
+
+The brake pads are excessively worn
+or the braking system malfunctions.
+
+●
+
+●
+
+●
+
+●
+
+Cases where system performance may
+be reduced include but are not limited
+to:
+●
+
+●
+
+bicycles, motorcycles, or pedestrians.
+This means a risk of collision and
+requires constant attention on the
+surroundings.
+
+Obstructions is caused by excessive
+paint (paint thickness changes)
+applied or adhesive products (such as
+tape, stickers, or car covers) attached.
+
+Radars may experience temporary
+malfunctions from detection
+limitations if the vehicle is driven for
+an extended period under special road
+conditions such as circular parking
+garages or tunnels. The function will
+resume once the vehicle leaves such
+conditions.
+Reaching or leaving a curve may delay
+or disturb target selection, causing
+the vehicle to brake late or fail to
+decelerate as expected.
+On sharp curves, such as winding
+roads, the vehicle ahead may be out of
+sensor detection for seconds, causing
+the system to accelerate the vehicle
+unexpectedly.
+The system may not be able to
+correctly identify stationary or slowmoving objects, such as vehicles,
+the end of traffic, toll booths,
+
+128
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+The system cannot be activated in
+special driving modes* such as snow
+mode.
+Detection may be affected or delayed
+in some environments. If the radar
+cross section of the target (for
+example, a bicycle, three-wheeler,
+carriage, pedestrian, e-bicycle, or
+motorcycle) is too small, the system
+may be unable to determine the
+distance to the target ahead, resulting
+in a delayed or no response.
+The vehicle is operating in extreme
+weather, such as heavy rain, snow, fog,
+or smog, or on icy and slippery curves.
+Visibility is poor due to heavy smoke,
+splashing water, dust, or exhaust
+emissions from nearby vehicles.
+Lane lines are excessively worn,
+blocked, or covered, have
+disappeared, are overlapping old
+ones, have been adjusted in road
+constructions or change rapidly.
+The vehicle is in intense light
+(for example, oncoming headlights
+or direct sunlight) or low-light
+conditions (for example, dawn, dusk,
+or nighttime).
+The vehicle experiences extreme
+lighting contrast, for example, at the
+tunnel entrance or exit.
+The environment is extremely hot or
+cold.
+Weight or width limit signs not
+in standard size as per national
+regulations may be mistaken for speed
+limit signs.
+If a speed limit sign is unclear or
+distorted, inclined, reflective, partly
+blocked or covered, the camera may
+
+be unable to recognize the sign
+completely or clearly.
+●
+
+●
+
+The vehicle is in complex road
+conditions, such as steep slopes, sharp
+curves, continuous curves, narrow
+winding roads, narrow lanes, off-road
+roads, rough roads, roads with grooves
+or potholes (for example manholes),
+roads with a drop-off or cliff on one
+side, raised road shoulders, excessively
+wide lanes, construction zones (for
+example areas with traffic cones), or
+areas involving on-ramps, off-ramps,
+intersections, or toll gates.
+
+●
+
+Vehicles have large areas of
+monotonous background colors.
+The traffic is complex where vehicles,
+pedestrians, cyclists, animals, or other
+obstacles appearing suddenly and
+approaching rapidly, or there are onramps, off-ramps, intersections, or toll
+stations
+WARNING
+●
+
+●
+
+Vehicles around and other road users
+●
+
+●
+
+●
+
+●
+
+●
+
+Pedestrians are obscured by other
+objects.
+
+●
+
+Pedestrian outlines are
+indistinguishable from the
+surroundings.
+There are close-proximity nonmotorized vehicles (including but
+not limited to two-wheelers, threewheelers, bicycles, motorcycles,
+trolleys, strollers, and shopping carts),
+animals, or pedestrians (especially
+children).
+There are stationary vehicles, upturned
+vehicles, or irregularly shaped vehicles,
+such as engineering vehicles, flatbed
+trucks, road maintenance vehicles, and
+vehicles carrying reinforced concrete
+pipes or other external cargo.
+Irregularly shaped obstacles nearby,
+such as transparent stools, chairs,
+tables, traffic barriers, and traffic
+cones, and other obstacles are difficult
+for the system to identify.
+
+●
+
+●
+
+●
+
+If the sensors are displaced
+or damaged after scrapes
+or collisions (including minor
+impacts), do not use driver
+assistance features. Instead,
+contact a BYD authorized dealer
+or service provider for inspection
+and servicing.
+For safety, do not use driver
+assistance features in bad weather
+or in poor lighting conditions.
+For safety, do not deliberately
+test driver assistance features,
+for example, waiting for system
+reaction to emergencies without
+manual intervention.
+Read carefully all instructions
+to avoid feature deactivation
+or danger incurred by incorrect
+operations. For example, the
+acceleration request overrides
+emergency braking if the
+accelerator paddle is depressed
+with AEB on.
+Due to system limitations, the
+driver assistance system may
+give improper warnings or
+interventions while monitoring
+the surroundings. It may also
+raise false alarms as a result of
+operation misinterpretation. Stay
+alert.
+Due to system limitations, the
+driver assistance system may not
+
+129
+
+04
+USING AND DRIVING
+
+The vehicle is in poor road conditions,
+such as slippery or soft surfaces (such
+as water accumulation, ice, snow
+accumulation, muddy roads, gravel
+roads, or sandy roads), blurred lane
+markings, or damaged road signs.
+
+●
+
+WARNING
+
+Function Status
+●
+
+be able to accurately detect or
+respond to sudden situations
+in the surroundings. The driver
+must stay alert at all times
+and be ready to intervene or
+take control of the vehicle (for
+example, by decelerating, braking,
+or steering) when necessary.
+Failure to observe precautions
+above could result in an accident
+or personal injuries.
+
+●
+
+Driving Assist
+●
+
+Adaptive Cruise Control (ACC)*
+●
+
+Adaptive cruise control (ACC), an
+extension of traditional cruise control,
+uses sensors on a front mmWave radar
+or front camera to detect the relative
+distance and speed of the vehicle
+ahead, so as to maintain the set cruise
+speed or time-base following distance.
+When there are no vehicles ahead,
+the vehicle maintains the set target
+cruise speed. If a vehicle is detected
+ahead, ACC adjusts the vehicle speed
+according to the set following distance.
+CAUTION
+●
+
+●
+
+130
+
+ACC is enabled by default and
+cannot be manually disabled. The
+driver can activate ACC using the
+buttons on the steering wheel.
+See "ACC Activation Methods" for
+details.
+ACC only serves to assist in cruise
+control, and your active steering
+wheel manipulation remains
+necessary for ensuring the correct
+traveling direction of the vehicle.
+
+ACC on: If the conditions for ACC
+activation are met, the driver can
+activate ACC using the steering wheel
+button. If the conditions are not met
+and the driver attempts to activate
+ACC, the instrument cluster will display
+a "Function Unavailable" message.
+ACC activated: The system can
+maintain the set cruise speed or
+automatically adjust the distance
+to the vehicle ahead. Pressing
+the accelerator pedal temporarily
+overrides ACC control, which will
+resume once the pedal is released.
+ACC failure: ACC is not available.
+If the driver attempts activation,
+the instrument cluster will display a
+"Function Unavailable" message.
+
+Meaning
+
+Indicator on
+
+ACC has been turned on but not
+activated yet in the current ignition
+cycle.
+
+ACC on
+
+Indicator on
+
+ACC has been turned on, can be
+activated, and had already been
+activated in the current power cycle.
+The last set cruise speed is displayed
+in the indicator icon.
+
+Active
+
+Indicator on
+
+ACC is active. The cruise speed set is
+displayed in the indicator icon.
+
+Unable to be
+activated/faulty
+
+Indicator on
+
+ACC is not available because it
+cannot be activated or is faulty.
+
+Indicator
+
+ACC on
+
+Activation conditions
+●
+
+EPB is not engaged.
+
+●
+
+The vehicle is in Drive.
+
+●
+
+The vehicle does not slide backwards.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+The trunk, hood, and all doors are
+closed.
+
+CAUTION
+rather than complex urban or
+meandering roads.
+Activation methods
+●
+
+The driver seat belt is fastened.
+The electronic stability control (ESC)
+system is on.
+The vehicle speed is not greater than
+150 km/h.
+
+During the current power cycle, the
+first activation of ACC can only be
+done using button ④. If ACC has been
+activated in a current power cycle,
+pushing rocker switch ② up can also
+activate ACC.
+
+If the vehicle is stationary (zero speed)
+and the brake pedal is pressed or AVH
+is engaged, ACC can be activated.
+If the vehicle is moving (speed greater
+than 0) and the brake pedal is not
+pressed, ACC can be activated.
+The AEB function is not activated.
+CAUTION
+●
+
+The ACC is suitable for highways
+and roads in good conditions,
+
+●
+
+When activating the function via
+button ④, the system sets the current
+speed as the target cruise speed (if the
+current speed is below 30 km/h, it will
+be set to 30 km/h). When activating
+via rocker switch ②, the target cruise
+
+131
+
+04
+USING AND DRIVING
+
+Display
+Status
+
+Function Status
+
+speed is set to the last value before
+exiting the function.
+
+② up/down increases/decreases the
+target cruise speed by 1 km/h each
+time, whereas holding it up/down
+increases/decreases the speed by 5
+km/h successively.
+
+WARNING
+The system cannot automatically
+adjust speed to road and driving
+conditions. You are supposed to
+set target speed as per local traffic
+laws and regulations and respond
+to changes in a timely manner to
+ensure driving safety.
+
+●
+
+WARNING
+●
+
+●
+
+Setting the target cruise speed
+Configuration 1
+●
+
+When ACC is activated, you can set the
+target cruise speed between 30–150
+km/h by moving rocker switch ② up
+or down. Briefly pushing rocker switch
+② up/down increases/decreases the
+target cruise speed by 5 km/h each
+time, whereas holding it up/down
+increases/decreases the speed by 1
+km/h successively.
+
+Configuration 2
+●
+
+When ACC is activated, you can set
+the target cruise speed between 30–
+150 km/h by moving rocker switch
+② up or down. You can customize
+the speed adjustment setting on the
+infotainment touchscreen by tapping
+→ ADAS → Driving Assist → Speed
+Adjustment Mode, and select between
+"Short press ±5 / Long press ±1" or
+"Short press ±1 / Long press ±5".
+●
+
+●
+
+When the speed adjustment setting
+is "Short press ±5 / Long press
+±1", briefly pushing rocker switch
+② up/down increases/decreases the
+target cruise speed by 5 km/h each
+time, whereas holding it up/down
+increases/decreases the speed by 1
+km/h successively.
+When the speed adjustment setting
+is "Short press ±1 / Long press
+±5", briefly pushing rocker switch
+
+132
+
+ACC cannot immediately slow
+down the vehicle to the desired
+speed. Never be over-reliant on
+the system.
+You are supposed to always
+be alert to all possible dangers
+around and intervene or control
+the vehicle whenever necessary,
+for example, by slowing down,
+braking, or steering away as
+appropriate. Failure to observe
+this precaution could impair
+driving safety, resulting in an
+accident and even property loss
+or personal injuries.
+
+Setting following distance
+●
+
+●
+
+Buttons ① and ③ increases and
+decreases the time-based following
+distance. At each setting level, the
+faster the speed, the longer the
+distance to the vehicle ahead.
+ACC increases or decreases the timebased following distance from level
+1 to 4 in sequence, and the default
+setting is level 3.
+
+Cruise control
+●
+
+When no front vehicle obstructing your
+vehicle travel is detected, ACC helps
+maintain the set speed.
+
+Following
+●
+
+When a front vehicle obstructing your
+vehicle travel is detected, ACC helps
+maintain a safe distance to follow and
+lets the vehicle speed up, slow down,
+brake, and start accordingly.
+
+●
+
+●
+
+On the instrument cluster, the followed
+vehicle in front is highlighted with blue
+color. The following distance is fixed
+but varies with vehicle speed and the
+chosen following distance level. See
+"Setting following distance".
+
+●
+
+When active, ACC helps adjust the
+following speed and target when the
+target cuts out or another vehicle
+cuts in and switches to cruise control
+(without distance control) if no new
+following target appears.
+
+●
+
+WARNING
+
+●
+
+Follow-to-stop/start
+●
+
+Under normal driving conditions, ACC
+enables your vehicle to follow the
+vehicle ahead to start or stop:
+
+●
+
+●
+
+ACC automatically accelerates your
+vehicle away from a standstill if the
+vehicle ahead pulls away within a
+short period of time.
+If the vehicle ahead stops for a long
+time, depress the accelerator pedal
+or move rocker switch ② upward to
+start the vehicle.
+
+●
+
+ACC will be canceled and EPB
+engaged after the ACC system holds
+your vehicle at a standstill for too
+long. In that case, you will have to
+disengage EPB and press the brake
+pedal in order to reactivate ACC.
+
+●
+
+ACC Accelerates the Vehicle
+●
+
+The acceleration rate of the ACC is
+linked to the selected driving mode.
+●
+
+●
+
+●
+
+In Sport Mode, the vehicle provides
+faster acceleration.
+In Normal Mode, the vehicle provides
+moderate acceleration.
+In Economic Mode, the vehicle
+provides smooth acceleration.
+
+ACC is unable to deal with
+oncoming traffic.
+ACC may not correctly recognize
+the target if the front vehicle or
+pedestrian is too close.
+On curves, the vehicle may
+follow a wrong target, leading
+to unintended traveling speed
+or direction. You must stay
+focus and take control of the
+vehicle in a timely and correct
+manner whenever noticing such
+situations.
+
+04
+
+To prevent collisions, never be
+over-reliant on ACC adjustment of
+speed and following distance to
+keep a correct and safe distance
+from the front vehicle. You
+are responsible for determining
+and keeping the safe following
+distance.
+You are supposed to always
+be alert to all possible dangers
+around and intervene or control
+the vehicle whenever necessary,
+for example, by slowing down,
+braking, or steering away as
+appropriate. Failure to observe
+this precaution could impair
+driving safety, resulting in an
+accident and even property loss
+or personal injuries.
+
+Adjusting speed with ACC active
+●
+
+Enable or disable this function in
+the infotainment touchscreen→
+→ ADAS → Driving Assist → Adjust
+
+133
+
+USING AND DRIVING
+
+●
+
+●
+
+Be a safe and responsible driver.
+Set the target speed and following
+distance according to local road
+regulations and conditions and
+adjust in a timely manner to
+changes.
+
+Cruise Speed by Accelerator and the
+function is off by default.
+●
+
+●
+
+●
+
+When ACC is activated, you can
+accelerate manually by pressing the
+accelerator pedal; the driver assistance
+system does not brake during this
+process.
+Pressing the accelerator pedal to
+increase current speed rapidly, and
+releasing the pedal to raise the target
+cruise speed.
+If the accelerator pedal is depressed
+until the real-time vehicle speed
+exceeds the target cruise speed, the
+target cruise speed will be reset to
+the real-time speed when the pedal is
+released.
+●
+
+●
+
+●
+
+●
+
+If the target cruise speed is greater
+than 80 km/h, the cruise speed
+setting is not updated when the
+accelerator pedal is released after
+acceleration.
+If the target cruise speed is below
+80 km/h and the real-time speed is
+over 80 km/h after acceleration, the
+cruise speed is set to 80 km/h when
+the accelerator pedal is released.
+If the target cruising speed is less
+than 80 km/h and the real-time
+speed after acceleration is less than
+80 km/h, set the cruising speed to
+the current real-time speed when the
+accelerator pedal is released.
+
+If rocker switch ② is pulled down while
+accelerating, the current speed will be
+reset as the target cruise speed.
+
+Exiting ACC
+●
+
+When ICC is disabled on the
+infotainment touchscreen, ACC can be
+deactivated by pressing button ④ or
+the brake pedal while the vehicle is
+moving. When the vehicle is stationary,
+ACC can only be deactivated by
+pressing button ④.
+
+134
+
+●
+
+When ICC is enabled on the
+infotainment touchscreen, ACC can
+be deactivated by pressing the brake
+pedal while the vehicle is moving.
+
+Inside overtaking prevention (also
+applicable to ICC)*
+●
+
+●
+
+●
+
+The function of inside overtaking
+prevention is only effective when ACC
+is enabled and the vehicle speed is
+above 90 km/h.
+Enable or disable this function on the
+infotainment touchscreen by tapping
+→ ADAS → Driving Assist →
+Inside Overtaking Prevention and the
+function is off by default.
+After being switched on, this feature
+slows the vehicle down to prevent
+overtaking if it is on a slow lane but
+faster than the vehicle on the adjacent
+fast lane.
+
+Speed adjustment on curve (also
+applicable to ICC)
+●
+
+●
+
+●
+
+This feature works only with ACC
+active.
+Enable or disable this function on the
+infotainment touchscreen by tapping
+→ ADAS → Driving Assist →
+Speed Adjustment on Curve and the
+function is off by default.
+With this feature switched on and
+ACC active, the vehicle decelerates as
+appropriate for the curvature before
+entering a curve for driving safety and
+comfort.
+
+System limitations
+●
+
+Exterior ACC sensors
+●
+
+The front mmWave radars and
+cameras are installed at the front
+of the vehicle. Blockage of their
+detection area can compromise
+system performance. In particular,
+if the sensor is covered completely,
+ACC exits and informs the driver
+
+on the instrument cluster. System
+functionality will recover after
+blockage is removed and the vehicle
+is restarted or runs on normal roads
+for a while.
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+The front mmWave radar may have
+a transient failure from detection
+limitations if the vehicle runs in
+circular ramps or tunnels or under
+other special conditions for an
+extended period. The function will be
+recovered after the vehicle is away
+from such conditions.
+The mmWave radar may malfunction
+or misidentify targets due to
+interference from other mmWave
+radars.
+Metal objects, such as rail or metal
+plates used in road construction, may
+interfere with front mmWave radars,
+making it malfunction.
+
+●
+
+●
+
+●
+
+●
+
+Traffic flow and surroundings must be
+heeded for setting and adjusting the
+following distance. Even when ACC is
+properly set, the driver must be able to
+stop the vehicle at any time.
+The ACC system may not be able
+to identify stationary or slow-moving
+objects, such as vehicles, the end
+of traffic, toll booths, motorcycles,
+bicycles, or pedestrians. This means a
+risk of collision and requires the driver
+to beware of the surroundings.
+The ACC system is capable of limited
+braking instead of emergency braking.
+WARNING
+●
+
+Detection may be affected or delayed
+by noises or electromagnetic waves.
+Performance of front mmWave radar
+sensors and cameras may be affected
+by vibration or collision. It is
+recommended to contact a BYD
+authorized dealer or service provider.
+
+Reaching or leaving a curve may delay
+or disturb target selection, causing the
+ACC vehicle to brake late or fail to
+decelerate as expected.
+On roads with sharp curves, such as
+winding roads, the vehicle ahead may
+be out of ACC sensor detection for
+seconds, so ACC may accelerate.
+
+ACC cannot deal with sharp,
+consecutive, and other complex
+curves, so you need to stay aware
+of road conditions ahead and slow
+down or brake in a timely manner
+if necessary.
+
+●
+
+●
+
+ACC is not a collision warning
+or avoidance system and
+therefore cannot replace collision
+prevention warning, collision
+prevention brake, or other active
+safety assist features, which we
+strongly advise you to keep
+switched on (see "Safety Assist"
+for details).
+ACC cannot react to poles,
+bollards, and other obstacles, so
+you need to stay aware of road
+conditions ahead and slow down
+or brake in a timely manner if
+necessary.
+Never be over-reliant on ACC
+for full deceleration and collision
+prevention. You need to stay
+aware of road conditions ahead
+
+135
+
+04
+USING AND DRIVING
+
+●
+
+Detection may be affected or delayed
+in some environments. If the radar
+cross section of the target (for
+example, a bicycle, three-wheeler,
+carriage, pedestrian, e-bicycle, or
+motorcycle) is too small, the system
+may be unable to determine the
+distance to the target ahead,
+resulting in a delayed or no response.
+
+WARNING
+
+●
+
+WARNING
+and brake in a timely manner if
+necessary.
+The vehicle may not be able to
+detour around front targets that
+risk colliding with it, especially
+when the target is stationary or
+when the vehicle is excessive.
+
+●
+
+You are supposed to always
+be alert to all possible dangers
+around and intervene or control
+the vehicle whenever necessary,
+for example, by slowing down,
+braking, or steering away as
+appropriate. Failure to observe
+this precaution could impair
+driving safety, resulting in an
+accident and even property loss
+or personal injuries.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+ACC and its related features may
+operate improperly or deactivate in the
+following situations (including but not
+limited to):
+●
+
+●
+
+●
+
+Vehicle issues (including but not
+limited to improper operations):
+●
+
+●
+
+●
+
+Tire pressure is abnormal.
+
+●
+
+Airbags are abnormal.
+
+●
+
+●
+
+Vehicle speed is greater than 155
+km/h.
+Any door, the hood, or the trunk
+lid is open or faulty.
+
+The vehicle is in any of the
+following states: not in Drive,
+in the process of braking, hill
+descent system/hill hold system/
+traction control system activated,
+colliding with or being collided
+by another vehicle, ignition off.
+
+●
+
+●
+
+The driver assistance system
+malfunctions or is in need of
+servicing.
+
+Low visibility settings such as
+nighttime, rainy, snowy, or foggy
+days, dusty environments, lack
+of lighting, low-light conditions,
+backlighting, and glare
+Road openings, intersections,
+narrow roads, and steep slopes
+Mountain roads and rural roads
+Waterlogged, icy, and snowcovered sections.
+Sharp curves, serpentine curves,
+switchback roads, and other
+high-curvature turns
+Unpaved roads such as muddy
+roads, gravel roads, and off-road
+trails
+Presence of curbs and other lowprofile, static, or nearby obstacles
+
+Vehicles around and other road users
+(including but not limited to):
+●
+
+●
+
+●
+
+●
+
+136
+
+The driver's seat belt is not
+fastened.
+
+Environment factors (including but
+not limited to weather, visibility, road
+conditions):
+●
+
+ACC cannot be activated in special
+driving modes* such as snow mode.
+
+The vehicle's chassis, braking
+system, traction control system,
+or electronic stability system
+malfunctions or is in need of
+servicing.
+
+Congested intersections
+Pedestrians and vehicles weaving
+through the intersection
+Sudden appearance of
+pedestrians, cyclists, and animals
+previously in the blind spot
+Sudden braking of the vehicle
+ahead
+
+●
+
+●
+
+●
+
+●
+
+Pedestrians or other vehicles
+cutting in line, jaywalking or
+road-hogging, merging in from a
+sharp angle, or traveling in the
+wrong way
+Stationary vehicles, upturned
+vehicles, and vehicles with
+irregular shapes, such as flatbed
+trucks, engineering vehicles,
+road maintenance vehicles, and
+vehicles carrying reinforced
+concrete pipes or other external
+cargo
+Front vehicle or adjacent front
+vehicle with any door open or
+things falling off
+
+CAUTION
+rather than complex urban or
+meandering roads.
+●
+
+●
+
+●
+
+Other issues
+●
+
+Include but are not limited to
+other situations listed under
+general system limitations.
+
+●
+
+WARNING
+●
+
+●
+
+ACC is only a driver assistance
+feature, and cautions here
+include only common situations
+affecting its functionality.
+Factors associated with system
+performance are more than these.
+The driver is fully responsible for
+driving safety and must always
+mind surrounding traffic.
+
+●
+
+Use ACC based on your needs,
+traffic, and road conditions.
+CAUTION
+
+●
+
+ACC cannot be activated with ESC
+off.
+●
+
+●
+
+The ACC is suitable for highways
+and roads in good conditions,
+
+It is the driver's responsibility to
+keep distance from the vehicle
+ahead. Set a time-based following
+distance compliant with the
+minimum requirement for the
+local driving environment.
+Pressing the accelerator or brake
+pedal while ACC is active allows
+you to take over the vehicle.
+Therefore, take caution to keep
+a safe distance from the vehicle
+ahead.
+ACC may have no or slow
+responses to a vehicle ahead that
+stops suddenly, resulting in a risk
+of late braking.
+In some cases, such as when
+the preceding vehicle is moving
+too slowly, when your vehicle
+changes lanes too quickly, or
+when the distance from the
+preceding vehicle is too short, the
+system may not have sufficient
+time to reduce the speed or
+issue timely warnings. In such
+cases, the driver must respond
+appropriately and promptly.
+If ACC is activated with the vehicle
+stationary, the system identifies
+any stationary obstacle ahead
+and keeps the vehicle still to
+ensure a safe startup and prevent
+collision. However, this function
+cannot identify all the obstacles,
+so the driver must be alert to
+the front obstacles or other traffic
+participants.
+If a vehicle in an adjacent lane
+is too close to your lane, the
+ACC system, when activated, may
+respond and apply the brakes.
+
+137
+
+04
+USING AND DRIVING
+
+●
+
+Adjacent large vehicle merging
+into the vehicle's lane
+
+CAUTION
+
+CAUTION
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Vehicles coming into your ACC
+vehicle's route and within its
+camera detection range will be
+identified and reacted to as
+targets, which may lead to hard or
+late braking.
+Keep control of the vehicle if
+ACC cannot target the vehicle
+ahead (no highlighted target on
+the instrument cluster).
+
+●
+
+Modifying the vehicle structure,
+such as lowering the chassis, may
+affect the ACC system.
+
+●
+
+●
+
+Do not use ACC when visibility is
+poor, or when driving on slopes,
+winding roads, or wet roads
+(covered in ice/snow or flooded).
+Because speed limit recognition
+could be misled by road
+conditions, always monitor the
+speed limit of the current road
+to ensure compliance with traffic
+laws.
+Make sure to go to a
+BYD authorized dealer or
+service provider for professional
+calibration and checkup of the
+front camera in any of the
+following situations:
+
+●
+
+The front camera or front
+windshield has been removed.
+Wheel alignment has been
+carried out.
+
+The vehicle has experienced a
+collision.
+ACC system performance has
+degraded or the instrument
+cluster has prompted an system
+error.
+
+Intelligent Cruise Control (ICC)*
+
+When the vehicle stops as it
+follows a vehicle ahead, in rare
+cases, the system does not
+recognize the end of the vehicle
+ahead (for example, the rear axle
+of a truck with a high chassis
+or a rear bumper). This means a
+suitable following distance cannot
+be kept and you must stay alert
+and ready to brake at any time.
+
+●
+
+138
+
+●
+
+●
+
+Intelligent cruise control (ICC) assists
+the driver in keeping the vehicle
+within the current lane at speeds
+between 0 and 130 km/h. It is primarily
+intended for use on roads with clear
+lane markings and in good driving
+conditions. When using ICC, the driver
+must control the driving route. The
+driver must keep both hands on the
+steering wheel while the function is
+active and be ready to take manual
+control whenever necessary.
+ICC uses sensors such as radars and
+cameras to monitor the road ahead.
+Based on the detected environment,
+it assists the driver in controlling the
+steering and speed, building upon ACC
+functionality to keep the vehicle in its
+current lane.
+ICC only assists in keeping the vehicle
+within the current lane; it does not
+provide route guidance. When using
+ICC, the driver must always keep
+both hands on the steering wheel,
+take control when route adjustments
+are required, and pay attention to
+instrument cluster and audio alerts.
+The driver must be prepared to take
+immediate corrective action to ensure
+safe driving. If the driver's hands are
+removed from the steering wheel for
+a certain time, a driver disengagement
+alert will be triggered.
+
+ICC indicators
+
+Indicator
+
+Display Status
+
+Meaning
+
+Indicator on
+
+ICC available but not
+activated
+
+Indicator on
+
+ICC activated and operating
+
+Indicator on
+
+ICC fault, unavailable
+
+Activating ICC
+●
+
+ICC is available for activation when
+displays on the instrument.
+●
+
+Pressing button ① to activate ICC.
+If the activation conditions are not
+met (for example, no lane lines),
+ACC will be activated first. Once the
+activation conditions are met, ICC will
+be automatically activated.
+
+WARNING
+●
+
+●
+
+●
+
+●
+
+displays on the instrument
+cluster when ICC is successfully
+activated. Target speed will be shown
+in the indicator
+
+.
+
+Cruise control
+●
+
+ICC assists the driver in keeping the
+vehicle centered in the lane, while
+
+●
+
+Be a safe and responsible driver.
+Set the target speed and following
+distance according to local road
+regulations and conditions and
+adjust in a timely manner to
+changes.
+ICC cannot detect all potential
+hazards so the driver must stay
+aware of road conditions ahead
+and slow down or brake in
+a timely manner if necessary.
+Always keep both hands on the
+steering wheel and remain aware
+of the surroundings, ready to take
+prompt control of the vehicle and
+take corrective measures.
+Do not over-rely on ICC to keep
+the vehicle in the lane. In certain
+situations, such as curves, the
+vehicle may drift towards or
+across lane markings. The driver
+is responsible for maintaining the
+correct lane position.
+The driver is supposed to always
+be alert to all possible dangers
+around and take control of the
+vehicle whenever necessary to
+ensure safe driving.
+
+139
+
+04
+USING AND DRIVING
+
+●
+
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ ADAS → Driving Assist. When
+the vehicle is started, the system
+defaults to previous settings.
+
+supporting all ACC functions such as
+constant-speed cruising and followingdistance control and all ACC operations
+such as adjusting target speed and
+following distance.
+
+Exiting ICC
+●
+
+●
+
+Press the button ① or brake pedal to
+exit if the vehicle is not stationary.
+
+●
+
+●
+
+If the driver's hands are removed from
+the steering wheel for a certain time,
+a driver disengagement alert will be
+triggered.
+
+●
+
+●
+
+After the driver's movement is
+triggered from the three-level
+reminder, the vehicle will actively exit
+the ICC, slow down to brake in the
+lane, and light up the hazard warning
+lights.
+The following actions can interrupt the
+automatic stop:
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Press the button ① to exit if the vehicle
+is stationary.
+
+Driver's motion departure warning*
+●
+
+WARNING
+
+●
+
+Turning off the hazard lights or
+activating a turn signal.
+The driver steps on the accelerator
+pedal and turns the steering wheel at
+the same time.
+
+●
+
+Canceling ICC using the steering
+wheel control button.
+The gear is switched to "P" gear.
+
+In a single power-on cycle, the ICC
+function will be disabled after three
+times of triggering the driver motion
+out of the level 3 alarm, and the
+function can be activated normally
+after the power-up and power-down
+again.
+
+140
+
+The vehicle may not stabilize
+immediately upon ICC activation.
+The driver must keep both hands
+on the steering wheel, stay aware
+of driving conditions, and be
+ready to take control at any time.
+
+The driver is supposed to always
+be alert to all possible dangers
+around and take control of the
+vehicle whenever necessary to
+ensure safe driving.
+ICC can be affected by weather
+conditions, lighting, and lane
+marking visibility. Performance
+degrades significantly in
+situations such as backlight, front
+light, glare, bright light, snow
+covered roads, and roads with
+heavily worn lane markings.
+Do not use the ICC on winding
+roads, icy or slippery curves, or
+under poor weather conditions
+such as dense fog, heavy rain,
+or snow, which may obstruct the
+forward camera's view.
+Speed limit recognition could be
+misled by map updates, vehicle
+connectivity, and road conditions.
+The driver must always observe
+current road speed limits to
+ensure complies with traffic
+regulations.
+CAUTION
+
+●
+
+WARNING
+●
+
+Ensure surrounding conditions
+are safe before activating ICC.
+Avoid over-reliance on the system.
+
+●
+
+Activate ICC only after the vehicle
+is stable (steering wheel centered,
+vehicle aligned in lane, no sharp
+turns).
+ICC activation may fail when
+driving through intersections.
+Try activating the system after
+passing the intersection and
+entering a stable lane.
+
+Intelligent Speed Limit Control (ISLC)
+
+CAUTION
+
+Function overview
+●
+
+●
+
+●
+
+Forward Safety Assist
+Front Collision Warning (FCW)*
+●
+
+When the system detects traffic signs
+such as roundabouts or intersections,
+it will prompt the driver whether to
+adjust the ACC target cruise speed
+accordingly.
+If the speed limit forecast function is
+active and the upcoming speed limit
+differs from the current ACC target
+cruise speed, the system will prompt
+the driver to adjust the target cruise
+speed according to the upcoming
+speed limit. Pressing the SET− or
+RES+ button will adjust the target
+cruise speed to the upcoming speed
+limit. (configurations of the actual
+vehicle prevail).
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Safe distance warning:
+●
+
+The system's operating speed range is
+30–150 km/h.
+
+ISLC setting: infotainment touchscreen
+→
+→ ADAS → Safety Assist.
+
+Forward collision warning (FCW) uses
+the front mmWave radar or cameras
+to detect vehicles, pedestrians, and
+cyclists in front. When detecting a risk
+of collision, the system alerts audibly
+and visually to reduce or avoid the risk
+of collision.
+
+Function overview
+
+Function settings
+●
+
+●
+
+When the vehicle is started, the
+system defaults to previous settings.
+
+With TSR on, ISLC can be enabled or
+disabled depending on your needs.
+
+When the vehicle runs at about 65–
+150 km/h, the system monitors the
+road ahead in real time. If it detects
+the vehicle is following another
+vehicle at a short distance for a
+long time, it issues a safe distance
+warning.
+The indicator on the instrument
+cluster lights up, and a message is
+displayed to alert the driver.
+
+Pre-warning:
+
+This function is disabled by factory
+default.
+
+When TSR is disabled, ISLC also
+ceases to function.
+
+ISLC integrates ACC and TSR.
+Therefore, the precautions of ACC
+and TSR must be followed when
+using ISLC.
+
+●
+
+When the vehicle runs at about 15–
+150 km/h, if the system determines
+a collision risk with a target ahead,
+it issues a pre-warning. The driver
+needs to promptly take appropriate
+actions to ensure safe following
+distance.
+The system issues a visual and
+audible pre-warning. The indicator
+on the instrument cluster lights up, a
+message is displayed, and the buzzer
+sounds.
+
+141
+
+04
+USING AND DRIVING
+
+●
+
+When the traffic sign recognition (TSR)
+system detects that the speed limit is
+different from the ACC target cruise
+speed set by the driver, the system will
+prompt whether to adjust the target
+cruise speed according to the speed
+limit. When the driver presses the
+SET− or RES+ button, the target cruise
+speed will be adjusted to the speed
+limit.
+
+●
+
+●
+
+Emergency warning:
+●
+
+●
+
+If the vehicle runs at about 15–150
+km/h, if the driver does not respond
+appropriately after the pre-warning
+and the collision risk increases, the
+system issues an emergency warning.
+The driver needs to promptly take
+appropriate actions to ensure safe
+following distance.
+
+REMINDER
+●
+
+System limitations
+●
+
+The indicator on the instrument
+cluster lights up, the buzzer alarms,
+a textual prompt is displayed, and
+there is a short braking warning.
+
+FCW may be affected or give no
+response in the following cases,
+including but not limited to:
+●
+
+●
+
+WARNING
+●
+
+FCW is a driver assistance feature.
+Its operation may be affected by
+factors such as vehicle speed,
+sensor accuracy, target type,
+distance to the target, and system
+response delay, which may result
+in delayed warnings, missed
+alerts, or false warnings. FCW can
+not replace the driver's judgment
+and operation.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+You can set the FCW function on the
+infotainment touchscreen by tapping
+→ ADAS → Safety Assist.
+
+●
+
+●
+
+The settings are defined as follows:
+●
+
+●
+
+●
+
+●
+
+OFF: FCW is disabled.
+
+●
+
+Late: FCW is enabled and issues a late
+warning.
+Moderate: FCW is enabled and issues
+a moderate warning.
+Early: FCW is enabled and issues a
+early warning.
+
+●
+
+●
+
+●
+
+●
+
+142
+
+Vehicles, pedestrians, or cyclists that
+approach from the front.
+Vehicles, pedestrians, or cyclists that
+cut obliquely into the vehicle's path.
+Vehicles, pedestrians, or cyclists in
+adjacent lanes.
+Animals.
+Non-standard vehicles, such as water
+trucks, box trucks, and construction
+vehicles.
+
+FCW may be affected or give no
+response in the following cases,
+including but not limited to:
+
+Function settings
+●
+
+The factory default setting is
+moderate.
+
+Poor weather conditions such as rain,
+snow, or fog.
+Poor visibility conditions such as
+nighttime, glare, or direct sunlight.
+Dirty, hazy, damaged or blocked
+sensor.
+The front hood or trunk is not
+properly closed or is opened while
+driving.
+The driver's seat belt is not fastened
+or it is unfastened when the vehicle is
+moving.
+The driver presses the brake pedal.
+The driver presses the accelerator
+pedal hard.
+The drivers frequently switches
+between the accelerator and brake
+pedals.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Modifications to the vehicle, such
+as excessive paint thickness from
+repainting, application of films,
+adhesive tape, or decorative
+elements, may interfere with the
+performance of cameras or mmWave
+radars.
+The system is starting up, for
+example when the vehicle has just
+been powered on or is restarting.
+Scenarios listed under general
+system limitations.
+The system is malfunctioning or
+requires servicing.
+
+In complex traffic situations, FCW may
+not be able to respond correctly to the
+following situations, including but not
+limited to:
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Pedestrians or vehicles move too
+quickly into the sensor's detection
+range.
+
+●
+
+●
+
+●
+
+●
+
+Pedestrians are not detected, due
+to, for example, coverage by special
+clothing or other materials.
+
+The front mmWave radars may
+experience temporary malfunctions
+from detection limitations if the
+vehicle is driven for an extended
+period under special road conditions
+such as circular parking garages or
+tunnels. The function will resume once
+the vehicle leaves such conditions.
+WARNING
+●
+
+●
+
+●
+
+The vehicle is on a sharp curve.
+Detection may be affected or
+delayed in some environments. If
+the radar cross section of the
+target (for example, a bicycle, threewheeler, carriage, pedestrian, ebicycle, motorcycle, or an unusually
+shaped vehicle) is too small, the
+system may be unable to determine
+the distance to the target ahead,
+resulting in a delayed or no response.
+
+Detection may be affected or delayed
+by noises or electromagnetic waves.
+
+Forward collision warning may trigger
+unnecessary warning for water stains
+on the ground, road shadows,
+manhole covers, iron plates or road
+signs.
+
+Pedestrians are obscured by other
+objects.
+Pedestrian outlines are
+indistinguishable from the
+surroundings.
+
+The mmWave radars may
+malfunction or misidentify objects
+due to interference from other
+mmWave radars.
+
+●
+
+Make sure to drive safely
+and observe surrounding traffic
+conditions. FCW is not a substitute
+for the driver's normal judgment
+and operation.
+If FCW gives an alarm, the
+driver must brake based on
+traffic conditions to decrease
+vehicle speed or steer away from
+obstacles.
+If the vehicle travels too close to
+the vehicle ahead for too long,
+a safety distance warning will
+be given. If the vehicle ahead
+brakes suddenly, collision may be
+unavoidable.
+As the pedestrian protection
+function cannot overcome the
+restrictions of some physical
+conditions, it may not fully work
+within the speed range specified
+by the system. Therefore, the
+responsibility to use brakes timely
+
+143
+
+04
+USING AND DRIVING
+
+●
+
+The ESC function is disabled or ESC
+fault indicator is on.
+
+WARNING
+
+WARNING
+
+and effectively always lies in
+the driver. Whether a warning is
+issued in pedestrian protection
+scenarios depends on the actual
+situation.
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+In pedestrian protection
+scenarios, the system cannot
+guarantee the complete
+prevention of accidents and
+severe injuries.
+
+●
+
+●
+
+There may also be unnecessary
+alarm intervention in case
+of malfunctions in the
+pedestrian protection system,
+such as angular misalignment
+of the radar/multi-function video
+controller.
+Do not try to test FCW with
+carton, iron plate, dummy and
+other objects. The system may not
+work properly and thus result in
+accidents.
+It is recommended to go to
+a BYD authorized dealer or
+service provider for professional
+calibration of the mmWave
+radars* in case of any of the
+following situations:
+
+●
+
+●
+
+The mmWave radar or front
+camera is removed.
+Toe-in or rear camber has
+been adjusted during wheel
+alignment.
+The vehicle experienced a
+collision.
+
+ACC system performance has
+degraded or become abnormal.
+
+Use FCW based on your needs,
+traffic, and road conditions.
+REMINDER
+
+The pedestrian protection
+function may trigger unwanted
+alarms in some complex
+situations, for example, on curved
+main roads.
+
+●
+
+144
+
+●
+
+FCW cannot guarantee a warning
+in all cases. In complex traffic,
+the system cannot always
+clearly identify all the vehicles,
+pedestrians or cyclists.
+When the radar or front camera
+is covered with dirt or foreign
+objects, a corresponding message
+will appear on the instrument
+cluster. In this case, remove
+the obstructions as instructed as
+contamination or obstruction may
+cause sensor blindness. When
+the sensor is dirty or covered
+by foreign matter, the forward
+collision warning is disabled. After
+clearing, the forward collision
+warning is normal.
+
+Automatic Emergency Braking (AEB)*
+●
+
+●
+
+AEB uses the front mmWave radar
+or the camera to detect vehicles,
+pedestrians and cyclists ahead. When
+detecting a risk of serious collision,
+the system automatically applies
+braking pressure to assist in collision
+avoidance or impact reduction.
+When the vehicle runs at 4 km/h-150
+km/h, AEB continuously monitors the
+forward driving environment in realtime. When detecting a risk of collision
+with vehicles, pedestrians or cyclists
+ahead, the system automatically
+applies braking pressure to decelerate
+the vehicle.
+
+●
+
+WARNING
+●
+
+●
+
+WARNING
+It is strongly recommended that
+not to disable the AEB function.
+If it is disabled, the vehicle will
+be unable to assist the driver
+in reducing vehicle speed or
+avoiding/mitigating collisions.
+REMINDER
+●
+
+This function is enabled as
+delivered from the factory.
+
+System limitations
+●
+
+AEB is only activated when the vehicle
+speed exceeds 4 km/h. This feature is
+designed to reduce the risk of collision
+but does not guarantee collision
+
+Targets that may not be responded
+include, but are not limited to:
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Vehicles, pedestrians, or cyclists that
+approach from the front.
+Vehicles, pedestrians, or cyclists that
+cut obliquely into the vehicle's path.
+Vehicles, pedestrians, or cyclists in
+adjacent lanes.
+Animals.
+Non-standard vehicles, such as water
+trucks, box trucks, and construction
+vehicles.
+
+AEB may be affected or inoperative
+under the following conditions,
+including but not limited to:
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Poor weather conditions such as rain,
+snow, or fog.
+Poor visibility conditions such as
+nighttime, glare, or direct sunlight.
+Poor road conditions such as pits,
+bumps, slippery surfaces, or steep
+slopes.
+Dirty, hazy, damaged or blocked
+sensor.
+The front hood or trunk is not
+properly closed or is opened while
+driving.
+The driver is not wearing a seat belt
+or has unbuckled it.
+The driver presses the accelerator
+pedal hard.
+The drivers frequently switches
+between the accelerator and brake
+pedals.
+
+145
+
+04
+USING AND DRIVING
+
+Braking is influenced by multiple
+variables, including the vehicle's
+speed, sensor accuracy, object
+type, spatial relationship to the
+target, system response time,
+braking efficiency, and tire status.
+Braking may occur incorrectly if
+the system misidentifies objects.
+AEB can not replace the driver's
+judgment and operation.
+
+Enable or disable AEB on the
+infotainment touchscreen by tapping
+→ ADAS → Safety Assist.
+
+●
+
+●
+
+AEB is a driver assistance feature
+not designed to prevent collisions
+but rather to assist the driver in
+avoiding or mitigating collisions.
+
+Function settings
+●
+
+avoidance at all speeds. Please note
+that the system does not guarantee
+that it can be triggered accurately
+under every working condition. Please
+drive carefully.
+
+During emergency braking, the
+instrument cluster displays a braking
+indicator and a prompt message
+"Emergency braking", and an audible
+alarm is triggered simultaneously.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+The ESC function is disabled or ESC
+fault indicator is on.
+Modifications to the vehicle, such
+as excessive paint thickness from
+repainting, application of films,
+adhesive tape, or decorative
+elements, may interfere with the
+performance of cameras or mmWave
+radars.
+
+●
+
+●
+
+●
+
+The system is starting up, for
+example when the vehicle has just
+been powered on or is restarting.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Detection may be affected or delayed
+by noises or electromagnetic waves.
+
+System performance may be reduced
+in the following cases, including but
+not limited to:
+●
+
+Strong front bumper impact from
+accidents or other causes.
+Excessive wear of the brake pads or
+braking system malfunction.
+
+Scenarios listed under general
+system limitations.
+
+●
+
+The system is malfunctioning or
+requires servicing.
+
+●
+
+Improperly inflated or worn out tires.
+
+●
+
+Unqualified tires installed.
+
+●
+
+Snow chains installed.
+
+In complex traffic situations, AEB may
+not be able to respond correctly to the
+following situations, including but not
+limited to:
+●
+
+The mmWave radar may malfunction
+or misidentify targets due to
+interference from other mmWave
+radars.
+
+●
+
+Pedestrians or vehicles move too
+quickly into the sensor's detection
+range.
+Pedestrians are obscured by other
+objects.
+Pedestrian outlines are
+indistinguishable from the
+surroundings.
+
+●
+
+●
+
+Pedestrians are not detected, due
+to, for example, coverage by special
+clothing or other materials.
+The vehicle is on a sharp curve.
+Detection may be affected or
+delayed in some environments. If
+the radar cross section of the
+target (for example, a bicycle, threewheeler, carriage, pedestrian, ebicycle, motorcycle, or an unusually
+shaped vehicle) is too small, the
+system may be unable to determine
+the distance to the target ahead,
+resulting in a delayed or no response.
+
+146
+
+●
+
+●
+
+Use of a small spare tire or tire repair
+kit.
+
+●
+
+Heavy loads.
+
+●
+
+The vehicle is in break-in period.
+
+AEB may trigger unnecessary braking
+for water stains on the ground, human
+silhouettes, road shadows, manhole
+covers, iron plates or road signs.
+The front mmWave radars may
+experience temporary malfunctions
+from detection limitations if the
+vehicle is driven for an extended
+period under special road conditions
+such as circular parking garages or
+tunnels. The function will resume once
+the vehicle leaves such conditions.
+AEB cannot be activated in special
+driving modes* such as towing and
+snow mode.
+To avoid unnecessary repeated
+braking, AEB will not be triggered
+again within tens of seconds after the
+initial activation.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+WARNING
+
+Be sure to drive safely and
+keep eyes on the surrounding
+traffic conditions. Under no
+circumstances shall AEB be used
+as a substitute for the driver's
+judgement and operation.
+
+calibration of the mmWave radars
+in any of the following situations:
+
+As the pedestrian protection
+function cannot overcome the
+restrictions of some physical
+conditions, it may not fully work
+within the speed range specified
+by the system. Therefore, the
+responsibility to use brakes timely
+and effectively always lies in the
+driver. Whether a braking is issued
+in pedestrian protection scenarios
+depends on the actual situation.
+In pedestrian protection
+scenarios, the system cannot
+guarantee the complete
+prevention of accidents and
+severe injuries.
+The pedestrian protection
+function may trigger unwanted
+braking in some complex
+situations, for example, on curved
+main roads.
+There may also be unnecessary
+braking intervention in case
+of malfunctions in the
+pedestrian protection system,
+such as angular misalignment
+of the radar/multi-function video
+controller.
+Do not attempt to test the
+PEB system on your own using
+objects such as carton, iron plate,
+dummy, etc. The system may not
+work properly and thus result in
+accidents.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+The mmWave radar or front
+camera is removed.
+Toe-in or rear camber has
+been adjusted during wheel
+alignment.
+The vehicle experienced a
+collision.
+ACC system performance has
+degraded or become abnormal.
+
+Use AEB based on your needs,
+traffic, and road conditions.
+REMINDER
+
+●
+
+●
+
+●
+
+04
+USING AND DRIVING
+
+●
+
+WARNING
+
+During an emergency warning,
+the system will not activate AEB
+if the driver has already taken
+evasive action, such as steering,
+accelerating, or braking firmly.
+AEB cannot guarantee a braking
+in all cases. In complex traffic,
+the system cannot always
+clearly identify all the vehicles,
+pedestrians or cyclists.
+When the radar or front camera
+is covered with dirt or foreign
+objects, a corresponding message
+will appear on the instrument
+cluster. In this case, remove
+the obstructions as instructed as
+contamination or obstruction may
+cause sensor blindness. IF AEB is
+off because that sensor is dirty or
+covered with foreign objects, clear
+the sensor to make it function
+normally.
+
+Make sure to go to a
+BYD authorized dealer or
+service provider for professional
+
+147
+
+Traffic Sign Recognition (TSR)
+●
+
+The traffic sign recognition (TSR)
+system identifies speed limit signs on
+the road through the multi-purpose
+camera. When the speed limit icon
+on the instrument cluster lights up,
+it means the vehicle speed should be
+within range.
+
+●
+
+●
+
+●
+
+●
+
+Function overview
+●
+
+TSR contains: Speed limit information
+function (SLIF), road sign information
+(RSI)*, speed limit forecast (SLF)*, and
+intelligent speed assistance (ISA).
+●
+
+●
+
+●
+
+●
+
+Speed limit information function
+(SLIF): detects speed limit
+information by using cameras or
+map* data and lights up the speed
+limit indicator on the instrument
+cluster.
+
+●
+
+●
+
+Road sign information (RSI)*: detects
+road sign information by using
+cameras or map* data and lights
+up the road sign indicator on the
+instrument cluster.
+
+148
+
+Intelligent speed assistance (ISA):
+enable/disable visual and/or audible
+alerts when the vehicle speed exceeds
+the detected speed limit.
+Speed limit warning (SLW): The audible
+alert when the vehicle exceeds the
+speed limit can be quickly enabled or
+disabled from the status bar at the top
+of the infotainment touchscreen.
+
+●
+
+Intelligent speed assistance (ISA):
+alerts against speeding with a speed
+limit indicator on the instrument
+cluster or a audible alarm, when the
+vehicle speed exceeds the detected
+limit.
+
+The function is enabled by default.
+
+Audible alert for speed limit change:
+enable/disable an audible alert when
+the detected speed limit changes.
+
+●
+
+●
+
+Map* data is updated regularly to
+ensure system performance.
+The traffic sign recognition system
+does not control the vehicle
+speed. The control over the
+vehicle always vests in the driver.
+Always drive properly.
+The front camera must not be
+blocked or exposed to strong
+lights. The function recovers once
+conditions return to normal. If it
+does not, it is recommended to
+contact a BYD authorized dealer
+or service provider.
+If TSR malfunctions and is
+unavailable, have the system
+repaired immediately.
+
+System limitations
+●
+
+●
+
+Speed limit forecast (SLF)*: switches
+this feature on or off
+
+●
+
+Speed limit forecast (SLF)*: uses
+highway and urban expressway map*
+data to obtain the speed limit of
+the road ahead and displays a speed
+limit indicator on the instrument
+cluster to preview the upcoming limit
+and the distance to it.
+
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ ADAS → Safety Assist.
+
+When TSR is on, SLIF and RSI* are
+enabled, while SLF* and ISA can be
+switched on or off according to needs.
+
+REMINDER
+
+Function settings
+●
+
+When TSR is off, neither TSR or any
+related feature is enabled.
+
+As a driver assistance system, TSR may
+not respond to all traffic, weather,
+visibility, road conditions.
+
+●
+
+The detection of speed limit signs is
+easily interfered by the environment.
+Situations that may lead to failure
+or performance degradation of the
+system include but are not limited to:
+●
+
+●
+
+●
+
+●
+
+common situations affecting the
+TSR function. Factors associated
+with system performance are
+more than these. Be sure to
+mind traffic around and respond
+in a timely manner to control
+the vehicle. The driver is fully
+responsible for driving safety.
+
+The front windscreen is dirty or
+fogged, or the front cameras are
+blocked.
+The light changes suddenly, such as
+when entering or exiting a tunnel.
+The speed limit signs are unclear,
+distorted, inclined, reflective, partly
+blocked, or covered.
+
+CAUTION
+●
+
+Visibility is poor due to snow, rain, or
+fog.
+Weight or width limit signs are not
+in standard size as per national
+regulations.
+●
+
+●
+
+●
+
+●
+
+The system may obtain incorrect
+speed limit information due to time
+limitations of map-based* data. This
+may occur, for example, during road
+construction, when the posted speed
+limit has changed, or when speed
+limit signs are newly added or
+removed.
+Inaccurate vehicle locating in
+complex road conditions, such as
+multi-layered elevated roads and
+paralleled main and side roads
+
+System operation may be affected
+by cracked windshields within the
+front camera's field of view, dyed or
+improperly coated windshield glass,
+reflective objects on the dashboard,
+and interference with camera sight.
+WARNING
+●
+
+●
+
+TSR cannot assist in speed
+control. Do not be over-reliant on
+it.
+
+Situations where lane lines may
+not be identified include, but are
+not limited to:
+●
+
+Unclear speed limit signs.
+
+●
+
+Incomplete speed limit signs.
+
+Situations that may result in
+detection failure of the front
+camera or late function activation
+include but are not limited to:
+●
+
+●
+
+●
+
+Camera coming off, loosely
+installed, or blocked.
+Extreme weather, such as rain,
+snow, and smog.
+
+TSR may not work, work
+improperly, or deactivate itself
+when:
+●
+
+●
+
+●
+
+The driver assistance system
+is starting up, for example
+when the vehicle has just
+been powered on or the driver
+assistance system is restarting.
+Situations mentioned in General
+System Limitations happen.
+The driver assistance system
+malfunctions or requires
+servicing.
+
+TSR is only an assistance feature,
+and cautions here include only
+
+149
+
+04
+USING AND DRIVING
+
+●
+
+WARNING
+
+Side Safety Assist
+
+●
+
+Lane Departure Assist (LDA)*
+●
+
+●
+
+●
+
+●
+
+When the vehicle unintentionally
+departs from its current lane, LDA
+alerts the driver or assists in steering
+the vehicle back into the lane.
+Lane departure assist (LDA) includes
+two sub-functions: lane departure
+warning (LDW) and lane departure
+prevention (LDP). The system's
+operating speed range is 65–150 km/h.
+Lane departure warning (LDW): The
+system detects lane markings and
+the vehicle's position within the lane
+using cameras and other sensors. If
+the vehicle unintentionally drifts out
+of its lane without a driver steering
+input (significant steering wheel or
+turn signal operation), the system
+issues a warning via instrument cluster
+display (lane marking on the departure
+side shown in red), steering wheel
+vibration, or an audible alert to help
+reduce lane departure risks.
+Lane departure prevention (LDP): The
+system detects lane markings and the
+vehicle's position within the lane using
+cameras and other sensors. If the
+vehicle unintentionally drifts out of its
+lane without a driver steering input
+(significant steering wheel rotation
+or turn signal operation), the system
+issues a warning via instrument cluster
+display (lane marking on the departure
+side shown in blue) and applies
+steering assistance to guide the vehicle
+back into the lane, helping reduce lane
+departure risks.
+
+Function settings
+●
+
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ ADAS → Safety Assist.
+
+150
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+The LDA alert mode is set to steering
+wheel vibration by factory default and
+can be changed to Sound, Vibration, or
+Sound + Vibration.
+LDA default sensitivity level is set as
+"Moderate". In case of fatigue driving,
+the system automatically switches to
+"High". Restarting the vehicle restores
+sensitivity to "Moderate".
+OFF: no LDA functions active.
+Warning: only LDW enabled, no
+steering intervention.
+Correction: only LDP enabled, steering
+intervention applied.
+All activated: Activating both the lane
+departure warning (LDW) and lane
+departure prevention (LDP) at the
+same time.
+The system restores the default
+settings when the vehicle is started.
+REMINDER
+●
+
+●
+
+●
+
+●
+
+●
+
+LDA is suppressed if a turn signal
+is used and the vehicle changes
+lane as indicated by the turn
+signal.
+If the driver continuously drives
+over lane markings, LDA will be
+suppressed.
+LDP will deactivate if the driver
+forcefully presses the brake or
+accelerator pedal, or makes
+significant steering inputs.
+LDA is suppressed if any door,
+the hood, or the trunk is open or
+faulty.
+The function will temporarily
+suspend operation if any object
+blocks the camera or if it is
+exposed to strong lights. The
+function recovers once conditions
+return to normal. If not, have
+
+●
+
+REMINDER
+the system repaired in a timely
+manner.
+●
+
+●
+
+●
+
+While LDP is activated, the driver
+must keep both hands on the
+steering wheel, otherwise the
+system will audibly prompt the
+driver to take over the steering
+wheel.
+
+●
+
+●
+
+●
+
+System limitations
+●
+
+●
+
+LDA is a driver assistance system and
+may not function under all traffic,
+weather, visibility, road, or vehicle
+conditions.
+
+●
+
+●
+
+●
+
+Dirty or fogged front windshield, or
+blocked front camera.
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Glaring from direct sunlight,
+reflection in puddles, or oncoming
+vehicles
+Sudden changes in light, such as
+when the vehicle is entering or
+exiting a tunnel
+
+Confusing or unclear lane markings,
+for example when old and new lines
+overlap or are temporarily altered
+during road construction.
+
+The vehicle is driving on steep slopes
+or sharp curves, following too closely
+behind another vehicle, or when
+the vehicle ahead blocks the lane
+markings.
+
+Poor road conditions, for example
+after road spraying, or wet/slippery
+surfaces following rain or snow.
+Excessive or insufficient lateral
+deviation speed of the vehicle.
+Other conditions that affect or
+reduce the vehicle's steering
+performance happen.
+
+The system operation may be affected
+by cracked windshields within the
+field of view of the front camera,
+dyed or incorrectly coated windshield,
+reflective objects placed on the
+dashboard, or any other interference
+with camera sight.
+
+Lane markings obscured by direct
+sunlight or tree shadows.
+Poor visibility on snowy, rainy, or
+foggy days.
+
+Lanes are too narrow, the number
+of lanes increases or decreases,
+lane markings change suddenly
+(for example, on a ramp or exit),
+or in situations of complex line
+arrangements.
+
+The system may be unable to correct
+in time due to slippery road surfaces or
+excessive lateral deviation speed, such
+as:
+●
+
+The detection of land markings is
+easily interfered by the environment.
+Situations that may lead to failure
+or performance degradation of the
+system include but are not limited to:
+
+Lane markings are unclear, too thin,
+worn, blurred or covered by dirt or
+snow.
+
+WARNING
+●
+
+●
+
+For your safety, do not test LDA
+functions intentionally.
+Do not be over-reliant on LDA
+functions. LDW only serves to alert
+for lane departure and cannot
+assist in steering control.
+
+151
+
+04
+USING AND DRIVING
+
+is displayed
+When LDA fails,
+on the instrument cluster
+with an audible alert and a
+prompt message. Contact a BYD
+authorized dealer or service
+provider.
+
+Rapid changes in lane markings, such
+as lane splits, crossings, or merges.
+
+CAUTION
+
+WARNING
+●
+
+●
+
+LDA is only a driver assistance
+feature, and limitations and
+cautions listed here include only
+common situations affecting its
+functionality. Factors associated
+with system performance are
+more than these. The driver must
+stay aware of the surroundings
+and take necessary control
+measures promptly if the function
+is suppressed or deactivated. The
+driver is fully responsible for
+driving safety.
+
+●
+
+●
+
+LDA may not work, may work
+improperly, or may deactivate
+itself when:
+●
+
+Use LDA based on your needs,
+traffic, and road conditions.
+
+●
+
+●
+
+CAUTION
+●
+
+●
+
+●
+
+Disabling LDA is recommended
+under any of the following
+circumstances:
+●
+
+Driving in a sporty style
+
+●
+
+Severe weather conditions
+
+●
+
+On uneven roads
+
+Unclear lane lines
+
+●
+
+Incomplete lane lines
+
+Situations that may result in
+detection failure of the camera
+or late activation of the function
+include but are not limited to:
+●
+
+●
+
+●
+
+152
+
+Camera coming off, loosely
+installed, or blocked;
+The vehicle is running under
+extreme weather, such as rain,
+snow, or smog.
+Partially or completely blocked
+camera lens.
+
+The driver assistance system
+is starting up, for example
+when the vehicle has just
+been powered on or the driver
+assistance system is restarting.
+Situations mentioned in General
+System Limitations happen.
+The driver assistance system
+malfunctions or requires
+servicing.
+
+Emergency Lane Keeping Assist (ELKA)*
+●
+
+Situations where lane lines may
+not be identified include, but are
+not limited to:
+●
+
+LDW and LDP cannot be
+activated in special driving
+modes* such as towing and
+snow mode.
+
+●
+
+When the vehicle unintentionally
+departs from the current roadway or
+lane and there is a collision risk with
+a vehicle approaching from the rear
+in an adjacent lane or with oncoming
+traffic in the opposite lane, ELKA
+assists in steering correction to help
+avoid or mitigate a potential collision.
+Emergency lane keeping assist (ELKA)
+detects lane markings and road edges
+ahead with sensors such as cameras
+and detect vehicles in adjacent
+lanes with mmWave radars. If the
+system determines that the driver
+unintentionally departs from the road
+or is at risk of doing so, and there is
+a collision risk with a detected target
+vehicle, it assists in steering correction
+to help the vehicle stay in its current
+lane. This helps prevent unintentional
+road departures and reduces the
+risk of collision with oncoming or
+overtaking vehicles in adjacent lanes.
+
+Function settings
+●
+
+REMINDER
+
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ ADAS → Safety Assist.
+●
+
+This function is enabled as delivered
+from the factory.
+
+BYD authorized dealer or service
+provider.
+System limitations
+●
+
+●
+
+OFF: ELKA will not operate.
+
+●
+
+On: ELKA is active.
+REMINDER
+
+●
+
+●
+
+If the turn signal is activated and
+the driver steers in the indicated
+direction, ELKA will be suppressed
+when the vehicle is departing
+toward the road edge or toward
+the opposite lane with oncoming
+traffic present (subject to the
+actual vehicle configuration).
+If the driver continuously drives
+over lane markings or the road
+edge, ELKA will be suppressed.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+If there is a risk of deviation from
+the road* or side collision but
+corrective steering could result
+in a collision with an obstacle
+along the new path, ELKA will not
+intervene.
+The front camera must not be
+blocked or exposed to strong
+lights. The function recovers once
+conditions return to normal. If it
+does not, it is recommended to
+contact a BYD authorized dealer
+or service provider.
+If a malfunction occurs, the
+indicator
+will illuminate in
+the instrument cluster and ELKA
+will be unavailable. Contact a
+
+●
+
+●
+
+●
+
+●
+
+Dirty or fogged front windshield, or
+blocked front camera.
+Glaring from direct sunlight,
+reflection in puddles, or oncoming
+vehicles
+Sudden changes in light, such as
+when the vehicle is entering or
+exiting a tunnel
+Lane markings obscured by direct
+sunlight or tree shadows.
+Unidentifiable road edge with grass,
+soil, or curb.
+Poor visibility on snowy, rainy, or
+foggy days
+Confusing or unclear lane markings,
+for example when old and new lines
+overlap or are temporarily altered
+during road construction.
+Rapid changes in lane markings, such
+as lane splits, crossings, or merges.
+Lane markings are unclear, too thin,
+worn, blurred or covered by dirt or
+snow.
+Lanes are too narrow, the number
+of lanes increases or decreases,
+lane markings change suddenly
+(for example, on a ramp or exit),
+or in situations of complex line
+arrangements.
+
+153
+
+04
+USING AND DRIVING
+
+●
+
+ELKA will deactivate if the driver
+forcefully presses the brake or
+accelerator pedal, or makes
+significant steering inputs.
+
+ELKA's detection of lane markings,
+road edges, and obstacles is sensitive
+to the environment. Situations
+that may lead to no intervention,
+inappropriate intervention, or reduced
+performance of the system include but
+are not limited to:
+
+●
+
+●
+
+The vehicle is driving on steep slopes
+or sharp curves, following too closely
+behind another vehicle, or when
+the vehicle ahead blocks the lane
+markings.
+
+The system may miss, misidentify, or
+delay obstacle detection due to factors
+such as the type, position, timing,
+or occlusion of obstacles, resulting
+in delayed or failed intervention.
+Scenarios include:
+
+●
+
+●
+
+●
+
+●
+
+●
+●
+
+●
+
+●
+
+Large vehicles ahead block the
+detection area of the radar or
+camera.
+Obstacles move quickly or are at
+close range into the front or side of
+the vehicle.
+Fences, water barriers, traffic cones,
+or other obstacles in the vehicle's
+front lateral or rear lateral areas that
+the system may fail to detect.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Obstacles block the radar or
+camera's detection area, such as
+vehicles, pedestrians, or cyclists in
+the front lateral or rear lateral areas.
+Obstacles in the front lateral or
+rear lateral areas with low visual
+contrast against the surrounding
+environment.
+Targets in the front lateral or rear
+lateral areas that can only be
+detected after the vehicle changes
+lanes.
+
+●
+
+Targets in the front lateral or rear
+lateral are located on a curve.
+Other conditions outside the
+detection capability or range of the
+radar or camera.
+
+The system may be unable to correct
+in time due to slippery road surfaces or
+excessive lateral deviation speed, such
+as:
+
+154
+
+Excessive or insufficient lateral
+deviation speed of the vehicle.
+Driving on sharp curves.
+Other conditions that affect or
+reduce the vehicle's steering
+performance happen.
+System operation may be affected
+by cracked windshields within the
+front camera's field of view, dyed or
+improperly coated windshield glass,
+reflective objects on the dashboard,
+and interference with camera sight.
+WARNING
+
+●
+
+●
+
+Poor road conditions, for example
+after road spraying, or wet/slippery
+surfaces following rain or snow.
+
+●
+
+For your safety, do not test the
+ELKA function intentionally.
+The ELKA function only assists
+in steering correction to return
+the vehicle to its original lane
+when there is a collision risk
+due to unintended road* or lane
+departure. It cannot continuously
+control the vehicle to remain in
+the center of the lane. Do not rely
+on ELKA to avoid side collisions.
+ELKA is only a driver assistance
+feature, and limitations and
+cautions listed here include only
+common situations affecting its
+functionality. Factors associated
+with system performance are
+more than these. The driver must
+stay aware of the surroundings
+and take necessary measures
+promptly when encountering
+potential hazards. The driver must
+be fully responsible for driving
+safety.
+Use ELKA based on your needs,
+traffic, and road conditions.
+
+CAUTION
+●
+
+Situations that may result in
+detection failure of the camera
+or late alarm include but are not
+limited to:
+●
+
+●
+
+●
+
+●
+
+Extreme weather, such as rain,
+snow, and smog.
+Partially or completely blocked
+camera lens.
+
+●
+
+●
+
+●
+
+MmWave radar(s) come off, are
+loosely installed, or are blocked.
+
+●
+
+●
+
+When a target in the driver's blind spot
+is detected, the system gives a warning
+to remind the driver of safe driving.
+The function is enabled by default.
+The blind spot detection (BSD) system
+uses sensors such as radars to detect
+targets such as vehicles or cyclists
+in the driver's blind spot. When the
+vehicle is traveling at about 15–150
+km/h, the side mirror indicator flashes
+if BSD detects a target in the blind
+area. If the driver toggles the turn
+signal lever at this time, the side
+mirror indicator on the target side,
+the instrument indicator, and the lightcolored radar wave on the same side
+of the instrument will flash, with an
+audible alarm given (optional) to warn
+the driver of a possible collision.
+
+Extreme weather, such as rain,
+snow, and smog.
+The vehicle encounters certain
+metal guardrails or similar road
+conditions.
+ELKA cannot be activated in
+special driving modes* such as
+snow mode.
+
+ELKA may not work, may work
+improperly, or may deactivate
+itself when:
+●
+
+●
+
+●
+
+●
+
+The vehicle is at an intersection.
+The driver assistance system
+is starting up, for example
+when the vehicle has just
+been powered on or the driver
+assistance system is restarting.
+Situations mentioned in General
+System Limitations happen.
+The driver assistance system
+malfunctions or requires
+servicing.
+
+REMINDER
+●
+
+●
+
+Do not attach any objects to
+the side mirror lens, as it
+may interfere with the normal
+operation of BSD.
+The driver should ensure the
+normal operation of the BSD
+system, keeping the BSD radar
+sensors in good condition. For
+example, if they are covered in
+dirt, snow or other obstructions,
+they need to be cleared right
+away.
+
+155
+
+04
+USING AND DRIVING
+
+Situations that may result in
+detection failure of mmWave
+radars or late alarms include, but
+are not limited to:
+●
+
+●
+
+Camera coming off, loosely
+installed, or blocked.
+
+Blind Spot Detection (BSD)*
+
+REMINDER
+In towing mode*, BSD does not
+work.
+
+●
+
+●
+
+●
+
+Influence of vibration or collision
+on the side BSD radar sensor
+calibration can degrade system
+performance. In this case, contact
+a BYD authorized dealer or service
+provider.
+
+●
+
+●
+
+Function settings
+●
+
+●
+
+●
+
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ ADAS → Safety Assist.
+
+The system is malfunctioning or
+requires servicing.
+Poor lighting conditions, such as
+glare or reflections, may cause the
+system to incorrectly detect obstacles.
+For example, railroad tracks, gantries,
+height restriction bars, traffic signs,
+or reflective road studs may be
+misidentified as obstacles, triggering
+an unintended warning.
+BSD cannot be activated if special
+driving modes* such as snow mode is
+enabled.
+WARNING
+●
+
+This function is enabled as delivered
+from the factory.
+When the vehicle is started, the system
+defaults to previous settings.
+
+System limitations
+●
+
+●
+
+BSD is a driver assistance system and
+may not function under all traffic,
+weather, visibility, road, or vehicle
+conditions.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+BSD and its related features may
+operate improperly or deactivate in the
+following situations (including but not
+limited to):
+●
+
+●
+
+●
+
+Poor visibility conditions such as
+rain, snow, fog, heavy smoke, etc.
+Driving on sharp curves.
+The vehicle speed is less than 15
+km/h.
+The vehicle is overtaking the
+preceding vehicle or encountering an
+oncoming vehicle.
+
+The system is starting up, for example
+when the vehicle has just been
+powered on or is restarting.
+Scenarios listed under general system
+limitations.
+
+156
+
+When the BSD system gives a
+warning, the driver should avoid
+lane changes toward the warningindicated side. The driver should
+ensure that lane changes are
+made in a safe manner at all
+times.
+BSD can not replace interior
+rearview mirror and side mirrors.
+You are supposed to always
+be alert to all possible dangers
+around and intervene or control
+the vehicle whenever necessary,
+for example, by slowing down,
+braking, or steering away as
+appropriate. Failure to observe
+this precaution could impair
+driving safety, resulting in an
+accident and even property loss
+or personal injuries.
+
+Door open warning (DOW)*
+●
+
+When detecting a risk of collision
+when opening the door, the system
+gives a warning to alert the driver,
+reducing the possibility of collision
+and improving safety. The function is
+enabled by default.
+
+●
+
+The door open warning (DOW) system
+detects targets on both sides of the
+vehicle such as vehicles and cyclists
+using sensors such as radars. When the
+vehicle is stationary with power-on or
+drives slowly at a speed below 2 km/h,
+the alarm indicator on the side mirror
+lights up when DOW detects that there
+is a risk of collision when opening
+the door. The indicator remains on
+until DOW is deactivated, alerting the
+driver to the risk. If the driver opens
+the door at this time, the indicator
+on the corresponding side flashes,
+accompanied by a audio prompt,
+reminding the driver to pay attention
+to the collision risk.
+
+●
+
+System limitations
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+The driver should ensure the
+proper functioning of DOW and
+maintain the condition of the
+radar installation areas in good
+condition. Any obstructions such
+as mud, snow, or other coverings
+should be promptly removed.
+
+Vibration or collision may affect
+the calibration of the DOW's side
+assist radars, which will degrade
+the system performance. In this
+case, contact a BYD authorized
+dealer or service provider.
+
+Function settings
+●
+
+●
+
+Do not attach any objects to
+the side mirror lens, as it
+may interfere with the normal
+operation of DOW.
+
+In towing mode, DOW does not
+work.
+
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ ADAS → Safety Assist.
+The function is enabled by default.
+
+DOW and its related features may
+operate improperly or deactivate in the
+following situations (including but not
+limited to):
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Poor visibility conditions such as
+rain, snow, fog, heavy smoke, etc.
+The vehicle stops at a turning point
+or near a wall.
+There is a large vehicle behind
+the vehicle, which blocks the radar
+detection area of the vehicle.
+There are small targets or slow
+moving targets.
+The target speed is too high or
+there is turning behavior, such as
+the target vehicle changing lanes
+to the rear of the vehicle, or other
+vehicles suddenly changing lanes
+and entering the detection area
+behind the vehicle.
+
+The system is starting up, for example
+when the vehicle has just been
+powered on or the driver assistance
+system is restarting.
+Scenarios listed under general system
+limitations.
+The system is malfunctioning or
+requires servicing.
+Poor lighting conditions, such as
+glare or reflections, may cause the
+system to incorrectly detect obstacles.
+For example, railroad tracks, gantries,
+height restriction bars, traffic signs,
+or reflective road studs may be
+misidentified as obstacles, triggering
+an unintended warning.
+
+157
+
+04
+USING AND DRIVING
+
+●
+
+DOW is a driver assistance system and
+may not function under all traffic,
+weather, visibility, road, or vehicle
+conditions.
+
+●
+
+REMINDER
+●
+
+When the vehicle is started, the system
+defaults to previous settings.
+
+(RCW) system monitors the rear driving
+environment in real time using sensors
+such as radars and cameras. The
+system issues a warning when a rearend collision risk is detected.
+
+WARNING
+●
+
+●
+
+●
+
+●
+
+●
+
+DOW cannot detect objects
+behind other vehicles or
+obstacles.
+DOW cannot replace the use
+of interior and exterior rearview
+mirrors or manual visual
+inspections by drivers and
+passengers. Active observation of
+the door opening environment
+before getting off is the
+most effective measure and
+responsibility for drivers and
+passengers to ensure personal
+safety.
+
+●
+
+DOW may give a warning when
+there is no risk of collision. Stay
+alert and monitor traffic to decide
+if action is needed.
+
+●
+
+DOW can only prompt the
+collision risk through warning,
+but cannot avoid the collision
+accident.
+You are supposed to always
+be alert to all possible dangers
+around and intervene or control
+the vehicle whenever necessary,
+for example, by slowing down,
+braking, or steering away as
+appropriate. Failure to observe
+this precaution could impair
+driving safety, resulting in an
+accident and even property loss
+or personal injuries.
+
+Rear Safety Assist*
+Rear Collision Warning (RCW)*
+●
+
+●
+
+The system issues a warning to the
+driver when a collision from behind is
+detected while moving forward.
+When the vehicle is traveling below
+150 km/h, the rear collision warning
+
+158
+
+During warning, the interior ambient
+lights and the front left/right ambient
+lights on the corresponding side are
+steady on, and the red area at the rear
+of the vehicle image on the instrument
+cluster is highlighted. In addition to
+issuing a warning to the driver on
+the instrument cluster, the vehicle
+simultaneously activates the hazard
+warning lights to alert following drivers
+of a potential collision risk.
+When reversing, the RCW system does
+not work.
+WARNING
+●
+
+●
+
+●
+
+●
+
+RCW is a driver assistance feature.
+Its operation may be affected by
+factors such as vehicle speed,
+target type, distance to the target,
+driving environment, and system
+response delay, which may result
+in delayed warnings, missed
+alerts, or false warnings. RCW
+cannot replace the driver's driving
+and judgment.
+The driver must ensure the
+normal operation of RCW, keeping
+its radars in good condition. For
+example, dirt, snow, or other
+obstructions need to be cleared
+right away.
+In towing mode*, RCW does not
+work.
+Vibration or collision may affect
+the calibration of the RCW's rear
+assist radars, which will degrade
+the system performance. In this
+case, contact a BYD authorized
+dealer or service provider.
+
+Function settings
+
+●
+
+●
+
+●
+
+obstacle type, position, or timing,
+which may result in no warning or a
+delayed warning.
+
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ ADAS → Safety Assist.
+This function is disabled as delivered
+from the factory.
+
+●
+
+When the vehicle is started, the system
+defaults to previous settings.
+
+●
+
+System limitations
+●
+
+●
+
+The RCW system only takes effect
+when the vehicle is stationary or
+moving forward. When reversing, the
+RCW system does not work.
+
+●
+
+The system may fail to issue a warning
+in the following situations (including
+but not limited to):
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Poor visibility conditions such as
+rain, snow, fog, heavy smoke, etc.
+
+●
+
+Any door, the hood, or the trunk lid is
+open or faulty.
+The driver turns the steering wheel,
+or the vehicle has a risk of lateral
+instability (such as excessive steering
+wheel angle or high steering rate).
+
+●
+
+●
+
+●
+
+The driver brakes hard.
+The system is starting up, for
+example when the vehicle has just
+been powered on or the driver
+assistance system is restarting.
+Scenarios listed under general
+system limitations.
+The system is malfunctioning or
+requires servicing.
+
+In the following situations (including
+but not limited to), the system may fail
+to detect, misidentify, or experience
+delayed detection of obstacles due
+to factors such as rear obstructions,
+
+●
+
+There is a large vehicle behind the
+vehicle, which blocks the detection
+area of the radars or cameras of the
+vehicle.
+There are situations where the
+vehicle's rear is obstructed, or the
+obstacle has low contrast with
+the forward visibility environment,
+leading to unclear, inaccurate, or
+incomplete detection of the obstacle.
+The vehicle or the rear target is in a
+curve.
+The vehicle's rear has a target that
+can only be detected after the vehicle
+changes lanes.
+High-speed objects, such as fastmoving vehicles or sudden rearapproaching vehicles.
+The vehicle is reversing.
+Other conditions outside the
+detection capability or range of the
+radar or camera.
+
+Poor lighting conditions, such as
+glare or reflections, may cause the
+system to incorrectly detect obstacles.
+For example, railroad tracks, gantries,
+height restriction bars, traffic signs,
+or reflective road studs may be
+misidentified as obstacles, triggering
+an unintended warning.
+RCW cannot be activated in special
+driving modes* such as snow mode.
+WARNING
+●
+
+RCW is a driver assistance feature.
+Its operation may be affected by
+factors such as vehicle speed,
+
+159
+
+04
+USING AND DRIVING
+
+●
+
+RCW is a driver assistance system and
+may not function under all traffic,
+weather, visibility, road, or vehicle
+conditions.
+
+Poor weather conditions such as rain,
+snow, or fog.
+
+WARNING
+
+●
+
+target type, distance to the
+target, driving environment, and
+system response delay. RCW only
+provides reminder assistance and
+cannot replace the driver's driving
+and judgment. Do not rely heavily
+on the warning issued by the RCW
+system. RCW cannot replace the
+driver's driving and judgment.
+●
+
+●
+
+●
+
+WARNING
+●
+
+RCW can only remind the collision
+risk through the reminder, and
+can not avoid the collision
+accident or reduce the collision
+injury. When the vehicle issues a
+warning, the driver should take
+immediate safety measures to
+prevent the vehicle from further
+danger.
+RCW may be delayed, missed, or
+falsely triggered due to system
+limitations.
+You are supposed to always
+be alert to all possible dangers
+around and intervene or control
+the vehicle whenever necessary,
+for example, by slowing down,
+braking, or steering away as
+appropriate. Failure to observe
+this precaution could impair
+driving safety, resulting in an
+accident and even property loss
+or personal injuries.
+
+When the vehicle is reversing, the RCTA
+system detects the vehicles traveling
+in the blind spot at the back. The
+system gives a warning when it is
+detected that there is a risk of collision
+between the vehicle and the rear
+lateral crossing vehicle, pedestrians
+or riders. The RCTA operating speed
+range is 0–15 km/h.
+
+160
+
+RCTA is a driver assistance
+feature. Its operation may be
+affected by factors such as
+vehicle speed, sensor accuracy,
+target type, distance to the
+target, driving environment, and
+system response delay, which
+may result in delayed warnings,
+missed alerts, or false warnings.
+The driver must stay aware
+of the surroundings and take
+necessary measures promptly
+when encountering potential
+hazards.
+
+Function settings
+●
+
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ ADAS → Safety Assist.
+
+System limitations
+●
+
+●
+
+Rear Cross Traffic Alert (RCTA)*
+●
+
+When the system gives a warning,
+the instrument cluster displays light
+gray radar waves on the corresponding
+side of the vehicle, textual prompts,
+audible alarm and voice broadcast,
+and triggers target object rendering to
+alert the driver of potential risks.
+
+RCTA is a driver assistance system
+and may not function under all traffic,
+weather, visibility, road, or vehicle
+conditions.
+The system may fail to issue a warning
+in certain scenarios, including but not
+limited to the following:
+●
+
+●
+
+Targets are outside the mmWave
+radar's detection range.
+Poor visibility conditions such as
+nighttime, rain, snow, heavy fog, etc.
+
+●
+
+The function is disabled.
+
+●
+
+The vehicle is not in Reverse gear.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+System initialization has not been
+complete yet.
+
+Scenarios listed under general
+system limitations.
+The system is malfunctioning or
+requires servicing.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+In towing mode*, RCTA does not work.
+Vibration or collision may affect
+the calibration of mmWave radars,
+resulting in degraded system
+performance. In this case, contact
+a BYD authorized dealer or service
+provider.
+Unnecessary warning may be issued in
+too bright or reflective conditions due
+to puddles, shadows, manhole covers,
+metal plates, or road signs.
+RCTA cannot be activated in special
+driving modes* such as snow mode.
+
+●
+
+The vehicle coming from behind
+changes the lane suddenly.
+The target vehicle is approaching
+from behind at a high speed.
+The vehicle drives at sharp turns,
+slopes, or other settings.
+The target is obscured.
+The vehicle is running under severe
+weather, such as rain or snow. Radar
+are coming off, loosely installed,
+or blocked; The vehicle encounters
+certain metal guardrails or similar
+road conditions.
+Detection may be affected or
+delayed in some environments. If
+the radar cross section of the
+target (for example, a bicycle, threewheeler, carriage, pedestrian, ebicycle, motorcycle, or an unusually
+shaped vehicle) is too small, the
+system may be unable to determine
+the distance to the target ahead,
+resulting in a delayed or no response.
+The mmWave radar may malfunction
+or misidentify targets due to
+interference from other mmWave
+radars.
+
+04
+
+WARNING
+
+●
+
+●
+
+●
+
+RCTA is only a driver assistance
+feature, and limitations and
+cautions listed here include only
+common situations affecting its
+functionality. Factors associated
+with system performance are
+more than these. The driver must
+stay aware of the surroundings
+and take necessary measures
+promptly when encountering
+potential hazards. The driver must
+be fully responsible for driving
+safety.
+Influence of weather, road
+conditions, and other factors may
+cause RCTA to fail or lead to late
+warning.
+Use RCTA based on your needs,
+traffic, and road conditions.
+RCTA may be delayed, missed, or
+falsely triggered due to system
+limitations.
+
+Rear Cross Traffic Braking (RCTB)*
+●
+
+RCTB is used if the vehicle meets
+another vehicle crossing the road
+when leaving a vertical/slanted
+parking space. It gives a warning and
+helps the driver brake to prevent
+
+161
+
+USING AND DRIVING
+
+●
+
+●
+
+The system is starting up, for
+example when the vehicle has just
+been powered on or is restarting.
+
+In the following situations, the system
+may fail to detect, misidentify, or
+delay detecting obstacles due to rear
+occlusion, target type, position, timing,
+or other factors, leading to no warning
+or delayed warning. This includes but
+is not limited to:
+●
+
+●
+
+collision, especially when the visual
+field of the driver is blocked by the
+vehicle parking beside. The RCTB
+operating speed range is 0–10 km/h.
+●
+
+●
+
+●
+
+When braking, the instrument cluster
+displays light gray radar waves on the
+corresponding side of the vehicle and a
+message to alert the driver of potential
+risks.
+
+●
+
+●
+
+●
+
+WARNING
+●
+
+RCTB serves as a driver assistance
+function only, which helps the
+driver avoid or reduce the impact
+of collisions.
+
+●
+
+Braking is influenced by
+multiple variables, including
+the vehicle's speed, sensor
+accuracy, object type, spatial
+relationship to the target, system
+response time, braking system
+efficiency, and tire status. Braking
+may occur incorrectly if the
+system misidentifies objects.
+The driver must stay aware
+of the surroundings and take
+necessary measures promptly
+when encountering potential
+hazards.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Function settings
+Enable or disable the function on the
+infotainment touchscreen by tapping
+→ ADAS → Safety Assist.
+
+System limitations
+●
+
+●
+
+●
+
+●
+
+●
+
+RCTB is a driver assistance system
+and may not function under all traffic,
+weather, visibility, road, or vehicle
+conditions.
+The system may fail to brake in certain
+scenarios, including but not limited to
+the following:
+●
+
+Targets are outside the mmWave
+radar's detection range.
+
+162
+
+The function is set to "OFF" or
+"Warning only".
+The vehicle is not in Reverse gear.
+The accelerator pedal is deeply
+pressed.
+System initialization has not been
+complete yet.
+The system is starting up, for
+example when the vehicle has just
+been powered on or is restarting.
+Scenarios listed under general
+system limitations.
+The system is malfunctioning or
+requires servicing.
+
+In the following situations, the system
+may fail to detect, misidentify, or
+delay detecting obstacles due to rear
+occlusion, target type, position, timing,
+or other factors, leading to no braking
+or delayed braking. This includes but is
+not limited to:
+
+●
+
+●
+
+Poor visibility conditions such as
+nighttime, rain, snow or heavy fog.
+
+●
+
+The vehicle coming from behind
+changes the lane suddenly.
+The target vehicle is approaching
+from behind at a high speed.
+The vehicle drives at sharp turns,
+slopes, or other settings.
+The target is obscured.
+The vehicle is running under severe
+weather, such as rain or snow. Radar
+are coming off, loosely installed,
+or blocked; The vehicle encounters
+certain metal guardrails or similar
+road conditions.
+Detection may be affected or delayed
+in some environments. If the radar
+cross section of the target (for
+example, a bicycle, three-wheeler,
+carriage, pedestrian, e-bicycle, or
+motorcycle) is too small, the system
+
+may be unable to determine the
+distance to the target ahead,
+resulting in a delayed or no response.
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+The mmWave radar may malfunction
+or misidentify targets due to
+interference from other mmWave
+radars.
+
+●
+
+In towing mode*, RCTB does not work.
+Vibration or collision may affect
+the calibration of mmWave radars,
+resulting in degraded system
+performance. In this case, contact
+a BYD authorized dealer or service
+provider.
+Unnecessary braking may occur in
+bright or reflective conditions due to
+puddles, shadows, manhole covers,
+metal plates, or road signs.
+To avoid unnecessary repeated
+braking, RCTB will not be triggered
+again within tens of seconds after the
+initial activation.
+
+Use RCTB based on your needs,
+traffic, and road conditions.
+RCTB may be delayed, missed,
+or triggered unnecessarily due to
+system limitations.
+
+Driver Monitoring System
+(DMS)
+The driver monitoring system (DMS),
+including fatigue and distraction driving
+warnings, is designed to monitor and
+assess the driving status locally by taking
+cabin photos with the system's camera.
+Based on the results, it reminds the driver
+of safe and careful driving.
+How to Use
+●
+
+RCTB cannot be activated if special
+driving modes* such as snow mode is
+enabled.
+
+The camera for DMS is mounted on
+the A-pillar of the driver side. Make
+sure the camera is not obstructed,
+otherwise, DMS will fail to work.
+
+WARNING
+●
+
+●
+
+RCTB is only used as a
+driving assistance function,
+and limitations and cautions
+listed here include only
+common situations affecting its
+functionality. Factors associated
+with system performance are
+more than these. The driver must
+stay aware of the surroundings
+and take necessary measures
+promptly when encountering
+potential hazards. The driver must
+be fully responsible for driving
+safety.
+Influence of weather, road
+conditions, and other factors may
+cause RCTB to fail or lead to late
+braking.
+
+●
+
+To enable or disable DMS, go to the
+infotainment touchscreen →
+→
+Drive → Cabin Perception.
+
+Activation Conditions
+●
+
+●
+
+DMS enabled.
+Camera unobstructed and functioning
+normally.
+
+163
+
+04
+USING AND DRIVING
+
+●
+
+WARNING
+
+Functions
+
+●
+
+Fatigue driving warning
+●
+
+When the vehicle speed meets the
+activation conditions and the fatigue
+driving warning is enabled, the system
+monitors the driver's state. If signs
+of fatigue are detected, such as eye
+closure or prolonged driving, it alerts
+the driver through a visual warning
+on the instrument cluster, the voice
+assistant, or an audible alarm.
+
+●
+
+●
+
+●
+
+●
+
+Distraction driving warning
+●
+
+When the vehicle speed meets
+the activation conditions and the
+distraction driving warning is enabled,
+the system monitors the driver's state.
+If signs of distraction are detected,
+such as failing to look ahead for a
+period of time without steering or
+turn signal operation, it alerts the
+driver through a visual warning on the
+instrument cluster, the voice assistant,
+or an audible alarm.
+REMINDER
+Clean the DMS camera lens with a
+clean and soft cloth and exercise
+caution to prevent any damage to
+the surface.
+
+●
+
+●
+
+●
+
+●
+
+The driver monitoring system is only
+an auxiliary system and is not capable
+of effective recognition and alarmraising in all situations. Make sure
+to drive safely, observe surrounding
+traffic conditions, and obey local laws
+and regulations regarding driving.
+The proper functioning and accuracy
+of DMS can be affected by a number of
+situations, including but not limited to:
+●
+
+The in-vehicle camera permission is
+not enabled.
+
+164
+
+The camera is obstructed.
+The camera is directly exposed to
+strong light.
+Part of the driver's face is exposed to
+light or the complete facial features
+are hard to recognize.
+The driver wears infrared-blocking
+glasses or glasses with thick lenses.
+The driver wears a mask or objects
+that covers the face.
+The driver is not properly seated or
+the driver's face is in the blind spot of
+the camera.
+WARNING
+
+●
+
+Pull over as soon as possible
+when you feel tired.
+
+Direct Tire Pressure
+Monitoring System
+●
+
+Precautions
+●
+
+Driver monitoring assistance is
+disabled.
+
+●
+
+The direct Tire Pressure Monitoring
+System (TPMS) is an auxiliary system
+that monitors tire pressure in real time
+to improve vehicle safety and comfort
+and reduce tire wear and energy
+consumption due to insufficient tire
+pressure.
+You can navigate to the driving
+information bar by pressing the
+button on the steering wheel and to
+the tire pressure display screen by
+pressing the button again.
+
+Tire pressure system alarm
+●
+
+When the pressure of any tire is
+lower than 80% of the standard tire
+pressure and the system is running, the
+tire pressure fault warning light lights
+up and the tire pressure value turns
+yellow. In that case, it is recommended
+
+to check for slow air leakage and
+inflate the tire to the correct pressure
+value.
+●
+
+●
+
+When the temperature of any tire
+is above 85°C for three consecutive
+minutes, the tire pressure system
+gives a high temperature alarm,
+and the temperature value of the
+corresponding tire turns yellow. It
+is recommended to stop the vehicle
+and wait for the tire temperature to
+decrease before further driving.
+
+scrapping. Serious tire damage
+can lead to traffic accidents,
+resulting in serious injuries or
+deaths.
+CAUTION
+●
+
+●
+
+WARNING
+●
+
+●
+
+The system does not stop vehicle
+traveling in the event of abnormal
+tire pressure. Therefore, each time
+before driving, check whether
+the tire pressure meets the
+requirements specified by the
+manufacturer. If not, do not
+drive, otherwise vehicle damage
+or personal injury can occur.
+If pressure is found to be
+abnormal while driving, check
+the tire pressure immediately. If
+the low pressure warning light
+comes on, avoid sharp turns or
+emergency braking, and reduce
+vehicle speed, pull it over to the
+curb and stop as soon as possible.
+Driving with low tire pressure can
+cause permanent damage to tires
+and increase the likelihood of tire
+
+●
+
+●
+
+The running time of the tire
+pressure monitoring module is
+related to the daily travel distance
+and other factors.
+The monitoring module regularly
+transmits tire pressure and
+other information to the display.
+Therefore, if the tire pressure
+drops suddenly or there is a flat
+tire, the monitoring module will
+not transmit data to the display
+until the next monitoring. In this
+case, the vehicle may be out
+of control. If there is a flat tire
+and monitoring fails to inform,
+or if you feel that there are
+some tire problems, stop driving
+immediately instead of waiting for
+the display to signal an alarm.
+Incorrectly installed monitoring
+module affects the air tightness of
+the tire. It is recommended that
+the installation and replacement
+of the pressure monitoring
+module be carried out by
+professional technicians of a
+BYD authorized dealer or service
+provider in accordance with the
+requirements of the installation
+manual.
+Since tire pressure varies with
+regional temperatures, inflate
+or deflate the tires according
+to the values displayed on
+the instrument cluster and the
+standard tire pressure values.
+
+165
+
+04
+USING AND DRIVING
+
+When the system is running, if a fault
+occurs, the tire pressure fault warning
+light is solid on after flashing, and
+the message "No Signal" or "Please
+check TPMS" is displayed on the
+instrument cluster. In that case, check
+the tire pressure monitoring module,
+and check for any surrounding
+electromagnetic source nearby. If the
+alarm persists for a long time, please
+contact a BYD authorized dealer or
+service provider.
+
+WARNING
+
+CAUTION
+The tire pressure monitoring
+system may be disturbed by
+non-BYD approved electrical
+accessories on the vehicle. This is
+not a tire pressure system failure.
+
+●
+
+The tire pressure system needs
+to be matched again after
+replacement of wheel rims or
+spare tires* or tire rotations. Go
+to a BYD authorized dealer or
+service provider to re-match the
+tire pressure.
+
+●
+
+Acoustic Vehicle Alerting
+System (AVAS)
+System Function
+The acoustic vehicle alerting system
+(AVAS) refers to the broadcast to
+pedestrians near the vehicle when it is
+traveling at low speed.
+●
+
+When driving forward:
+●
+
+●
+
+●
+
+●
+
+The alert volume increases with
+vehicle speed in the range of 0 km/h
+to 20 km/h.
+The alert volume decreases with
+vehicle speed in the range of 20 km/h
+to 30 km/h.
+At speeds above 30 km/h, the
+broadcast sound stops automatically.
+
+The vehicle makes a continuous and
+balanced prompt sound when moving
+in reverse.
+
+Disabling/Enabling the System
+●
+
+To turn on or off* the engine
+sound simulator, slide down from the
+top of the infotainment touchscreen
+to access the shortcut screen (not
+supported in some regions).
+
+166
+
+WARNING
+●
+
+●
+
+●
+
+The AVAS pause switch* can only
+be used if there are no other
+road users within a short distance,
+and no audio prompt is needed
+considering the surroundings (for
+example, in a traffic jam or on the
+motorway). As long as pedestrians
+may appear around the vehicle,
+the AVAS needs to be turned on.
+If the vehicle is running at low
+speed with AVAS turned off, it is
+unable to alert pedestrians to the
+vehicle approaching, decreasing
+vehicle safety.
+If the AVAS prompt sound cannot
+be heard when driving at a low
+speed, stop the vehicle in a
+relatively safe and quiet place,
+open a window, then drive at
+a constant speed of 20 km/h
+in Drive and check whether an
+audio prompt can be heard from
+the front of the vehicle. If it is
+confirmed that there is no sound,
+contact a BYD authorized dealer
+or service provider to deal with it.
+
+Around View Monitor
+(AVM)*
+The around view monitor (AVM) system,
+also known as the 360-degree imaging
+system, provides real-time image (bird'seye view) by seamlessly stitching images
+from four wide-angle cameras installed at
+the front, rear, left, and right sides of the
+vehicle. This helps the driver understand
+the surrounding blind spots including
+areas close to the ground.
+Enabling AVM
+Engaging manually
+
+●
+
+●
+
+●
+
+To access the AVM screen, press the
+AVM button on the steering wheel.
+Shift into Reverse and the AVM screen
+is automatically displayed to show the
+rear view.
+→ Vehicle Image
+You can also tap
+on infotainment touchscreen to access
+the AVM screen.
+
+●
+
+With the infotainment touchscreen
+turned on, the AVM is automatically
+activated when the vehicle is shifted
+from Park to Reverse for the first time.
+
+Triggered by radars
+●
+
+AVM is automatically activated when
+the radars detect obstacles around the
+vehicle.
+
+Triggered by turn signal*
+●
+
+●
+
+AVM Icon
+
+When the vehicle is in Drive and the
+speed is ≤ 15 km/h, enabling the turn
+signals automatically triggers the AVM.
+When the speed is ≥ 30 km/h, the AVM
+automatically exits.
+
+Name
+AVM setting
+Parking radar
+Dual view
+Floating window
+
+Switching perspectives
+●
+
+●
+
+Tap the front/back/right/left areas
+of the vehicle model to switch the
+displayed perspective.
+In the single front and rear views,
+double-tap the image section to switch
+to a wide-angle full-screen view.
+Switching views
+●
+
+to switch between 2D dual view
+Tap
+and 2D single view.
+
+Radar displaying
+
+167
+
+04
+USING AND DRIVING
+
+Triggered in Drive*
+Operating AVM
+
+You can enable or disable the turn
+signal trigger function via Sidebar
+→ Trigger Settings → Low-speed
+steering linkage.
+
+●
+
+Tap the radar icon
+to enable or
+disable the radar display in the AVM
+screen. When the radar display is
+enabled, the radar visually indicates
+the distance between the vehicle and
+obstacles on the screen, accompanied
+by audio alerts* to remind the driver of
+potential hazards and enhance driving
+safety.
+
+WARNING
+blind spots in front of and behind
+the vehicle. The surroundings of
+the vehicle should be observed
+in other ways during the parking/
+driving process, so as to avoid
+accidents.
+●
+
+Transparent around view
+●
+
+●
+
+Tap the vehicle model to switch
+between transparent and nontransparent vehicle images. When
+the vehicle speed is ≥ 30 km/h,
+the transparent around view is
+automatically disabled.
+In each power-on cycle, the image
+before last power-off is displayed
+on the AVM screen. Foreign bodies
+shown may be inconsistent with
+the actual ones in the underbody
+and surrounding blind areas. The
+underbody image update will begin
+only after the vehicle has started to run
+and will be complete when the vehicle
+has been driven beyond its length.
+
+●
+
+●
+
+●
+
+AVM settings
+●
+
+Tap
+on the sidebar to enter the
+AVM setting screen where you can
+set triggering ways or restore default
+settings.
+
+●
+
+WARNING
+●
+
+●
+
+168
+
+This system uses wide-angle
+fisheye cameras, so the object
+on the display screen may
+appear somewhat deformed in
+comparison with the actual
+object.
+The system is only to be used
+for parking/driving assistance. It
+is not safe to rely solely on
+this system to park or drive the
+vehicle, because there are some
+
+●
+
+●
+
+When the side mirrors are not
+fully extended, do not use the AVM
+system; when using the system
+for parking/driving, ensure that all
+the vehicle doors are closed.
+The distance to an object
+displayed on the AVM screen may
+be different from the distance
+perceived subjectively, especially
+when the object is closer to the
+vehicle. Assess the distance in
+various ways.
+Cameras are installed on the front
+bumper, on the lower parts of
+the side mirrors, and above the
+rear license plate. Make sure the
+cameras are unobstructed.
+To prevent impairing camera
+performance, avoid spraying
+directly on the cameras with highpressure water. Wipe any water or
+dust off the camera in time.
+Protect the cameras from any
+impact to prevent damage or
+malfunction.
+After the vehicle is powered on,
+if you press the AVM start button
+or shift into Reverse while the
+infotainment system is not fully
+activated, the output on the AVM
+screen will be delayed or the
+screen will flash. This is a normal
+part of the camera power-on
+process.
+The AVM system provides
+transparent AVM view to show
+
+WARNING
+
+WARNING
+
+the image below the vehicle. This
+function is only for assisting in
+observation of area below the
+vehicle during parking/driving.
+Investigation of foreign objects
+below the vehicle and dangerous
+situations should be carried out
+in any other manner to ensure
+the safety of personnel and the
+vehicle.
+
+●
+
+●
+
+●
+
+●
+●
+
+Parking Assist
+●
+
+●
+
+●
+
+●
+
+●
+
+During vehicle parking, the parking
+assist system detects obstacles by
+sensors, and prompts the driver with
+the proximity of obstacles by an image
+on the infotainment touchscreen and a
+speaker alarm.
+The parking assist system helps
+with reversing. Pay attention to the
+environment behind and around the
+vehicle during reversing.
+When you reverse the vehicle, a
+reversing image will be displayed
+on the infotainment touchscreen
+automatically.
+For your driving safety, when the
+reversing image is displayed, all
+buttons will be disabled except some
+volume and calls-related buttons.
+After reversing ends, the interface will
+be restored.
+
+Do not place any articles within
+the sensors' working range.
+To prevent sensor malfunction, do
+not wash the sensor area with
+water or steam.
+When no camera is available,
+a "No video signal detected"
+message is displayed.
+
+04
+
+Parking Sensor Switch
+●
+
+●
+
+●
+
+To turn the parking sensors on or off,
+go to infotainment touchscreen →
+→ ADAS → Parking Assist.
+When the ignition is switched on,
+the parking assist system is enabled
+automatically.
+When the parking assist system is
+enabled, the vehicle is not in Park,
+and the EPB and AVH are released,
+the obstacle detection mode of the
+parking assist system is enabled. When
+enabled, the system raises an alarm
+if obstacles are found surrounding the
+vehicle; when disabled, it does not.
+
+Sensor Type
+●
+
+●
+
+When the sensor detects an obstacle,
+an image is displayed on the
+infotainment touchscreen according to
+the location of the obstacle and its
+distance from the vehicle.
+When the driver conducts parallel
+parking or reverse parking, the
+sensor measures the distance between
+the vehicle and the obstacle
+and communicates this information
+through the infotainment touchscreen
+
+169
+
+USING AND DRIVING
+
+When the vehicle runs at a low
+speed, the transparent AVM view
+function is affected by speed
+fluctuation or multiple stops,
+so there will be misalignment
+between the images below the
+vehicle and that outside the
+vehicle.
+
+When the vehicle speed is over 10
+km/h, the parking assist system
+will cease to operate.
+
+and the speaker. Be aware of the
+surroundings when using this system.
+① Front right sensor*
+② Front left corner sensor*
+③ Rear right corner sensor
+
+Distance Display and Speaker
+When the sensor detects an obstacle,
+the location of the obstacle and its
+approximate distance from the vehicle
+are displayed on the infotainment
+touchscreen, and the speaker beeps.
+
+④ Rear center sensors
+⑤ Rear left corner sensor
+
+Working example of center sensors
+Approximate Distance
+(mm)
+
+Touchscreen Display
+Example
+
+Alarm
+
+About 700 to 1,200
+
+Slow
+
+About 400 to 700
+
+Fast
+
+About 200 to 400
+
+Continuous
+
+Working example of corner sensors
+Approximate Distance
+(mm)
+About 400 to 600
+
+170
+
+Touchscreen Display
+Example
+
+Alarm
+
+Fast
+
+Approximate Distance
+(mm)
+
+Touchscreen Display
+Example
+
+About 200 to 400
+
+Alarm
+
+Continuous
+
+CAUTION
+●
+
+The system has a blind spot
+range of 0–200 mm with reduced
+detection accuracy and less
+precise alerts. Alerts within 0–200
+mm are for reference only.
+
+04
+
+All sensors are activated upon reversing.
+The illustration shows the sensors'
+detection range. Sensors have a range
+limitation, so drivers must check the
+surroundings before slowly reversing the
+vehicle.
+
+REMINDER
+●
+
+Configuration 1
+●
+
+●
+
+Configuration 2
+●
+
+The parking assist system is
+only for assistance, and is not a
+substitute for personal judgment.
+Be sure to operate the vehicle
+based on your observations.
+Sensors will not work properly
+if accessories or other objects
+are placed within their detection
+range.
+In some cases, the system cannot
+operate properly and will fail
+to detect certain objects as
+the vehicle approaches them.
+Therefore, be sure to observe
+the vehicle's surroundings at all
+times. Do not rely solely upon the
+system.
+Failure of the reversing radar
+system
+
+* is indicated by
+
+a message on the instrument
+cluster and a beep, contact a
+BYD authorized dealer or service
+provider for inspection as soon as
+
+171
+
+USING AND DRIVING
+
+Working Sensors and Detection Range
+
+REMINDER
+
+●
+
+possible in the event of the error
+message.
+
+●
+
+●
+
+Sensor Detection Information
+●
+
+Certain vehicle conditions and
+surroundings may affect the sensors'
+ability to accurately detect obstacles.
+Detection accuracy may be affected if:
+●
+
+There is snow or frost on the sensor.
+
+●
+
+The sensor is masked in any way.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+There is dirt, water or fog on the
+sensor.
+
+●
+
+●
+
+The vehicle leans significantly to one
+side or is overloaded.
+The vehicle is moving on particularly
+bumpy roads, slopes, gravel or grass.
+
+The shape and material of obstacles
+may prevent sensors from detecting
+them, especially the following:
+
+The sensor has been repainted.
+The vicinity is noisy due to honking
+of vehicles, motorcycle engines,
+air brakes of large vehicles, or
+other noises that produce ultrasonic
+waves.
+
+Cotton, snow, and other materials
+that absorb radio waves
+Any object with sharp edges and
+corners
+Low obstacles
+High obstacles facing outwards
+towards the vehicle
+
+●
+
+Any object under the bumper
+
+●
+
+Any object close to the vehicle
+
+●
+
+●
+
+Electric wires, fences, and ropes
+
+Persons near the vehicle (depending
+on the type of clothing)
+
+If an image is displayed on the
+infotainment touchscreen* or there is a
+beep, it may be that the sensor detects
+an obstacle or is interfered. If the issue
+persists, go to a BYD authorized dealer
+or service provider for inspection.
+CAUTION
+●
+
+There's another vehicle with parking
+assist system nearby.
+
+To prevent sensor malfunction, do
+not wash the sensor area with
+water or steam.
+
+The vehicle is fitted with a tow eye.
+The bumper or the sensor was hit
+hard.
+
+Driving Safety Systems
+
+The vehicle is approaching a high or
+zigzag curb.
+
+For better driving safety, the
+following driving safety systems
+works automatically based on driving
+conditions. However, these systems only
+provide assistance, and excessive reliance
+on them is not recommended.
+
+The vehicle is driving in the sun or in
+the cold.
+The vehicle is fitted with nonoriginal, lower suspension.
+
+Except as described above, sensors
+may not be able to correctly determine
+the actual distance due to the shape of
+the object.
+
+172
+
+Intelligent Power Braking System
+●
+
+The intelligent power braking
+system is an advanced decoupled
+electro-hydraulic braking system,
+incorporating vacuum booster,
+
+electronic vacuum pump, and ABS/ESC
+functionality.
+●
+
+The system assists vehicle braking
+according to the driver's demands and
+improves vehicle stability, comfort,
+and the recovery efficiency of brake
+energy.
+
+Vehicle dynamics control (VDC)
+When the vehicle turns suddenly while
+driving, if the vehicle swerves from the
+driver's normal lane, the VDC will correct
+the situation by engaging brakes to the
+corresponding wheels to help the driver
+control skidding and maintain directional
+stability.
+
+the brake pressure. This allows ABS
+to intervene more quickly, effectively
+shortening the brake distance.
+Controlled deceleration for parking
+brake (CDP)
+When you engage the EPB, the CDP
+function starts working so that the vehicle
+brakes at a constant deceleration (0.4 g
+if EPB is engaged but the brake pedal is
+not pressed, and 0.8 g if EPB is engaged
+and the brake pedal is pressed) until the
+vehicle stops. The function stops working
+when the EPB is released.
+Hill descent control (HDC)
+●
+
+TCS prevents the drive wheels from
+skidding during acceleration by reducing
+the motor power, and, when necessary,
+applies braking forces to prevent drive
+wheels from spinning. It makes it easier
+for the vehicle to start, accelerate, and
+climb under adverse driving conditions.
+WARNING
+●
+
+●
+
+●
+
+TCS may not work effectively in
+the following situations:
+●
+
+●
+
+To enable or disable HDC:
+
+On slippery roads, even if TCS is
+working properly, it may not be
+able to control the direction and
+meet power requirements.
+
+●
+
+Do not drive in conditions where
+the vehicle may lose its stability
+and power.
+
+Hill hold control (HHC)
+After the brake pedal is released, HHC
+maintains brake pressure for one second
+to prevent backward sliding.
+Hydraulic brake assist (HBA)
+When the brake pedal is pressed quickly,
+HBA recognizes that the vehicle is in
+emergency mode and actively improves
+
+●
+
+When the speed is below 38 km/h,
+you can also enable HDC by pressing
+the HDC switch. When the function
+is enabled, its status indicator on the
+instrument cluster is steady on.
+Press the HDC switch again to disable
+the function, and the indicator on the
+instrument cluster turns off. HDC also
+automatically stops when the speed
+exceeds about 65 km/h.
+
+HDC speed control:
+●
+
+HDC works at speeds between 11
+km/h and 38 km/h, within which you
+can adjust the speed by pressing/
+releasing the accelerator or brake
+pedal. The vehicle speed is set when
+the accelerator or brake pedal is
+released. The HDC status indicator
+flashes to indicate that the HDC is
+working.
+
+173
+
+04
+USING AND DRIVING
+
+Traction control system (TCS)
+
+Working principle: HDC is a valueadded function of the ESC system to
+improve vehicle comfort, The main
+function of HDC is to assist in downhill
+slow driving through active braking.
+When HDC is working, ABS is activated
+when the wheel slip exceeds the ABS
+triggering threshold, allowing you to
+safely and smoothly go downhill, or
+even reverse.
+
+●
+
+HDC malfunction:
+●
+
+In some special conditions, such as
+at a long stretch of downhill, the
+HDC function may be temporarily
+unavailable due to high brake
+temperature.
+
+Intelligent power braking system has
+the following new functions compared
+with the original ESC system:
+●
+
+Brake assist mode
+●
+
+●
+
+●
+
+The brake assist mode is used
+to adjust the brake pedal feel.
+The relation curve between the
+brake pedal depth and the vehicle
+deceleration varies across different
+modes for the driver to choose their
+preferred pedal feel.
+
+●
+
+●
+
+ESC working
+●
+
+●
+
+You can set Comfort or Sport pedal
+feel on the infotainment touchscreen
+→ Drive → Driving
+by tapping
+Control→ Brake Assist Mode.
+
+●
+
+●
+
+Comfort stop (CST) function: When
+the vehicle decelerates to stop
+in a non-emergency situation, the
+intelligent power braking system
+reduces the stop-instant suspension
+pitch and impact by controlling the
+brake pressure of the four brakes,
+providing a smooth stop feeling for
+the driver.
+
+●
+
+Enable or disable this function on the
+infotainment touchscreen by tapping
+→ Drive → Driving Control.
+
+Brake disc wiping function: When the
+wiper switch is on, the intelligent
+power braking system applies a small
+
+●
+
+174
+
+●
+
+If the vehicle gets stuck in snow or
+mud, ESC may reduce power output
+from the motor to the wheels, where
+the system should be turned off to
+get out of the jam.
+
+Turning off ESC
+●
+
+After the function is triggered, the
+braking distance may increase by 2–
+5 cm. Increase the distance from the
+vehicle or obstacle ahead accordingly
+before stopping your vehicle.
+
+If there is a risk of skidding or
+backsliding when the vehicle starts
+on a slope, or if either drive wheel is
+spinning, the ESC indicator flashes to
+indicate that ESC system is working.
+
+Disabling ESC
+●
+
+Brake disc wiping
+●
+
+As long as the system detects rain
+or the wiper ON signal, the brake
+discs are repeatedly wiped at certain
+intervals to improve safety.
+
+ESC operation instructions
+
+Comfort stop (CST)
+●
+
+●
+
+brake pressure to all four brakes
+so that pads come into contact
+with discs to remove the water film
+from the discs. This shortens brake
+response time and braking distance.
+
+To turn off the ESC system, press
+the physical button or go to
+the infotainment system. ESC also
+checks its operating status in real
+time. If the ESC OFF switch is
+pressed while ESC is working, it
+completes the active intervention
+control this time rather than executes
+the "OFF" command immediately.
+ESC is disabled only after the
+intervention control is complete.
+Some ESC functions may be reenabled if you press the ESC OFF
+switch again or the vehicle speed
+exceeds the threshold of 80 km/h.
+ESC may be re-enabled only if the
+ESC is not in a vehicle dynamic
+intervention state.
+
+ESC OFF switch mis-operation*
+
+●
+
+●
+
+●
+
+●
+
+●
+
+If the ESC fault indicator
+drive with caution.
+
+flashes,
+
+●
+
+Be careful when ESC is disabled,
+and drive at speeds suitable for road
+conditions. The ESC system ensures
+vehicle stability and its driving force.
+Never turn it off unless necessary.
+
+●
+
+●
+
+Make sure all tires are of the same
+size, brand, tread pattern, and total
+load. In addition, be sure to inflate
+tires to the recommended pressure.
+Neither ABS nor ESC will work
+properly if the vehicle is fitted with
+different tires.
+
+If an accident requires airbags
+activation, the vehicle engages
+automatic braking.
+Speed reduction, along with
+intervention by additional driving
+systems (ESC and ABS), assists the
+vehicle to maintain stability and lane
+position.
+Hazard and brake lights also light up
+to alert oncoming traffic and prevent
+further collisions.
+To support emergency service rescue
+and vehicle recovery, brakes will
+release and brake lights will go off after
+the accident.
+The driver can interrupt the multicollision braking at any time by
+accelerating or braking.
+
+Anti-lock Braking System (ABS)
+●
+
+●
+
+The ABS hydraulic system has two
+separate circuits. Each circuit runs
+diagonally through the vehicle (the left
+front wheel brake is connected to the
+right rear wheel brake). If one circuit
+fails, two wheels can still be braked.
+ABS helps maintain steering control
+by preventing the wheels from locking
+or skidding when brake is engaged
+suddenly or on slippery roads.
+
+For details on tire or wheel
+replacement, it is recommended to
+contact a BYD authorized dealer or
+service provider.
+
+Tire and suspension handling
+●
+
+The use of any defective tire or
+modified suspension affects the
+
+175
+
+04
+USING AND DRIVING
+
+Although already turned off, the ESC
+system can start on its own if the
+vehicle becomes extremely unstable
+as the speed increases and exceeds
+the threshold of 80 km/h.
+
+Replacing tires
+●
+
+●
+
+When the ESC system has been
+turned off, restarting the motor will
+automatically restart ESC system.
+
+With ESC system disabled
+●
+
+●
+
+●
+
+With ESC system activated
+●
+
+●
+
+Multi-collision braking (MCB)*
+
+ESC start and speed linkage
+●
+
+●
+
+driving safety system and may cause
+the system to fail.
+
+Restarting ESC after the motor is
+powered off
+●
+
+●
+
+ESC is considered to be mis-operated
+if the ESC OFF switch is pressed and
+held for more than 10 seconds. In
+that case, all internal ESC functions
+continue to work.
+
+●
+
+When the ABS is working, the ESC
+indicator
+will flash and the brake
+pedal will vibrate, which may produce
+noise. This is because the ABS is
+pulsating the brake quickly, which is
+normal. In this situation, you should
+press and hold the brake pedal instead
+of pumping the brakes. This allows ABS
+to function as designed. While steering
+away from danger, a firm and steady
+pressure should always be maintained
+on the brake pedal for the ABS to work.
+
+CAUTION
+vehicle will become extremely
+unstable.
+●
+
+●
+
+WARNING
+●
+
+ABS cannot work effectively under
+the following conditions:
+●
+
+●
+
+●
+
+Tires with inadequate grip are
+used (for example, excessively
+worn tires used on snowcovered roads).
+
+●
+
+The vehicle skids when driving
+at a high speed on slippery
+roads.
+
+ABS is not designed to reduce the
+braking distance of the vehicle.
+Always keep a safe distance from
+the vehicle ahead when:
+●
+
+●
+
+●
+
+●
+
+Driving on slippery, muddy,
+sandy or snowy roads.
+Driving on roads with multiple
+potholes or on uneven roads.
+Bumpy roads.
+
+CAUTION
+●
+
+●
+
+176
+
+If the ABS fault warning light is
+still on while the braking system
+warning light is on, immediately
+park the vehicle in a safe place.
+It is recommended to contact a
+BYD authorized dealer or service
+provider.
+In this case, if brakes are applied,
+the ABS will not work and the
+
+ABS does not reduce the time
+and distance required to stop the
+vehicle. This device only helps you
+control steering when braking.
+Please always keep a safe distance
+from other vehicles.
+ABS cannot prevent skidding
+caused by sudden direction
+change, such as trying to make
+a sharp turn or change lanes
+suddenly. Always drive carefully at
+a safe speed, regardless of road
+and weather conditions.
+ABS does not prevent decrease
+in stability either. When applying
+the brake in an emergency, the
+steering should be moderate. A
+large or sharp turn during the
+driving can cause the vehicle to
+swerve into oncoming traffic or
+run off the road.
+When driving on wet or soft
+or uneven roads (such as
+waterlogged concrete roads,
+waterlogged epoxy painted roads,
+sandy roads, snowy roads),
+vehicles equipped with ABS may
+require longer braking distances
+than vehicles without ABS. In such
+cases, reduce the vehicle speed
+and keep a greater distance from
+other vehicles.
+
+Other Main Functions
+Dashcam*
+●
+
+The camera is located in the upper
+middle of the front windshield.
+
+"Settings", allowing you to view and
+set dashcam information.
+Control buttons
+: Start recording
+: Pause recording
+: Take a photo
+CAUTION
+●
+
+●
+
+●
+
+●
+
+Details of functional features and
+the disclaimer can be found in the
+Dashcam app.
+
+: Lock the current video or start
+emergency recording
+
+: Recording in progress
+
+Due to variations in vehicle
+configurations, the exact features
+of the dashcam may vary.
+You are responsible for complying
+with all laws and regulations
+regarding the use of cameras
+in your country or region, in
+particular those about privacy
+protection.
+While driving, the dashcam
+records video footage of the
+area surrounding the vehicle. To
+protect your privacy, the recorded
+video is stored in the vehicle's
+internal memory. BYD does not
+collect or process your video data.
+
+: Dashcam malfunction
+: TF card detected, but not
+recording
+: TF card not detected (card not
+inserted or faulty)
+Playback list screen:
+●
+
+●
+
+●
+
+To enable or disable the dashcam,
+go to the infotainment touchscreen →
+Dashcam.
+
+●
+
+When the vehicle is started, the system
+defaults to previous settings.
+●
+
+●
+
+The dashcam interfaces include "RealTime Image", "Playback List" and
+
+The playback list includes driving
+videos, locked videos, and photos.
+
+Settings screen:
+
+Real-Time Image
+●
+
+04
+
+Operation status
+
+USING AND DRIVING
+
+●
+
+For storage card requirements and
+instructions on inserting the card,
+refer to P198.
+
+Tap Video recording length selection
+to select the recording length. The
+recording length can be 1min, 2min or
+5min.
+Tap Overlay Driving Info on Video to
+display driving information over the
+dashcam footage.
+Tap Delete Data to clear all data in
+the general video file folder of the
+dashcam.
+
+177
+
+●
+
+Tap Format SD Card to clear all data
+and formats the card to FAT32.
+
+178
+
+05
+
+IN-VEHICLE
+DEVICES
+Infotainment System...................... 180
+A/C System...................................... 190
+BYD App...........................................194
+Storage............................................ 195
+Other Devices..................................197
+
+

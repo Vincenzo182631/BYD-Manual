@@ -1,0 +1,2031 @@
+Charging/
+Discharging
+Instructions
+
+●
+
+●
+
+Charging Instructions
+Charging Safety Warnings
+●
+
+●
+
+●
+
+●
+
+The charging connector uses highvoltage current. Minors are prohibited
+to charge the vehicle or touch the
+charging equipment. Keep them away
+from the vehicle during charging.
+
+●
+
+●
+
+Charge the vehicle in a safe
+environment, and avoid charging
+in thunderstorms, or areas with
+hazardous liquids, fire or heat sources,
+or flammable or explosive items.
+
+Charging may affect medical electronic
+devices and even cause serious
+personal injury or death. If you use
+any medical electronic device (such as
+implantable pacemaker or implantable
+cardiovascular defibrillator), confirm
+before charging with the device
+manufacturer whether normal
+operation of the device will be
+affected.
+
+Use EV charging equipment that
+complies with local standards.
+●
+
+84
+
+To avoid charging failure or fire, do
+not modify, disassemble, or repair
+the charging equipment and related
+ports. Contact a BYD authorized
+dealer or service provider if there is
+a fault.
+
+Never use the equipment if the
+charging connector, power plug, or
+power strip is disconnected or broken,
+or if there is any sign of surface
+damage.
+Charging equipment grounding
+instructions:
+
+●
+
+●
+
+The equipment must be properly
+grounded. In the event of failure of
+or damage to the equipment, the
+grounding cable provides a minimum
+impedance to circuit discharge,
+reducing the risk of electric shock.
+The equipment comes with a ground
+cable connecting its ground point
+with that of the power plug, which
+must match a properly installed and
+well-grounded power supply outlet.
+
+When charging, do not place the
+equipment in the trunk, under the
+front of the vehicle, or near the tires.
+
+Pre-charging warnings
+●
+
+Warnings for charging equipment
+●
+
+Never use the charging equipment
+if the household power strip cable
+becomes soft, if the charging
+connector cable is worn out, if the
+insulation layer is cracked, or in case
+of any other damage.
+
+●
+
+To reduce the risk of electric shock
+and personal injury, never operate the
+equipment with wet hands or touch
+the exposed metal of the charge port
+or charge base.
+
+Ensure the quality of charging
+equipment.
+
+Ensure that there is no water or foreign
+materials in the charge ports of the
+vehicle, power supply equipment, and
+charging equipment, nor damage or
+bad effect caused by metal terminal
+rust or corrosion. In the event of any
+of these situations, do not charge.
+
+Warnings during charging
+●
+
+To prevent serious personal injury, pay
+attention to the following precautions
+during charging:
+
+●
+
+●
+
+●
+
+●
+
+Do not touch the metal connection of
+the charge port, charging connector,
+or plug.
+
+Charging Precautions
+●
+
+Do not charge or touch the vehicle
+in a thunderstorm. Lightning strikes
+may cause damage to the charging
+equipment or personal injuries.
+If anything abnormal is found in
+the vehicle or charging equipment
+during charging, such as peculiar
+smell or smoke, stop immediately
+and contact a BYD authorized dealer
+or service provider.
+
+●
+
+Do not carry out maintenance work
+during charging.
+
+●
+
+●
+
+Always unplug the charging and
+discharging equipment and close the
+charge port door before driving.
+
+Compatibility of vehicle and charging
+infrastructure*
+●
+
+Compatibility signs are located on
+the vehicle's charging socket, the
+local charging infrastructure (charging
+stations and sockets), and on the
+charging cable.
+
+●
+
+If power supply resumes after shorttime outage of the external power
+grid, BYD charging equipment will restart charging automatically and no reconnection of the charging equipment
+is required.
+If you need to stop charging before
+the battery is fully charged, try to set
+early stop for the charger first instead
+of directly unplugging the charger.
+When the vehicle is not used for an
+extended period, it is recommended to
+charge it once a month at least.
+
+Precautions for charging equipment
+●
+
+To prevent damage to the charging
+equipment and the vehicle:
+●
+
+●
+
+●
+
+●
+
+●
+
+The signs refer to standardized
+charging systems in accordance with
+DIN EN 62196.
+
+Before starting the vehicle, check
+that the charging equipment is
+disconnected. When the charging
+connector is loosely inserted, you
+may still be able to power on the
+vehicle and drive it. Driving with
+charging equipment connected will
+damage the equipment and the
+vehicle.
+Do not close the charge port door
+when the port cap is open.
+To prevent failure of the charge
+port door, do not open and close it
+repeatedly. The recommended time
+interval for opening and closing the
+port door is at least one second.
+If the charge port door and charging
+connector are frozen due to weather
+or other reasons, do not forcibly
+open the charge port door or pull out
+the charging connector.
+
+85
+
+04
+USING AND DRIVING
+
+Post-charging warnings
+
+Although AC charging can be carried
+out in any power mode, it is safer to
+power off the vehicle before charging.
+The vehicle cannot be powered on
+during charging.
+
+●
+
+●
+
+●
+
+Do not force the charging connector
+in or out while the charge port is
+locked.
+
+●
+
+●
+
+●
+
+Take caution when using the
+equipment.
+●
+
+●
+
+●
+
+●
+
+●
+
+To prevent damage to the vehicle
+and the charge port, do not shake the
+charging connector during charging.
+
+The charging cable has a limited
+reach. Do not pull or twist the
+charging cable with force.
+Prevent any mechanical impact, such
+as fall and collide, on the charging/
+discharging equipment. Take caution
+when moving the equipment.
+
+●
+
+●
+
+Do not store or use the charging
+equipment at a temperature above
+50°C.
+Do not place the charging equipment
+near heaters or other heating
+sources.
+
+It is not recommended to use
+any additional wire or adapter/
+connector. If an additional adapter
+is required, choose a suitable cable
+diameter (≥1.5 mm²) and the adapter/
+connector specifications must meet
+requirements.
+
+●
+
+●
+
+●
+
+Before charging
+●
+
+●
+
+●
+
+Do not force the charge port door open
+when it is locked.
+Make sure that the charging connector
+and the charge port are free of foreign
+objects, and that the protective cap of
+the charging connector terminal does
+not get loose or deformed.
+Unlock and open the charge port door.
+Hold the charging connector, align the
+connector with the charge port and
+push it in, making sure that they are
+properly connected.
+
+During charging
+
+86
+
+It is recommended that no one stay in
+the vehicle during charging.
+The A/C can be used as normal while
+the vehicle is being charged. However,
+the charging power may be reduced.
+It is recommended to park the vehicle
+in a ventilated area. Make sure that the
+air intake grille is not blocked.
+It is normal that the charging power
+displayed on the instrument cluster
+may fluctuate temporarily as the
+battery temperature control system is
+working during charging.
+Battery cooling may start, and
+the compressor, fan and other
+components work when necessary. It
+is normal that there will be some noise
+under the hood.
+Before charging is complete, battery
+equalization is activated for longer
+battery life and thus the charging time
+may be longer.
+The charging cable must not be placed
+in a spiral during charging, as this will
+affect heat dissipation.
+In the case of low-temperature
+charging, the temperature control
+system can improve the battery's lowtemperature charging capacity, but
+the charging time is prolonged and
+the heating power consumption is
+increased. This is normal.
+●
+
+●
+
+●
+
+In low-temperature regions, it is
+recommended to charge the vehicle
+in a heated indoor space.
+In high-temperature regions,
+charging in a cool and ventilated
+place is recommended.
+
+The estimated time until full charge
+is displayed on the instrument
+cluster and may vary slightly across
+temperatures, SOC, and charging
+facilities.
+
+After charging
+●
+
+●
+
+●
+
+●
+
+●
+
+Stop charging first and make sure the
+charge port is unlocked.
+Hold the charging connector with one
+hand and remove the connector by
+pressing and holding its button*.
+
+may enter the port and affect its
+normal use.
+Recommendations for improving the
+driving experience:
+●
+
+After charging, unlock it first and then
+pull out the charging connector.
+Do not force the charging connector
+out while the charge port is locked,
+otherwise the charge port may be
+damaged.
+
+Fault
+
+Charger is
+connected
+and charge
+starts, but
+battery
+cannot be
+charged.
+
+It is recommended to charge the
+vehicle immediately after using it for
+better charging performance.
+
+General Charging Troubleshooting
+
+Possible Cause
+
+Solution
+
+Charging card has
+insufficient balance or
+the charging station is
+malfunctioning.
+
+Check the card balance or contact the charging
+station staff.
+
+The AC charging
+connector is not
+properly plugged in.
+
+Ensure the charger switch has come up. Check
+cable length and connection correctness.
+
+Connect the vehicle to another 12V low-voltage
+The low-voltage battery
+battery to charge its own low-voltage battery
+over-discharges.
+after the vehicle is powered on.
+The local standard
+Check whether the power supply is under
+grounded socket has no
+overload protection and use other sockets.
+power supply.
+The vehicle or AC
+charging connector
+fails.
+
+Stop charging and contact a BYD authorized
+dealer or service provider if power system fault
+warning light or charging system fault message
+is found on the instrument cluster.
+
+The high-voltage
+battery temperature is
+too low or too high.
+
+Warm up or cool down the high-voltage battery.
+Keep the vehicle in an environment with
+appropriate temperature and charge it when the
+temperature becomes normal.
+
+87
+
+04
+USING AND DRIVING
+
+After unplugging the charging
+connector, make sure that the charge
+port's cap and door are closed,
+otherwise water or foreign materials
+
+●
+
+When the state of charge (SOC) bar
+on the instrument cluster turns red,
+the high-voltage battery is about
+to be exhausted. Please charge it
+immediately, otherwise the service life
+of the high-voltage battery will be
+reduced.
+
+Fault
+
+Charging
+stops
+midway.
+
+Possible Cause
+
+Solution
+
+The high-voltage
+battery has been fully
+charged.
+
+When the high-voltage battery is fully charged,
+the charging will stop automatically.
+
+Charging cable is not
+connected properly.
+
+Verify if the charging cable is loosely connected.
+
+The power is off.
+
+After the power is restored in a period of time,
+the charging connection should be connected
+again to start charging.
+
+The button* on the
+charging connector is
+pressed.
+
+If the button* on the charging connector is
+pressed, charging will stop. Connect again to
+start charging.
+
+The high-voltage
+battery temperature is
+too high.
+
+Charging will automatically stop. Charge the
+vehicle when the battery cools down.
+
+Vehicle or charging pile
+fails.
+
+If there is any fault prompt for the charging pile
+or the vehicle, it is recommended to contact a
+BYD authorized dealer or service provider.
+
+Charging
+●
+
+Check before charging:
+●
+
+●
+
+●
+
+●
+
+Ensure that the power supply
+equipment, the charging connector,
+the charge port, and the charging
+connection device are free of defects,
+such as cable wear, rusted ports,
+cracked casings, or foreign objects in
+the ports.
+Make sure the plug of the charging
+connector or port, the socket, or
+metal terminals are not loose or
+damaged by rust or corrosion.
+When the charging connector, the
+port, the power plug, or the socket
+is visibly stained or damp, wipe them
+with a dry and clean cloth to ensure
+the connection is dry and clean.
+
+In any of these cases, do not charge.
+Otherwise, personal injuries may occur
+due to short circuit or electric shock.
+
+88
+
+●
+
+Protect the charging equipment
+against water contact on rainy days.
+
+Using Mode 2 Charging Cable
+Before Mode 2 charging
+●
+
+●
+
+To prevent serious personal injury,
+carefully read P84 in "Charging
+Instructions".
+To prevent damage to the charging
+equipment and the vehicle, carefully
+read P85 in "Charging Instructions".
+
+Equipment
+●
+
+●
+
+This Mode 2 charging cable* includes
+a power plug (complying with local
+standards), a charging connector, a
+control box, and a charging cable.
+The plug should be connected to a
+standard household power socket, and
+the charging connector to the vehicle's
+charge port.
+A household socket meeting local
+standards must be used in order to
+
+avoid line damage or tripping due to
+high-power charging, which may affect
+the normal use of other devices.
+●
+
+●
+
+Connect the vehicle to an outlet that
+meets local standards to charge the
+vehicle.
+Charging time: Refer to the charging
+time message on the instrument
+cluster.
+REMINDER
+
+3. Connect to the power supply terminal:
+●
+
+●
+
+When using the Mode 2 Charging
+Cable, activate the charge port
+immobilizer.
+
+4. Connect to the vehicle port:
+●
+
+●
+
+Charging
+
+With the vehicle doors unlocked and
+preferably powered off, press the
+charge port door to open it.
+
+Plug the charging connector correctly
+into the port.
+After the charging connector is
+inserted, the charging connection
+indicator
+on the instrument
+cluster or infotainment touchscreen
+lights up.
+REMINDER
+
+1. Open the charge port door:
+●
+
+Plug the Mode 2 charging cable* into
+a household socket.
+
+●
+
+In the charging process, the
+instrument cluster displays
+charging parameters and the
+charging sign.
+●
+
+●
+
+You can schedule charging on
+the infotainment touchscreen.
+See P91 for details.
+
+Scheduled charging cannot be
+used when the battery is too low.
+
+Stopping charging
+1. End charging:
+2. Open the AC charge port cap:
+●
+
+Open the charge port cap, and make
+sure that no obstacles exist between
+the head of the charging connector
+and the end of the charging socket.
+
+●
+
+●
+
+The charging automatically ends
+when the vehicle is fully charged.
+To end the charging early, proceed to
+the next step.
+
+2. Unplug the charging connector:
+
+89
+
+04
+USING AND DRIVING
+
+●
+
+It is recommended to contact a
+BYD authorized dealer or service
+provider or local electrician to
+select an appropriate power
+supply according to requirements
+of the charging equipment.
+
+●
+
+●
+
+If the immobilizer system is disabled,
+you can pull out the charging
+connector directly.
+If the immobilizer is activated, press
+the unlock button on the key or press
+the door handle microswitch with the
+key nearby, and then pull out the
+charging connector.
+REMINDER
+
+●
+
+●
+
+●
+
+●
+
+To unlock the vehicle, press
+the unlock button on the key
+(when charging the vehicle with
+ignition switched off) or press the
+microswitch on the door handle
+(when the key is nearby).
+When the immobilizer system
+is activated, unlock the vehicle
+to release the charge port
+immobilizer before pulling out
+the charging connector. The
+connector has to be pulled out
+promptly, or the port will re-lock.
+You can activate or deactivate the
+immobilizer on the infotainment
+touchscreen, see P88 for details.
+If the charging connector cannot
+be removed after unlocking, try a
+few more unlocking attempts. If
+that does not work, try emergency
+unlocking (see P97 in "Charging
+Port Immobilizer System" for
+details).
+
+REMINDER
+●
+
+Using AC Charging Piles*
+Before using AC charging piles:
+●
+
+●
+
+●
+
+To prevent damage to the charging
+equipment and the vehicle, carefully
+read P85 in "Charging Instructions".
+
+AC charging box*
+●
+
+●
+
+3. Disconnect the power plug.
+●
+
+4. Close the charge port cap and the port
+door.
+
+90
+
+To prevent serious personal injury,
+carefully read P84 in "Charging
+Instructions".
+
+Equipment
+
+If you cannot pull the charging
+connector out directly when the
+charge port's immobilizer system
+is deactivated, try to unlock the
+vehicle and pull it again.
+
+5. Store the charging equipment
+properly.
+
+Do not close the charge port door
+when the port cap is fully open.
+
+●
+
+It consists of a charging box,
+a charging connector, and a
+connecting cable. For information on
+circuit breaker and emergency stop
+switch, see the charging box user
+manual.
+Use a standard-compliant household
+charging box. For how to use the
+charging equipment, refer to its user
+manual and follow the operating
+steps.
+
+Charging time: refer to the charging
+time message on the instrument
+cluster.
+Single-phase AC charging pile*
+
+●
+
+●
+
+Charge the vehicle using a public
+single-phase AC charging pile.
+Since some charging piles are not
+equipped with charging connectors,
+AC charging connectors need to be
+prepared.
+
+REMINDER
+relevant charging parameters and
+the charging sign.
+●
+
+Charging time: refer to the charging
+time message on the instrument
+cluster.
+
+At this point, you can schedule
+charging on the infotainment
+touchscreen. See P91 for the
+configuration process.
+
+Charging
+
+Stopping charging
+
+1. Unlock the vehicle, then open the
+charge port door and cap.
+
+1. End charging:
+●
+
+●
+
+See P88 to unlock the charge port
+door, open the port door and the AC
+charge port cap.
+
+2. Unplug the charging connector:
+●
+
+●
+
+●
+
+Skip this step for AC charging piles
+equipped with charging connectors.
+Use a self-prepared AC charging
+connector to connect your vehicle
+to the single-phase AC charging pile
+with no charging connector.
+
+3. Disconnect the power plug.
+●
+
+3. Connect to the vehicle port:
+●
+
+Plug the charging connector into the
+port and make sure it is tight.
+
+4. Charging settings:
+●
+
+Skip this step if a public AC charging
+pile without any setting option is
+used.
+
+●
+
+For public single-phase AC charging
+pile with settings, swipe the card
+or scan the QR code. See the user
+manual for charging pile details.
+
+5. The charging connection indicator
+lights up on the instrument cluster.
+REMINDER
+In the charging process, the
+instrument cluster displays
+
+Skip this step for AC charging piles
+equipped with charging connectors.
+
+5. Store the equipment properly.
+Place the charging connector in its
+designated location in the charging
+pile.
+
+Smart Charging
+The charging mode can be set on the
+infotainment system. To access or exit the
+setting:
+●
+
+●
+
+If Mode 2 charging cable is used,
+it is recommended to unplug the
+charging connector from the vehicle
+first and then the plug from the
+charging point.
+
+4. Close the AC charge port door (see
+instructions for Mode 2 charging).
+
+●
+
+●
+
+Disconnect as per the instructions in
+Using Mode 2 Charging Cable.
+
+On the infotainment touchscreen,
+tap
+→ Energy → Charging and
+Discharging → Smart Charging to
+
+91
+
+04
+USING AND DRIVING
+
+2. Connect to the power supply terminal:
+
+Charging ends automatically when
+early stop time is due or charging is
+complete.
+
+access the scheduled charging setting
+screen.
+●
+
+CAUTION
+
+To exit the scheduled charging screen,
+or
+.
+tap
+
+●
+
+Setting screen
+① Scheduled charging switch
+② Charging start time
+③ Repeat cycle
+④ Settings
+
+The smart charging function
+is developed for BYD's AC
+slow charging equipment only.
+Disable this function when using
+non-BYD-certified AC charging
+equipment. Otherwise, scheduled
+or immediate charging may fail
+due to no response from the
+equipment, resulting in low SOC
+or even battery depletion.
+REMINDER
+
+●
+
+●
+
+●
+
+●
+
+●
+
+The factory default setting is to
+charge the vehicle immediately. That
+is, scheduled charging is disabled.
+
+●
+
+To schedule a charging, toggle the
+reservation charging ON ①, set the
+charging start time ② and repeat cycle
+③, then save the settings.
+
+●
+
+After the reservation is set up
+successfully, if you connect the
+charging connector or press the power
+button to power off the vehicle during
+the charge waiting period, you will
+be reminded through the infotainment
+touchscreen that reservation charging
+has been set. Switch to instant
+charging if needed.
+You can tap the reservation charging
+setting icon ④ to turn off the charging
+connector connected alert and poweroff alert in the Reservation Charging
+Alert.
+
+The "charge now" option on the
+reminder screen is valid for the
+current schedule only. To cancel
+all schedules, toggle scheduled
+charging off on the corresponding
+screen.
+Smart charging is dedicated for
+BYD AC charging piles. If you
+need to use this function in a
+public charging facility, make sure
+it supports scheduling from the
+vehicle system.
+In the event of low battery,
+the vehicle is charged to the
+minimum level before scheduled
+charging begins. In this process,
+the infotainment system still
+gives reminder messages for
+power-off and charging connector
+connection, and a related
+message is displayed on the
+instrument cluster.
+
+Discharging Instructions*
+●
+
+This vehicle is equipped with the
+vehicle-to-load (V2L)* feature.
+
+Equipment description*
+●
+
+92
+
+V2L discharge connection equipment*:
+consists of a discharge connector, a
+
+power strip, a cable, and a discharge
+connector protective cover.
+●
+
+CAUTION
+
+The equipment used must comply with
+local standards. See the equipment
+that came with your vehicle for details.
+
+●
+
+WARNING
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+REMINDER
+
+Stop discharging immediately if
+there are any abnormalities such
+as peculiar smell and smoke.
+
+●
+
+See Charging Instructions for
+discharging safety warnings.
+Store the V2L discharge
+connection equipment in a cool
+and dry place when it is not in use.
+
+●
+
+When discharging, do not place
+the equipment in the trunk, under
+the front of the vehicle, or near
+the tires to prevent it from falling
+and being rolled over by the
+vehicle and trampled on.
+Never use the equipment if the
+power strip cable becomes soft,
+if the charging connector cable is
+worn out, if the insulation layer is
+cracked, or if any other damage
+occurs.
+Never use the equipment when
+the discharging connector or
+power strip is disconnected or
+broken, or when there is any sign
+of surface damage.
+The engine starts when the
+vehicle is discharged to a low SOC.
+Do not discharge in a confined
+space or near combustible or
+explosive materials.
+
+Before V2L discharging, ensure
+that the load is turned off.
+
+●
+
+Before discharging, confirm the
+vehicle SOC and estimate the
+remaining driving range. This
+function is recommended when
+the vehicle has a higher SOC.
+
+04
+USING AND DRIVING
+
+●
+
+●
+
+Do not touch any metal terminal
+of the discharging socket or
+the vehicle charge port during
+discharging.
+
+For precautions concerning use
+of the discharge connection
+device, refer to the charging
+equipment precautions in
+Charging Precautions.
+
+When the vehicle is powered off,
+the static power consumption
+of the vehicle will increase
+if the discharging connection
+device is connected for an
+extended period without any
+output. Therefore, removing
+the discharging connector when
+the device is not used is
+recommended.
+BYD's original discharging
+connection device is required, and
+the vehicle discharging function
+may not work properly with nonBYD products.
+
+Discharging
+Check before discharging
+●
+
+●
+
+Discharging safety warnings are as
+those given in "Charging Safety
+Warnings". Carefully read and observe
+these warnings to prevent serious
+personal injury.
+Discharging precautions are as those
+given in "Charging Precautions".
+Carefully read and observe these
+
+93
+
+precautions to prevent damage to the
+charging equipment and the vehicle.
+●
+
+●
+
+●
+
+●
+
+Ensure that the vehicle SOC is at least
+15%.
+In any of the cases below, do not
+discharge. Otherwise, personal injuries
+may occur due to short circuit or
+electric shock.
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Before discharging, disarm the antitheft alarm system.
+Unlock the charge port door and
+open the port door and cap (see
+P93).
+
+Firmly connect the discharge
+connection equipment to the charge
+port.
+
+3. Start discharging:
+●
+
+●
+
+After the switch button* on the
+discharging socket is pressed, the
+socket indicator stays on (red),
+indicating that the socket can be
+used.
+
+1. End discharging:
+
+94
+
+Store the equipment properly when
+discharging is complete.
+
+●
+
+After the discharge connector is
+plugged in, V2L discharging will
+be automatically toggled on and a
+countdown to discharging will be
+displayed on the instrument cluster
+and infotainment touchscreen. The
+default duration of a discharge set on
+the infotainment touchscreen is five
+hours.
+On the infotainment touchscreen,
+tap
+→ Energy → Charging and
+Discharging → Vehicle To Load to
+access the setting screen.
+●
+
+●
+
+After the equipment is connected,
+discharging will begin and related
+information will be displayed on the
+instrument cluster.
+
+Stopping discharging
+
+Close the charge port cap and the
+port door (see P93).
+
+Setting discharging duration
+
+2. Connect the discharge equipment:
+●
+
+With doors unlocked, unplug the
+connector from the charge port.
+For discharging connectors with a
+mechanical button, press the button
+before unplugging.
+
+3. Organize the equipment:
+
+Starting discharging
+1. Open the charge port door and port
+cap:
+
+In an emergency, proceed directly
+to the next step (which is not
+recommended).
+
+2. Disconnect the discharge connection
+equipment:
+
+There are abnormalities of the V2L
+discharge connection equipment,
+such as cracked housing, worn cable,
+rusted plug, or foreign materials.
+There is water or foreign material
+inside the charge port, or the metal
+terminals are damaged by rust,
+corrosion, and other abnormalities.
+
+Disconnect the load.
+
+●
+
+After the vehicle is connected to
+the discharging connector, toggle
+Vehicle To Load on or off.
+When the vehicle is discharged to a
+low SOC, tap the "Start the engine to
+generate electricity when the power
+is too low" switch if it is necessary
+to start the engine to continue
+discharging.
+Tap the Settings button for
+single discharge to set the
+
+desired discharge duration on the
+corresponding screen.
+CAUTION
+●
+
+●
+
+Discharging cannot be toggled on
+without connecting the connector.
+In that case, when tapped, the
+Vehicle To Load button will be
+grayed out after a while, which is a
+normal phenomenon.
+
+●
+
+●
+
+SAVE mode prioritizes battery power
+saving, keeping battery power not
+below the target set as far as possible.
+If the destination is convenient
+for vehicle charging, lowering the
+target SOC help make the best use
+of the electric driving power and
+reduce fuel consumption. Otherwise, a
+higher target SOC is recommended to
+improve the driving experience.
+When the SAVE mode is off, fuel
+economy is prioritized, although
+battery power keeping is considered.
+
+Target SOC Setting*
+●
+
+●
+
+When the vehicle runs in dual-mode
+condition, the target SOC function is
+available to save battery power for
+operations such as rapid acceleration.
+When the vehicle runs stably, the
+battery SOC fluctuates around the
+target SOC.
+The vehicle controller will memorize
+the last set target SOC.
+REMINDER
+●
+
+●
+
+When the engine has been started
+and the vehicle is running at a
+stable speed, part of the torque
+produced by the engine will
+drive the generator to generate
+electricity and charge the highvoltage battery.
+
+CAUTION
+●
+
+In-Situ Power Generation
+During parking, if the SOC is lower than
+a certain level, the engine drives the
+generator to charge the high-voltage
+battery. Therefore, engine running faster
+than when idle is normal. Power
+generation stops when the SOC reaches
+above a certain level.
+Mode Memory
+●
+
+If the difference between the
+current SOC and the SOC balance
+value is large, the balancing time
+may be long.
+
+Target SOC settings
+
+SAVE mode works in HEV mode
+only, so it does not respond if
+turned on in EV mode. For a better
+driving experience, it is better
+to switch to HEV mode before
+turning SAVE mode on.
+
+●
+
+When the vehicle SOC is high, the
+vehicle will automatically switch to EV
+mode when it is powered on. EV mode
+is recommended to be given priority
+to.
+When the vehicle SOC is moderate,
+the vehicle defaults to the previous
+
+95
+
+04
+USING AND DRIVING
+
+Discharging may stop in advance
+if the vehicle battery is too low, if
+battery is lower and no gasoline
+is available to generate electricity,
+or if the set discharging time
+is too long. This is a normal
+phenomenon.
+
+Target SOC refers to the battery level
+that you expect the vehicle to maintain
+during driving. To set this value, go to
+the infotainment touchscreen →
+→
+Energy → Energy Manager.
+
+dynamic mode when it is powered
+on. After power-on, you can manually
+select the mode with the mode switch.
+
+The charging port immobilizer system
+is disabled by default. To enable it,
+go to the infotainment touchscreen
+→
+→ Energy → Charging and
+Discharging.
+
+Power Generation by Pressing the
+Accelerator Pedal
+●
+
+When the vehicle is in Park and HEV
+mode, pressing the accelerator pedal
+while the SOC is below a certain level
+can trigger the regeneration function.
+REMINDER
+●
+
+●
+
+It is recommended not to keep
+using this feature for a long time.
+
+●
+
+In special working conditions,
+such as low or high temperatures,
+the wattage of power generated
+is influenced by the charging
+wattage or the motor generating
+capacity, causing the value
+displayed on the instrument
+cluster to fluctuate.
+
+When the immobilizer is in Enable or
+Intelligent mode, unlock the vehicle
+and unplug the charging connector
+during charging in the following ways:
+●
+
+●
+
+Charging Port
+Immobilizer System
+
+●
+
+●
+
+●
+
+In order to prevent the charging
+connector from being stolen, the
+vehicle charge port is anti-theft with
+the charging port immobilizer system.
+
+96
+
+With the ignition off, press the unlock
+button on the smart key to unlock.
+Press the microswitch next to the
+exterior handle of the driver's side
+door to unlock (with the smart key
+nearby).
+Press the central unlock button on
+the driver's door to unlock.
+The charging connector unlocks
+automatically when the vehicle is
+fully charged (for "intelligent" mode
+only).
+
+No.
+
+Charge Port
+Immobilizer
+System Status
+
+Door Anti-theft
+Lock Status
+
+Vehicle Fully
+Charged or Not
+
+Charging
+Connector
+Removable or
+Not
+
+1
+
+Enabled
+
+Locked
+
+/
+
+No
+
+2
+
+Enabled
+
+Enabled
+
+/
+
+Yes
+
+3
+
+Disabled
+
+Locked
+
+/
+
+Yes
+
+4
+
+Disabled
+
+Enabled
+
+/
+
+Yes
+
+5
+
+Intelligent
+
+Locked
+
+The vehicle is
+fully charged
+
+Yes
+
+No.
+
+6
+●
+
+Charge Port
+Immobilizer
+System Status
+
+Door Anti-theft
+Lock Status
+
+Intelligent
+
+Charging
+Connector
+Removable or
+Not
+
+The vehicle is
+not fully
+charged
+
+No
+
+/
+
+Yes
+
+port manually and unplug the charging
+connector.
+●
+
+●
+
+Open the hood. A lock latch can be
+found inside. Pull the latch to unlock
+the charging connector.
+Put the cap back after the connector is
+pulled out.
+
+CAUTION
+●
+
+●
+
+●
+
+After the charging connector is
+unlocked, it has to be pulled out
+promptly, or the port will re-lock
+after a while.
+After the locked vehicle is fully
+charged, the charging connector
+will be automatically unlocked
+when the charge port immobilizer
+system is in Disabled or Intelligent
+mode. When in Enabled mode,
+the charging connector must be
+manually unlocked following the
+above steps.
+To ensure the normal driving after
+charging, close the charge port
+door after pulling out the charging
+connector.
+
+CAUTION
+●
+
+Driving Range Display*
+●
+
+Emergency Unlocking of Charge Port
+●
+
+When the charging connector cannot
+be unplugged due to failure of the
+immobilizer system, unlock the charge
+
+In the event of abnormality
+or function failure, contact a
+BYD authorized dealer or service
+provider.
+
+●
+
+The driving range display mode can be
+adjusted according to your preference.
+The default setting is standard mode.
+You can change the mode on the
+infotainment touchscreen by tapping
+→ Audio & Display → Instrument.
+
+97
+
+04
+USING AND DRIVING
+
+As shown in the table above, if
+the vehicle is in state 2/3/4/6, apart
+from the above-mentioned unlocking
+operations, you can unlock and
+pull out the charging connector by
+pressing its button. However, this
+may affect the service life of the
+charge port or charging connector.
+This is an emergency action that is not
+recommended to be taken frequently.
+
+Enabled
+
+Vehicle Fully
+Charged or Not
+
+●
+
+●
+
+●
+
+Standard mode: displays the driving
+range based on the result of
+comprehensive working condition
+test.
+Dynamic mode: displays the
+estimated driving range based on the
+available battery power and current
+average energy consumption.
+
+the vehicle is braking, coasting, or the
+engine is on.
+WARNING
+●
+
+The set driving range display mode is
+memorized by the system.
+●
+
+When the vehicle is powered off and
+then on, the display mode set last
+time will be maintained.
+REMINDER
+
+●
+
+When the Dynamic driving range
+display mode is set:
+●
+
+●
+
+The driving range that is
+displayed after a full charge may
+vary, depending on calculations
+of the energy consumed the last
+time the vehicle is used.
+The driving range actually
+displayed will be adjusted based
+on the state of the vehicle's air
+conditioner, the driving mode
+(ECO, NORMAL, SPORT, etc.)
+selected, and the driver's driving
+habits, so as to match the
+vehicle's actual driving range.
+
+●
+
+●
+
+One of the main power sources of the
+vehicle is high-voltage battery, which is
+located under the vehicle floor and can
+be charged repeatedly. The main ways
+to charge the high-voltage battery
+through an external power supply are:
+using Mode 2 charging cable, using AC
+charging piles, and using motor when
+
+98
+
+If the high-voltage battery is
+damaged, there may be a delayed
+fire risk. In this case, the vehicle
+or the damaged battery should
+be placed under surveillance in a
+dedicated and secure storage area
+to prevent a fire from occurring.
+CAUTION
+
+●
+
+Batteries
+High-Voltage Battery
+
+Do not disassemble, move,
+or alter high-voltage battery
+components and connecting
+cables as their connectors can
+cause serious burns or electric
+shock and may result in personal
+injuries or death. The orange
+cables are part of high-voltage
+wiring harness. Users must
+not repair the vehicle's highvoltage system by themselves.
+If any repair is required, it
+is recommended to go to a
+BYD authorized dealer or service
+provider.
+
+As the high-voltage battery is
+arranged at the bottom of
+the vehicle, careful driving is
+recommended in case of bumpy
+roads.
+REMINDER
+
+●
+
+●
+
+When the ignition is switched
+on, the high-voltage lines will be
+connected.
+For new cars with normal highvoltage battery status, the pure
+electric mileage will change due
+to different driving habits, road
+conditions, temperatures, and
+
+REMINDER
+whether the electrical equipment
+is turned on or off.
+●
+
+●
+
+To prolong the battery life
+and ensure the battery safety,
+the vehicle switches to trickle
+charging mode at high SOC,
+and the charging time may be
+prolonged.
+
+WARNING
+●
+
+●
+
+For optimal battery performance,
+use a charging connector to fully
+charge the battery regularly, and the
+recommended frequency is once a
+week at least.
+If the vehicle is to be left sit for over
+seven days, it is recommended to keep
+the SOC between 40% and 60% to
+extend vehicle service life. If this period
+will be over three months, charge the
+vehicle fully and discharge it down
+to 40% to 60% SOC, to avoid battery
+degradation or even damage.
+
+Low-Temperature Heating for HighVoltage Battery
+●
+
+04
+
+CAUTION
+●
+
+If the high-voltage battery fails,
+contact a BYD authorized dealer
+or service provider.
+REMINDER
+
+●
+
+High-Voltage Battery Maintenance
+●
+
+Non-professionals must not open
+the high-voltage battery pack.
+Do not disassemble or dismantle
+the low-voltage battery. Any
+organization or individual to do
+so shall bear the responsibility
+for environmental pollution or
+accidents.
+
+USING AND DRIVING
+
+Due to the chemical
+characteristics of the battery itself,
+the battery capacity of vehicles
+that have been used for a period
+of time has natural degradation,
+and their pure electric mileage
+will reduce. When you find that
+the pure electric mileage of
+your vehicle has decreased, it
+is recommended to go to a
+BYD authorized dealer or service
+provider for check. The store-side
+inspection can confirm whether
+the reduction of pure electric
+mileage is normal.
+
+starts up and heats the battery
+to speed up the low-temperature
+charging and ensure the power
+performance and driving range of the
+vehicle.
+
+●
+
+It is recommended to use the
+vehicle at temperatures between
+-20℃ to 40℃. Higher or lower
+operating temperatures of the
+high-voltage battery may prolong
+the charging time.
+To ensure long term performance,
+avoid continuously exposing the
+vehicle to high temperatures or
+extreme cold environment for
+over 24 hours.
+
+Recycling the High-Voltage Battery
+How to scrap an NEV:
+1. Take the vehicle to the BYD recycling
+service provider that will assess the
+residual value of the high-voltage
+battery.
+
+In a low-temperature environment, the
+high-voltage battery heating system
+
+99
+
+2. Take the assessed vehicle to the
+recycling organization to disassemble
+the high-voltage battery.
+3. Take the battery to the recycling
+service provider which will buy back
+the battery.
+
+Waking up the Vehicle from Low SOC
+Wake-up by the driver's door
+microswitch*
+●
+
+WARNING
+●
+
+New energy car owners have
+the responsibility and obligation
+to hand over waste high-voltage
+batteries to the recycling service
+outlet. Anyone who hands over a
+used high-voltage battery to any
+other organization or individual,
+or removes/disassembles a
+high-voltage battery without
+authorization, shall be liable for
+any environmental pollution or
+safety incident so caused.
+
+●
+
+The low-voltage battery features the
+dormancy wakeup. After long-term
+parking, if vehicle finding or unlocking
+cannot be performed with the smart
+key, it indicates that the low-voltage
+battery may have entered a dormant
+state.
+In this case, press and hold the
+microswitch on the driver's door
+handle (while carrying the smart key)
+to wake up the battery and unlock the
+vehicle.
+REMINDER
+●
+
+Low-Voltage Battery
+●
+
+The vehicle's low-voltage battery
+features the intelligent charging
+function. When the high-voltage
+battery is fully charged, the vehicle can
+automatically initiate the high-voltage
+battery to charge the low-voltage
+battery, extending its lifespan.
+
+Wake-up by jump start
+●
+
+REMINDER
+●
+
+●
+
+It is normal that intelligent
+charging with the ignition "OFF"
+produces a sound which is
+usually heard when the ignition is
+switched on.
+When leaving the vehicle, make
+sure all electrical equipment is
+turned off and the doors are
+closed.
+
+●
+
+When the vehicle cannot be woken up
+and unlocked using the driver's door
+microswitch, use the mechanical key
+to open the door. Then, use an external
+12 V power supply and two dedicated
+jump-start cables to start the vehicle.
+Jump starting can only be performed
+through the dedicated interface of
+the under-hood PDB. The connection
+terminals are shown in the illustration.
+●
+
+●
+
+100
+
+If the low-voltage battery is
+extremely low, the instrument
+cluster may display corresponding
+messages and the vehicle may
+goes dormant again. Power on
+the vehicle immediately to charge
+the low-voltage battery. It is
+recommended to charge it for
+more than one hour.
+
+Positive terminal on the front hood
+PDB①
+Negative terminal on ECU housing②
+
+

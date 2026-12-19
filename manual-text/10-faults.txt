@@ -1,0 +1,716 @@
+When Faults Occur
+Reflective Vest
+●
+
+The reflective vest is in the tool kit.
+In case of emergency, always wear
+the reflective vest properly before you
+check for faults or handle accidents to
+ensure your safety.
+
+Starting the vehicle when the
+electronic smart key runs out of
+battery:
+1. Use the mechanical key to unlock the
+vehicle.
+2. Hold the smart key close to the
+designated sensor area at the bottom
+of the front left cup holder.
+3. Press the brake pedal and the START/
+STOP button to start the vehicle.
+
+If Smart Key Battery Is
+Exhausted
+If the smart key indicator does not flash
+and the vehicle cannot be started using
+the start function, the smart key battery
+may be exhausted. It is recommended
+to contact a BYD authorized dealer or
+service provider for battery change as
+soon as possible. In this case, you may
+start the vehicle in no power mode.
+CAUTION
+●
+
+●
+
+●
+
+●
+
+226
+
+Do not place the smart key
+in a position exposed to high
+temperature.
+Do not hit or slam the key with
+hard objects.
+Check for nearby radio stations,
+substations or airport radio
+transmitters that may interfere
+with the normal operation of
+electronic smart keys.
+After locking the vehicle and
+arming its anti-theft alarm
+system, keep the key away from
+the vehicle if you do not use the
+vehicle; otherwise the automatic
+card finding of the vehicle will
+consume the power of the lowvoltage battery and the smart key.
+
+If a High Voltage Fault
+Occurs
+If a fault occurs and the instrument
+cluster displays "Low-voltage electrical
+system failure. Please park safely and
+contact a service center", pull over to a
+safe location immediately and contact a
+BYD authorized dealer or service provider
+for assistance.
+
+If the Vehicle Cannot Be
+Powered On
+Simple Checks
+Before the inspection, make sure that the
+vehicle has been started following the
+correct procedures (see P111) and check
+whether the fuel is sufficient. Also, check
+if the spare key can start the vehicle. If it
+can be started, the original key may have
+been damaged. Contact a BYD authorized
+
+dealer or service provider. If all keys
+cannot be used, the key or smart key
+system may fail. In this case, contact a
+BYD authorized dealer or service provider.
+
+●
+
+1. When the "OK" indicator stays on,
+the vehicle is in ECO mode, and the
+engine is stopped, manually switch
+the gear to Neutral.
+
+If the vehicle does not respond after
+pressing the key
+1. Press and hold the microswitch for 10
+seconds to see if the vehicle or the
+instrument cluster responds.
+2. If there is no response from the
+vehicle or the instrument cluster,
+check whether the low-voltage battery
+connectors are tight.
+3. If the low-voltage battery has been
+tightened, turn on the front interior
+lights. If the interior lights do not turn
+on or are dim, the low-voltage battery
+is low.
+
+2. Press the brake and accelerator
+pedals to the deepest positions at
+the same time, and wait for several
+seconds to activate the cylinder
+clearing function.
+●
+
+●
+
+4. In this case, it is recommended to
+contact a BYD authorized dealer or
+service provider.
+
+●
+
+If the engine fails to start, repeated
+starting attempts may cause fuel
+flooding.
+
+07
+
+If the engine fails to start
+repeatedly and the prompt
+"Engine start failed, please drive
+to safe area and stop to check"
+is displayed on the instrument
+cluster, do not to restart the
+engine, otherwise the generator
+and wiring system will overheat.
+
+If the Engine Fails to Start
+While Driving
+●
+
+Maintain the lane position and
+gradually slow down the vehicle.
+Carefully drive the vehicle off the road
+to a safe place
+
+●
+
+and turn on the hazard warning light.
+
+●
+
+Try to start the engine again.
+
+227
+
+WHEN FAULTS OCCUR
+
+Starting the Engine After Fuel Flooding
+
+If the engine still cannot be started,
+adjustment or repair is required. In this
+case, it is recommended to contact
+a BYD authorized dealer or service
+provider.
+
+●
+
+1. Try starting the vehicle again.
+
+3. If the engine still cannot be started,
+adjustment or repair is required. In this
+case, it is recommended to contact
+a BYD authorized dealer or service
+provider.
+
+f the engine does not start after
+cranking for about five seconds, wait
+for several minutes and then try again.
+
+REMINDER
+
+If the motor drives the engine to crank
+at a normal speed but the engine fails
+to start
+
+2. If the engine still fails to start, it
+may be caused by fuel flooding
+due to repeated starting attempts,
+a malfunction in the battery
+management system) module, or a
+failure in the motor module or other
+related components.
+
+If the engine becomes flooded,
+perform the following operations
+manually:
+
+If the Engine Is
+Overheated
+If the high engine coolant temperature
+warning light turns on and power loss
+is found, it indicates that the engine
+is overheated. Follow the instructions
+below:
+1. Drive the vehicle away from heavy
+traffic and park in a safe place. Turn
+on the hazard warning light, engage
+EPB, and shift into Park. Turn off
+the A/C and place a warning triangle
+behind the vehicle according to the
+local regulations.
+2. If the "high engine coolant
+temperature" warning light turns on,
+stop the engine. If there is a sound
+and the coolant sprays out in the
+engine compartment, open the engine
+hood after the steam disappears. If no
+coolant is sprayed, confirm whether
+the cooling fan is working before and
+after the engine stops. If the fan is not
+working, turn off the power.
+REMINDER
+●
+
+To avoid personal injury, keep the
+hood closed until no coolant flows
+out. The flow of coolant indicates
+high pressure of the engine.
+
+3. Check the radiator, hose and vehicle
+underneath for obvious coolant
+leakage.
+WARNING
+●
+
+When the engine is running, keep
+hands and clothes at a certain
+distance from the rotating fan and
+engine pulley.
+
+4. In case of coolant leakage, stop the
+engine immediately and contact a BYD
+authorized dealer or service provider.
+
+228
+
+5. If there is no obvious leakage, check
+the expansion tank. If coolant is
+insufficient, be sure to wait for the
+engine coolant to cool down to the
+normal range of temperature before
+opening the expansion tank. While the
+engine is running, add coolant to the
+upper scale mark, tighten the cap, and
+then start the engine for two to three
+cycles (start the fan without turning on
+the A/C). After the coolant temperature
+drops to the normal range, check the
+coolant level again. If necessary, add
+more coolant to the appropriate scale.
+A serious loss of coolant indicates a
+leakage. In this case, contact a BYD
+authorized dealer or service provider
+for inspection immediately.
+WARNING
+●
+
+To avoid serious injury from hightemperature steam and liquid
+ejection, do not open the
+expansion tank when the engine
+or radiator is still hot.
+
+Do not use the A/C for an extended period
+while the vehicle is parked, as it may
+cause the engine speed to increase and
+lead to engine overheating, which could
+result in a fire or accident.
+
+If the Vehicle Needs
+Towing
+If the vehicle needs towing, it is
+recommended to contact a BYD
+authorized dealer or service provider,
+a professional towing service, or the
+organization you joined for roadside
+assistance.
+
+CAUTION
+
+WARNING
+●
+
+The vehicle must not be towed by
+other vehicles using only ropes or
+chains.
+
+Recommended transporting method:
+●
+
+Flatbed device
+●
+
+If the vehicle fails and needs towing,
+a flatbed is recommended. When
+the vehicle is being towed, keep its
+four wheels off the ground. Towing
+the vehicle on front or rear wheels
+alone may damage high-voltage
+components.
+
+●
+
+Ensure the vehicle's wheels are
+immobilized during transport to
+prevent potential damage.
+
+Tow Eye
+The front mounting point is shown in the
+illustration.
+
+The rear* mounting point is shown in the
+illustration.
+
+●
+
+●
+
+●
+
+When moving a vehicle on a flat
+trailer, make sure that the vehicle
+being moved is properly secured
+to prevent it from sliding back.
+It is recommended to use
+professional tie-down straps and
+tensioners, and employ the overthe-wheel method to secure the
+vehicle.
+When fixing the vehicle, do not
+pass the fixtures such as straps
+and ropes through the wheels
+or tie them on the chassis,
+suspension and other body parts
+to prevent damaging the vehicle.
+
+●
+
+●
+
+If the vehicle needs rescue, contact a
+professional rescue or the customer
+service number.
+In emergency situations where the
+vehicle needs to be towed for
+rescue, follow the precautions below.
+If these precautions conflict with
+applicable regulations, always adhere
+to applicable regulations to prevent
+vehicle damage or personal injury.
+●
+
+The towing vehicle must be in good
+conditions and the towed vehicle in
+
+229
+
+WHEN FAULTS OCCUR
+
+CAUTION
+
+07
+
+Neutral gear. The towing speed must
+be no more than 5km/h.
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Never use jerking actions to pull the
+vehicle.
+The towed vehicle must not carry any
+person except for the driver.
+Both towing and towed vehicles must
+have their hazard warning lights on.
+To avoid damages to the vehicle, only
+the in-vehicle tow eye can be used.
+The distance between the towing and
+towed vehicles must be more than 4
+meters but less than 10 meters.
+The width and weight of the towed
+vehicle must not be greater than
+those of the towing vehicle.
+When towing, ensure the
+surroundings are clear and spacious,
+and that no one is near the towing
+device.
+When freeing the vehicle, control to
+make it travel in the direction of tow
+force. Dragging the vehicle from the
+side or vertically is prohibited.
+The towed vehicle must be
+controlled by a driver inside the
+cabin, with the steering and braking
+systems in normal conditions.
+WARNING
+
+●
+
+●
+
+230
+
+Never rescue a stuck or highcentered vehicle with tow eyes.
+Call a professional rescue or the
+customer service number.
+If the steering or braking system
+of the towed vehicle fails, contact
+a professional rescue or call the
+customer service number. Do not
+tow the vehicle directly.
+
+If a Tire Goes Flat
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+In case of a flat tire, slow down, keep
+straight, and drive off the busy road to
+a safe place.
+Park on solid, flat ground and avoid
+motorway forks.
+Engage EPB and shift into Park.
+Power off the vehicle and turn on the
+hazard warning light.
+Be sure to have all passengers get off
+the vehicle and ask them to go to a
+safe place away from crowded traffic.
+To prevent slipping, secure the vehicle
+by wedging the tire diagonally against
+the flat tire.
+CAUTION
+●
+
+Do not continue driving with a
+flat tire. Even a short distance of
+driving with a flat tire can cause
+irreparable damage.
+
+In-Vehicle Tools
+In-vehicle tools are stored in a tool box
+under the trunk cover flap.
+These include: warning triangle, reflective
+vest, lug nut cap removal clamp, tire
+repair kit, and tow eye.
+REMINDER
+●
+
+In an emergency where you need
+to service the vehicle yourself, you
+must know how to use these invehicle tools and their locations.
+
+Placing the Warning Triangle
+The warning triangle is used to warn
+vehicles coming from behind and to
+avoid collisions due to high speed or late
+braking.
+
+WARNING
+
+REMINDER
+●
+
+●
+
+When parking for repair,
+remember to place a hazard
+warning sign in accordance with
+local codes. The red side of the
+triangular warning sign should
+face the oncoming vehicles to
+warn them to avoid danger.
+
+●
+
+Tire sealant is highly flammable
+and harmful to health. Take
+necessary precautions to prevent
+fire and avoid contact with skin,
+eyes, and clothing; keep away
+from children; and do not inhale
+its vapor.
+
+In case of contact with tire sealant:
+
+After use, recover the warning
+triangle for future use.
+
+●
+
+How to use the warning triangle:
+1. Take the warning triangle out of its
+box.
+2. Attach the ends to form a triangle.
+
+●
+
+3. Mount the supports as shown.
+●
+
+●
+
+If tire sealant comes into contact
+with the skin or gets into
+the eyes, thoroughly flush the
+affected body part immediately
+with plenty of clean water.
+Change contaminated clothing
+immediately.
+In case of an allergic
+reaction, seek medical attention
+immediately.
+
+Using the tire repair kit
+Using Tire Repair Kit*
+●
+
+The tire sealant is used to seal
+small cuts, especially tread cuts or
+punctures. It is just an emergency
+solution for you to drive to the nearest
+service center, and only for short
+emergency stretches, even if the tire is
+not deflated.
+
+●
+
+●
+
+Refer to the labels on the inflator and
+tire sealant bottle for usage of the kit.
+If the inflator needs to be connected
+to a power source, plug the inflator
+into the vehicle's 12 V socket, start the
+vehicle, and turn on the inflator. The
+tire sealant is then filled through the
+inflator hose into the tire along with
+air.
+
+WARNING
+●
+
+The tire sealant is only suitable for
+repairing minor damages of tires.
+If a wheel is damaged, do not use
+the tire sealant.
+
+REMINDER
+●
+
+Make sure the inflator switch is
+off before plugging into the 12V
+socket of the vehicle.
+
+231
+
+07
+WHEN FAULTS OCCUR
+
+If tire sealant is ingested by
+accident, rinse mouth thoroughly
+and drink plenty of water
+immediately. Do not induce
+vomiting, but seek medical
+attention immediately.
+
+REMINDER
+Do not use the inflator
+continuously for more than 10
+minutes at a time.
+
+●
+
+●
+
+●
+
+●
+
+Observe the tire pressure reading on
+the inflator.
+●
+
+If the tire pressure does not
+reach 180 kPa (1.8 bar) within 10
+minutes (red area shown in the
+illustration), turn off the inflator. You
+are recommended to contact a BYD
+authorized dealer or service provider.
+
+●
+
+When the tire pressure is between
+180–320 kPa (1.8–3.2 bar) (green and
+yellow areas shown in the illustration),
+remove the kit as soon as possible and
+drive at a speed below 80 km/h within
+one minute, with the furthest driving
+distance not exceeding 10 km, to
+let the tire sealant evenly distributed
+within the tire.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Stop to check the repaired tire and the
+tire pressure reading on the inflator.
+
+232
+
+If the tire pressure is between 130–
+220 kPa (1.3–2.2 bar), repeat the
+process to fill the tire sealant into
+the tire and observe the tire pressure
+gauge reading on the inflator.
+If the tire pressure does not reach
+130 kPa (1.3 bar), contact a BYD
+authorized dealer or service provider.
+REMINDER
+
+●
+
+●
+
+If the tire pressure is greater than
+220 kPa (2.2 bar), drive to the nearest
+service center at a speed below 80
+km/h.
+
+Using tire repair kit on damaged
+tires is only an emergency
+solution. Please change the tires
+at a professional repair center
+as soon as possible. It is
+recommended that you contact
+a BYD authorized dealer or
+service provider and inform the
+maintenance technician that tire
+sealant has been used.
+After the use of the tire repair kit,
+it is recommended to purchase
+new tire sealant and inflation
+hoses at a BYD authorized dealer
+or service provider.
+Avoid hard acceleration and highspeed turns.
+Do not exceed the 80 km/h
+maximum speed limit and replace
+flat tires as soon as possible. Do
+not drive further if the vehicle
+experiences strong vibration,
+unstable performance, or noise.
+Avoid impact or compression of
+the tire sealant to ensure stable
+performance.
+It is recommended to replace the
+tire sealant when it approaches
+
+REMINDER
+the shelf life on the packaging, or
+has been impacted/compressed.
+
+07
+WHEN FAULTS OCCUR
+233
+
+234
+
+08
+
+TECHNICAL DATA
+Vehicle Data.................................... 236
+Other Information.......................... 240
+Declarations of Conformity............ 243
+
+

@@ -1,0 +1,1151 @@
+Instrument Cluster
+Instrument Cluster View
+LCD Instrument Cluster
+
+●
+
+38
+
+1
+
+Direction
+
+2
+
+Time
+
+3
+
+Driving mode
+
+4
+
+OK
+
+5
+
+Speedometer
+
+6
+
+Gear status
+
+7
+
+Power mode
+
+8
+
+Outside temperature
+
+9
+
+Total mileage
+
+10
+
+Power meter
+
+11
+
+Driving range
+
+12
+
+Fuel gauge
+
+13
+
+State of charge (SOC)
+
+CAUTION
+
+CAUTION
+
+When the instrument
+cluster experiences occasional
+communication delays, it may
+automatically switch to simple
+mode for safe driving. In
+this mode, essential driving
+information remains displayed
+and vehicle operation is not
+affected. The system returns to
+normal mode automatically once
+
+communication recovers. If it does
+not, try the following steps to
+switch back to normal mode:
+1. Press and hold the scroll button
+on auxiliary dashboard for
+three seconds to restart the
+instrument cluster information
+display system.
+
+●
+
+CAUTION
+
+2. While safety is ensured, restart
+the vehicle.
+
+and is subject to actual factory
+configuration.
+
+If the instrument cluster
+remains in simple mode after
+those actions have been
+taken, promptly contact a BYD
+authorized dealer or service
+provider for inspection.
+
+Instrument Cluster
+Indicators
+
+02
+
+Indicators/Warning Lights
+
+The image of the instrument
+cluster view is for reference only
+Indicator
+
+Name
+
+Indicator
+
+INSTRUMENT CLUSTER
+
+●
+
+CAUTION
+
+Name
+
+Turn signal indicator
+
+Position light
+indicator
+
+Discharge indicator
+
+OK indicator
+
+GPF regeneration
+indicator*
+
+Low beam indicator
+
+EV indicator
+
+HEV indicator
+
+AVH indicator
+
+HDC indicator
+
+ICC active indicator*
+
+Forced EV indicator
+
+AFL indicator*
+
+High beam indicator
+
+ACC working
+indicator*
+
+Lane support system
+indicator*
+
+Trailer mode
+indicator*
+
+AVH standby
+indicator
+
+39
+
+Indicator
+
+40
+
+Name
+
+Indicator
+
+Name
+
+AEB fault warning
+light*
+
+BSD fault warning
+light*
+
+AVAS OFF indicator
+
+Driving power limit
+indicator
+
+GPF regeneration
+fault warning light*
+
+Rear fog light
+indicator*
+
+Low tire pressure
+warning light
+
+Oil life monitoring
+indicator
+
+Smart key warning
+light
+
+Main alarm indicator
+
+ESC OFF warning
+light
+
+ESC fault warning
+light
+
+Headlight fault
+warning light
+
+Engine fault warning
+light
+
+ABS fault warning
+light
+
+High-voltage battery
+low SOC warning
+light
+
+Low fuel warning
+light
+
+ICC fault warning
+light*
+
+Lane support system
+fault warning light*
+
+LDA off indicator*
+
+ELKA fault warning
+light*
+
+ELKA off indicator*
+
+TSR off indicator*
+
+TSR fault warning
+light*
+
+AEB warning light*
+
+Motor overheating
+warning light
+
+Indicator
+
+Name
+
+Indicator
+
+Name
+Powertrain fault
+warning light
+
+Parking brake
+system fault warning
+light
+
+Seat belt indicator
+
+Airbag fault warning
+light
+
+Steering system fault
+warning light
+
+Coolant overheating
+warning light
+
+Low oil pressure
+warning light
+
+High-voltage battery
+charging connection
+indicator
+
+Low-voltage power
+system fault warning
+light
+
+High-voltage battery
+overheating warning
+light
+
+High-voltage battery
+fault warning light
+
+EPB indicator
+Indicators/Warning Lights Description
+
+authorized dealer or service provider
+for inspection as soon as possible.
+Before the BYD authorized dealer or
+service provider finds out the fault, be
+careful to drive the vehicle and avoid
+driving at a high speed or fully pressing
+the accelerator pedal.
+
+Emission system fault warning
+light
+●
+
+●
+
+With the vehicle powered ON, this
+fault indicator is on for self-check.
+If on at any other time, it indicates
+that a certain control system of the
+vehicle may be faulty. Even if the
+performance abnormality cannot be
+noticed, continuous operation in this
+state may cause serious damage to the
+vehicle.
+If this warning light lights up when the
+vehicle is not in self-check, drive the
+vehicle to the roadside safely, power
+the vehicle off, and power it on again.
+Check this warning light when starting
+the engine. If the warning light is still
+on, it is recommended to contact a BYD
+
+●
+
+If the fault warning light lights up
+frequently, contact a BYD authorized
+dealer or service provider for
+inspection, even if it goes out after the
+above steps are followed.
+CAUTION
+●
+
+Continuous driving after the
+emission system fault warning
+light turns on may damage the
+emission control system and the
+engine.
+
+41
+
+02
+INSTRUMENT CLUSTER
+
+Speed limit
+indicator*
+
+Low fuel warning light
+●
+
+This indicator is on the fuel gauge. If
+on, it indicates little fuel in the fuel
+tank and reminds the driver to refuel
+as soon as possible to avoid running
+out of fuel. When the fuel tank shakes
+on a slope or curve, the low fuel
+warning light may be on earlier than
+usual.
+
+●
+
+●
+
+Smart key warning light
+
+When the ABS fault warning light is on
+(with the parking brake system fault
+warning light off), since ABS does not
+operate, the wheels will be locked in
+case of emergency braking or braking
+on a slippery road.
+If any of the following cases occurs, it
+means there is a fault in components
+monitored by the warning light system.
+In that case, contact a BYD authorized
+dealer or service provider for vehicle
+inspection as soon as possible.
+●
+
+●
+
+●
+
+●
+
+●
+
+If the key is not in the vehicle when
+the START/STOP button is pressed, the
+warning light will light up for a few
+seconds, a beep will be heard, and a
+"Key not detected" message will be
+displayed.
+
+●
+
+If you carry the electronic smart key
+and press the START/STOP button, this
+warning light will not light up and the
+vehicle can be powered on.
+
+●
+
+This warning light will disappear if the
+key is taken into the vehicle within a
+few seconds after the light turns on.
+
+●
+
+If the warning light flashes after
+you press the START/STOP button, it
+indicates low battery of the key.
+
+●
+
+This warning light is steady on when
+the ignition is switched on. If the antilock braking system (ABS) is working
+properly, the light goes out in a few
+seconds. Thereafter, if the system fails,
+the light lights up again until the fault
+is cleared.
+When the ABS fault warning light is
+on (with the parking brake system
+fault warning light off), the braking
+system continues to operate whereas
+ABS does not.
+
+42
+
+This warning light turns on during
+driving.
+REMINDER
+
+ABS fault warning light
+●
+
+This warning light does not come on
+or is steady on when the ignition is
+on.
+
+●
+
+A warning light that lights up
+briefly during operation does not
+indicate a problem.
+If both warning lights for ABS and
+the parking brake system turn
+on, immediately park the vehicle
+in a safe place and contact a
+BYD authorized dealer or service
+provider. Braking at this time
+can render the vehicle unstable,
+given the malfunction of the ABS
+system.
+
+The ABS has a self-check function. If
+a malfunction occurs, the ABS fault
+warning light turns on, indicating an
+ABS failure. In this case, the brake
+system will still provide normal braking
+capability as in a conventional vehicle
+without ABS. However, under strong
+braking, the front or rear wheels may
+lock up, which could result in loss
+of steering control or skidding. If this
+occurs, especially in rainy or snowy
+conditions, avoid pressing the brake
+pedal forcefully to prevent loss of
+vehicle control. It is recommended
+
+to contact an authorized BYD service
+center for inspection as soon as
+possible.
+●
+
+●
+
+●
+
+If the ABS warning light and
+the parking system warning light
+illuminate simultaneously, and the
+electronic parking brake is fully
+released, it indicates that the brake
+force distribution system between the
+front and rear wheels has also failed.
+If the brake pedal feels abnormal, take
+measures immediately. The braking
+system is dual-circuited, so partial
+failure cannot prevent the other two
+wheels from braking. In such a
+situation, you need to press the brake
+pedal further to slow the vehicle, and
+braking distance is longer. Decelerate
+the vehicle and safely move it to the
+roadside. A longer braking distance
+can present serious driving hazards, so
+the vehicle must be towed away for
+immediate repair.
+If you have to drive a short distance
+under such conditions, proceed at low
+speed with extreme caution.
+
+●
+
+●
+
+●
+
+This warning light is steady on when
+the ignition is switched on. It turns off
+in a few seconds if the tire pressure
+monitoring system is working properly.
+If the system fails, this warning light
+turns on again.
+When the tire pressure fault warning
+light comes on or flashes, the message
+"Please check TPMS" is displayed
+on the instrument cluster, and the
+tire pressure is displayed as "---", it
+indicates that the tire pressure system
+is faulty.
+When the tire pressure value displays
+"No Signal", it indicates that the tire
+pressure signal at the location of
+the vehicle may be disturbed or the
+
+In the event of any of the situations
+above, it is recommended to contact
+a BYD authorized dealer or service
+provider for inspection as soon as
+possible.
+ESC fault warning light
+
+●
+
+●
+
+Tire pressure fault warning light
+●
+
+When the tire pressure fault warning
+light is solid on and one or more
+values on the tire pressure screen
+turn yellow, it indicates that the
+corresponding tire is underinflated.
+When the temperature value of one
+or more tires turns yellow, it indicates
+that the tire temperature is too high.
+
+●
+
+●
+
+●
+
+This warning light is steady on when
+the ignition is switched on. If ESC
+functions properly, the light goes out
+in a few seconds. If the system fails,
+this warning light turns on again until
+the system fault is fixed.
+If the ESC warning light flashes
+temporarily while the vehicle is in
+motion, it indicates the ESC system is
+working.
+When the ESC warning light turns on
+(with the ABS fault warning light and
+the parking brake system fault warning
+light off), it indicates that ESC fails
+but the ABS and the braking system
+continue to operate normally.
+When the ESC warning light turns
+on (with the ABS fault warning light
+and the parking brake system fault
+warning light off), the ESC system
+does not work. This means the vehicle
+is extremely unstable at sharp turns
+or when the driver steers away from
+obstacles ahead.
+If any of the following cases occurs, it
+means there is a fault in components
+monitored by the warning light system.
+In that case, contact a BYD authorized
+
+43
+
+02
+INSTRUMENT CLUSTER
+
+●
+
+tire pressure monitoring module is
+damaged.
+
+dealer or service provider for vehicle
+inspection as soon as possible.
+●
+
+●
+
+REMINDER
+
+This warning light remains off
+(self-check not performed within 5
+seconds) after the vehicle is powered
+on.
+This warning light is steady on while
+driving.
+
+unstable, given the malfunction of
+ESC system.
+Driving power limit warning light
+●
+
+REMINDER
+●
+
+●
+
+A warning light that lights up
+briefly during operation does not
+indicate a problem.
+If the ESC warning light remains
+on while the warning lights for
+the ABS and the parking brake
+system are on, immediately stop
+the vehicle in a safe place and
+contact a BYD authorized dealer
+or service provider. Braking at
+this time can render the vehicle
+unstable, given the malfunction of
+the ABS system.
+ESC OFF warning light
+
+●
+
+●
+
+Seat belt reminder indicator
+●
+
+REMINDER
+
+This warning light reminds the driver
+and the passenger to fasten their seat
+belts. With the ignition on, if either the
+driver or the passenger doesn't fasten
+a seat belt, the corresponding seat belt
+indicator will light up. It remains on
+until the seat belt is fastened.
+Airbag fault warning light
+
+●
+
+With the ignition on, this warning light
+turns on for a few seconds and then
+goes off.
+When the "ESC OFF" switch is turned
+on, the light should remain steady on
+and the ESC system will not operate.
+When the ESC OFF switch is pressed
+again, this warning light should turn
+off and the ESC system returns to
+normal.
+
+When the motor power is limited,
+this warning light will light up, and
+it is recommended to contact a BYD
+authorized dealer or service provider
+immediately.
+
+●
+
+With the ignition on, this warning light
+turns on and then off after a few
+seconds if the airbag system is working
+properly. This warning light is used
+to monitor the airbag ECU, collision
+sensors, inflation device, warning
+lights, connections, and power supply.
+If any of the following cases occurs, it
+means there is a fault in components
+monitored by the warning light system.
+In that case, contact a BYD authorized
+dealer or service provider for vehicle
+inspection as soon as possible.
+●
+
+●
+
+44
+
+If the ESC OFF warning light is
+on, stay alert and maintain a slow
+driving speed in sharp turns and
+when avoiding obstacles. Braking
+at this time can render the vehicle
+
+●
+
+When the ignition is switched on, this
+warning light remains off or is solid
+on after the ignition is switched on.
+This warning light turns on or flashes
+during driving.
+
+Parking brake system fault warning
+light
+
+CAUTION
+●
+
+If any of the following conditions occurs,
+immediately park the vehicle at a safe
+place and contact a BYD authorized
+dealer or service provider.
+This warning light lights up in the
+following conditions:
+●
+
+●
+
+REMINDER
+●
+
+●
+
+●
+
+●
+
+When the brake fluid level is low,
+park the vehicle because it is
+dangerous to continue driving.
+
+●
+
+●
+
+Fault warning lights for the parking
+brake system and ABS come on
+simultaneously. In this case, the
+parking brake system or the EPB may
+not work normally, lengthening the
+braking distance. Braking at this time
+can render the vehicle unstable, given
+the malfunction of the ABS system.
+Drive with caution.
+
+CAUTION
+If any of the following conditions
+occurs, immediately park the vehicle
+at a safe place and contact a
+BYD authorized dealer or service
+provider.
+
+When the steering system is faulty,
+this warning light is steady on. It is
+recommended to bring the vehicle to
+a BYD authorized dealer or service
+provider for inspection.
+REMINDER
+
+When the engine is running, this
+indicator is solid on if the brake
+fluid level and EPB system operation
+are normal (the EPB is engaged and
+released normally, and the message
+"Please check the EPB" is not
+displayed).
+
+If this warning light lights up briefly
+during operation, it does not indicate
+a problem.
+
+02
+
+Steering system fault warning
+light
+
+●
+
+●
+
+The steering system features an
+electric motor to reduce the force
+required to turn the steering
+wheel.
+When turning the steering wheel,
+a hum may be heard from the
+running motor. This does not
+indicate that the motor is faulty.
+Do not turn the steering wheel
+to its limit position for more
+than five seconds, otherwise
+the activation of temperature
+protection will result in heavy
+steering or damage the steering
+system.
+
+If you have turned the steering wheel
+frequently with the vehicle staying put
+for a long time, the steering wheel may
+become difficult to turn even if the
+warning light does not turn on. This is
+not a fault.
+●
+
+To prevent steering system
+overheating, the power assist effect
+will be reduced if the steering wheel
+has been frequently turned with the
+vehicle staying put for a long time. As
+
+45
+
+INSTRUMENT CLUSTER
+
+This warning light comes on when the
+ignition is switched on and the brake
+fluid level is low.
+
+When the engine is running
+and the light is still on, the
+brake may malfunction, resulting
+in extended stopping distances.
+Firmly depress the brake pedal to
+initiate an emergency stop.
+
+a result, the steering wheel become
+difficult to turn. Lower the steering
+frequency or power off the vehicle.
+The system will recover within 10
+minutes.
+
+CAUTION
+●
+
+WARNING
+●
+
+If the steering system fault
+warning light goes on,
+immediately park the vehicle
+safely, and contact a BYD
+authorized dealer or service
+provider.
+
+Low-voltage power system fault
+warning light
+●
+
+Coolant overheating indicator
+●
+
+When the power gear is "ON",
+this light is on, indicating that the
+coolant temperature is high. It is
+recommended to stop the vehicle
+for cooling. In harsh conditions, like
+hot season and long periods of hill
+climbing and high speed driving, the
+engine may overheat.
+
+●
+
+●
+
+●
+
+This light is about warning of low oil
+pressure. If this warning light flashes
+or remains on during driving, drive
+off the road, park the vehicle in a
+safe place, and shut down the engine
+immediately. It is recommended to
+contact a BYD authorized dealer or
+service provider for help.
+When the engine is idling, this warning
+light may flash occasionally, or go on
+momentarily after emergency braking.
+When the engine is accelerating
+gradually, if this indicator goes out, the
+oil pressure is normal.
+This warning light goes on in case of
+very low oil level.
+
+46
+
+If this warning light turns on while
+driving, it indicates that there is a
+problem with the charging system, DC
+system, or low-voltage power system.
+The engine can continue igniting until
+the battery runs out. Turn off the
+air conditioning, fans, multimedia,
+etc., and drive to the nearest BYD
+authorized dealer or service provider
+for maintenance.
+Powertrain fault warning light
+
+●
+
+●
+
+Low oil pressure warning light
+
+Do not drive the vehicle when
+the warning light is on, even for
+a short distance. Otherwise, the
+engine may be damaged.
+
+If the powertrain fails, this warning
+light turns on.
+If any of the following cases occurs, it
+means there is a fault in components
+monitored by the warning light system.
+In that case, contact a BYD authorized
+dealer or service provider for vehicle
+inspection as soon as possible.
+●
+
+●
+
+This warning light is steady on when
+the ignition is switched on.
+This warning light turns on during
+driving.
+CAUTION
+
+●
+
+Try not to drive the vehicle when
+the warning light is on. Contact a
+BYD authorized dealer or service
+provider to check the problem as
+soon as possible.
+
+High-voltage battery overheating
+warning light
+●
+
+●
+
+TSR indicator*
+●
+
+The high-voltage battery may overheat
+under the following operating
+conditions:
+●
+
+●
+
+●
+
+Long period of stop-and-go
+traffic condition, frequent rapid
+acceleration, frequent hard braking,
+or vehicle running for a long time
+without pause.
+
+This warning light comes on when
+the ignition is switched on. If the
+high-voltage battery system is working
+properly, this warning light will turn off
+in a few seconds. If this light lights up
+again thereafter, it indicates a system
+failure. It is recommended to contact
+a BYD authorized dealer or service
+provider for inspection as soon as
+possible.
+If any of the following cases occurs, it
+means there is a fault in components
+monitored by the warning light system.
+In that case, contact a BYD authorized
+dealer or service provider for vehicle
+inspection as soon as possible.
+●
+
+●
+
+When this indicator lights up, it means
+that the vehicle system has recognized
+the speed limit value on current road
+section.
+
+Driving up a slope for a long time in
+hot weather
+
+GPF regeneration indicator*
+●
+
+High-voltage battery fault
+warning light
+●
+
+When this indicator is on or flashes,
+pay attention to the distance from the
+vehicle ahead, and do not get too close
+to it to prevent potential collision.
+
+This warning light is steady on when
+the ignition is on.
+This warning light is steady on or
+occasionally turns on while driving.
+
+When the gasoline particulate filter
+(GPF) soot load (emitted particulate
+matter) reaches a certain level, the GPF
+will actively regenerate and the GPF
+indicator is solid green. Under suitable
+driving conditions, it is recommended
+to drive on highways as much as
+possible to allow the particulates to
+be burned off. Once regeneration is
+complete, the GPF indicator light will
+turn off automatically.
+GPF regeneration fault warning
+light*
+
+●
+
+When the gasoline particulate filter
+(GPF) soot load (emitted particulate
+matter) reaches its maximum capacity,
+fuel consumption increases, power
+performance decreases, and the GPF
+indicator is solid yellow. In this case,
+contact a BYD authorized dealer or
+service provider for inspection.
+REMINDER
+●
+
+If the vehicle is driven in EV mode
+for a long time, this function starts
+the engine for maintenance and
+a prompt is displayed on the
+
+47
+
+02
+INSTRUMENT CLUSTER
+
+●
+
+If this warning light is on, it
+indicates that the high-voltage battery
+temperature is too high and the
+vehicle must be stopped to cool down.
+When the warning light flashes, it is
+recommended to immediately stop the
+vehicle safely and leave the vehicle as
+soon as possible.
+
+AEB warning light*
+
+Other Instrument Cluster Fault
+Prompts
+
+REMINDER
+instrument cluster: The engine
+has been started for maintenance.
+
+Symbol
+
+Fault Prompt
+
+The instrument cluster may display the
+following fault prompts. Handle them as
+recommended.
+Response
+
+The on-board charging system is faulty. Check
+the charging connection, and reconnect the
+Check the OBC system charging equipment. If the fault persists,
+contact a BYD authorized dealer or service
+provider.
+Check the vehicle
+network
+
+The vehicle may be disconnected from the
+data network. Park the vehicle at a safe place
+immediately, and contact a BYD authorized
+dealer or service provider.
+
+Engine attachment
+limited
+
+The engine system is faulty. Contact a BYD
+authorized dealer or service provider.
+
+Check the headlamp
+system
+
+The headlight is faulty. Contact a BYD
+authorized dealer or service provider.
+
+The AEB function is
+limited*
+
+The automatic emergency braking (AEB)
+system is faulty. In this case, park the vehicle
+at a safe place, and contact a BYD authorized
+dealer or service provider.
+
+Check the BSD
+system*
+
+The blind spot detection system for lane
+change is faulty. In this case, park the vehicle
+at a safe place, and contact a BYD authorized
+dealer or service provider.
+
+BSD limited*
+
+The BSD function is limited. In this case, park
+the vehicle at a safe place, and contact a BYD
+authorized dealer or service provider.
+
+Function safety
+failure*
+
+The instrument cluster connection is faulty.
+Contact a BYD authorized dealer or service
+provider.
+
+The shifter controller is faulty. In this case,
+Check the gear system park the vehicle safely, and contact a BYD
+authorized dealer or service provider.
+
+48
+
+03
+
+CONTROLLER
+OPERATION
+Doors and Keys................................. 50
+Seats..................................................61
+Steering Wheel..................................65
+Wipers............................................... 68
+Mirrors............................................... 71
+Switches............................................72
+
+

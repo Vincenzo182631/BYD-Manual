@@ -1,0 +1,1614 @@
+are detected, stop and turn off
+the vehicle immediately. Use a fire
+extinguisher to put out the fire if
+necessary.
+●
+
+●
+
+●
+
+Look for the ignition point. If the
+front compartment is smoking, do not
+open the hood immediately. (Doing so
+will let a large amount of air in and
+cause fire spreading. There is limited
+comburent in the front compartment.
+Keeping the hood closed controls the
+fire so that the fire can be put out
+more easily.) Point the on-board fire
+extinguisher at the ignition point from
+the hood gap to put the fire out, or
+seek help from the passing cars. If you
+can borrow more fire extinguishers,
+open the hood to put it out when you
+cannot see any flame from outside
+
+Starting the Vehicle
+In normal cases, start the vehicle as
+below:
+●
+
+●
+
+Carry a valid smart key with you,
+depress the brake pedal ① and press
+the START/STOP button ② at the
+same time, and then the OK indicator
+on the instrument cluster illuminates,
+indicating that the vehicle is ready for
+driving.
+Shift to "D" or "R" position, and
+then the electronic parking brake
+will be released automatically. Do
+not start driving the vehicle until
+hearing a motor release sound from
+the electronic parking brake system.
+
+If the fire brigade is involved, ask for
+a duty performance certificate and a
+description of fire cause.
+After occurrence of the accident,
+contact the insurance company for
+post-event handling in a timely
+manner.
+REMINDER
+●
+
+In order to mitigate losses in
+the event of an accident, the
+purchase of fire loss insurance is
+recommended.
+
+Situations when the vehicle cannot
+power on
+●
+
+The vehicle cannot power on in the
+following situations:
+●
+
+After you press the START/STOP
+button, the smart key warning light
+turns on, a beep sounds, and
+the message "No key detected" is
+displayed on the instrument cluster.
+This means that the key is not in the
+vehicle or cannot be detected due to
+interference.
+
+111
+
+04
+USING AND DRIVING
+
+●
+
+Call the fire alarm in time, and
+also dial the insurance company's
+reporting number and ask the
+company to come to the fire site for
+handling.
+
+Starting and
+Driving
+
+●
+
+●
+
+The key is somewhere unsuitable
+for detection, such as on the floor,
+in the cup holder, trunk, or storage
+compartment.
+
+Pressing the Start/Stop button may not
+enable the start function due to:
+●
+
+●
+
+●
+
+Except for causes mentioned above,
+the smart access and start system
+also fails to work normally under
+some conditions due to different
+service environments. See P59 for
+details.
+
+Engage the parking brake firmly.
+Turn off all unnecessary lights and
+accessories.
+
+●
+
+Shift to Park or Neutral.
+
+●
+
+Switch the ignition off.
+
+●
+
+●
+
+2. If there is no valid operation within 10
+minutes after remote start, the vehicle
+stops and powers off, and turn signals
+flash twice.
+
+If the electronic smart key does
+not work, the smart key system
+warning indicator on the instrument
+cluster flashes, and the message
+"Low key battery" is displayed, the
+key battery may have run out. Follow
+the descriptions in P226 and replace
+the smart key battery as soon as
+possible.
+
+Starting the vehicle in emergencies:
+●
+
+it is started, turn signals will flash three
+times.
+
+The electronic smart key is in the
+vehicle.
+
+3. Press and hold the remote start/stop
+button on the electronic smart key for
+two seconds. The vehicle powers off,
+and turn signals flash twice.
+
+Auto Power On/Off*
+●
+
+●
+
+Press and hold the smart key start
+button for over 15 seconds.
+
+Auto power on/off is disabled as
+delivered from the factory. You can
+enable them on the infotainment
+toucshcreen by tapping
+→ Drive →
+Comfort Driving.
+When auto power on is enabled, power
+on the vehicle in either of the following
+two methods:
+●
+
+CAUTION
+●
+
+Do not touch the power button
+while driving.
+●
+
+Remote Start
+Starting the vehicle
+1. Press and hold the remote start/stop
+button on the electronic smart key for
+two seconds to start the vehicle. After
+
+112
+
+●
+
+Method 1: After unlocking with the
+valid smart key, microswitch, NFC
+key* or by using the BYD App*,
+open the driver's door for the first
+time while carrying the valid key to
+activate the feature.
+Method 2: Press the brake pedal
+while carrying the valid smart key,
+NFC key* or using the BYD App* to let
+the vehicle become drive-ready.
+
+When auto power off is enabled, power
+off the vehicle in either of the following
+two methods:
+
+●
+
+●
+
+Method 1: Press the START/STOP
+button.
+
+touchscreen by tapping
+→ Energy
+→ Energy Manager → Regenerative
+Braking so that he vehicle delivers the
+optimal regenerative braking based on
+the chosen mode and actual driving
+conditions.
+
+Method 2: Shift to Park, and lock
+from the outside with the valid smart
+key, microswitch, NFC key* or using
+the BYD App*.
+
+●
+
+REMINDER
+●
+
+●
+
+Auto power on is operational only
+when the driver's door is opened
+for the first time after unlocking.
+If a door other than the
+driver's door is first opened after
+unlocking:
+●
+
+●
+
+●
+
+●
+
+●
+
+When the ignition is still off,
+opening the driver's door the
+first time switches it on.
+When the ignition has been
+switched on and then off,
+opening the driver's door does
+not switches it back on.
+
+You can select the regeneration
+intensity based on your preferred
+deceleration sense when releasing
+the accelerator pedal. Different
+deceleration senses deliver different
+driving experiences.
+WARNING
+●
+
+When auto power on is disabled,
+the brake pedal and the START/
+STOP button must be pressed to
+power on the vehicle.
+●
+
+To prevent false triggering, BYD
+App* can only lock but not power
+off the vehicle.
+
+Driving
+Driving Energy Settings
+
+●
+
+During driving, energy is recovered
+through regenerative brakes when
+the vehicle decelerates. For higher
+efficiency, do not accelerate or
+decelerate the vehicle unnecessarily.
+You can set the regenerative
+braking intensity according to your
+driving habits on the infotainment
+
+Do not adjust the regenerative
+braking intensity while driving
+at high speeds, as you may be
+distracted, resulting in accidents.
+CAUTION
+
+Auto power on is not operational
+when the hood is open.
+
+●
+
+●
+
+Standard: Requires longer
+deceleration time and coast distance
+than the High mode.
+
+●
+
+●
+
+When the battery temperature is
+too low or too high, or when the
+battery SOC is high, regenerative
+braking may be limited.
+Regenerative braking cannot
+replace conventional braking.
+In scenarios requiring strong
+deceleration or when driving
+downhill, the driver should apply
+brakes as needed.
+The set regenerative braking
+intensity is stored and remains
+effective after the vehicle is
+powered off and restarted.
+
+In HEV mode, the engine automatically
+starts and stops as needed to charge
+the battery or provide additional
+
+113
+
+04
+USING AND DRIVING
+
+●
+
+●
+
+High: Provides maximum energy
+recovery, resulting in a higher vehicle
+deceleration.
+
+power. In some conditions, the engine
+may start, or stop if it has started.
+●
+
+Vehicle power is lower at low battery
+SOC than that at high battery SOC.
+
+Kick-Down function*
+●
+
+●
+
+●
+
+●
+
+When climbing a slope or requiring
+rapid acceleration, depress the
+accelerator pedal close to its end
+position. As the pedal resistance
+increases, the Kick-Down function is
+triggered, raising the engine RPM to
+provide greater power.
+The higher the battery charge, the
+more powerful the battery discharge,
+and the engine will operate normally,
+providing a better acceleration
+experience.
+
+●
+
+Interior
+●
+
+●
+
+●
+
+●
+
+Faults of the battery, generator, or
+engine affect Kick-Down power output.
+Frequent triggering of the Kick-Down
+function will cause the battery level of
+the vehicle to drop rapidly.
+
+●
+
+●
+
+Exterior
+●
+
+●
+
+●
+
+Tires: check tire pressure and
+carefully inspect tires for any cut,
+damage, foreign material, anomaly,
+and excessive wear.
+
+●
+
+114
+
+Instrument cluster: Particularly,
+verify that maintenance indicator,
+instrument cluster lighting, and
+defroster work properly.
+Brake pedal: Verify that there is
+enough space for the brake pedal to
+work.
+Low-voltage battery and cables: Check
+connectors for any corrosion or
+looseness and any cracks in the lowvoltage battery housing.
+
+Spare fuses: Verify that spare fuses of
+all rated charges in the fuse box are
+available.
+Coolant level: Verify that coolant level
+is correct.
+Fuel pipe: Check the pipe for any fuel
+leakage and loose connections.
+
+Check after starting
+●
+
+●
+
+Lug nuts: ensure all nuts are fitted and
+tightened.
+Leaks: Check for fluid deposits under
+the vehicle after it has been parked
+for a while. Inspect for leaks of fuel,
+engine oil, coolant, or other liquids.
+However, it is normal for a small
+pool of water to form due to the air
+conditioning system.
+
+Seat belts: Check whether seat belts
+can be properly fastened. Verify that
+seat belts are not worn or scratched.
+
+In the engine compartment
+
+Safety Check before Driving
+Before driving long distances, carry out
+a safety check or, alternatively, take the
+vehicle to a BYD authorized dealer or
+service provider for inspection.
+
+Lighting: make sure headlights,
+position lights, turn signals and all
+other lights are working normally.
+Check headlight intensity.
+
+●
+
+●
+
+Exhaust system: Check the exhaust
+system for leakage. In case any
+anomaly is found, have it repaired.
+Engine oil level: After the engine is
+warmed up, stop it for 10 minutes, park
+the vehicle on the flat ground, and
+check the oil level, see P216.
+Instrument cluster: Confirm that
+the maintenance indicator and the
+speedometer work normally.
+Brakes: In a safe area, verify that the
+vehicle maintains a straight driving
+direction.
+
+●
+
+driving range and reduce fuel
+consumption. Excessive speed or
+low speed can be detrimental to
+fuel efficiency. Try to maintain your
+vehicle at an optimal speed for fuel
+efficiency while making sure your
+safety.
+
+Other abnormalities: Check for loose
+parts, leaks, and unusual noises.
+
+Preparations before Driving
+●
+
+●
+
+●
+
+●
+
+●
+
+Check the surroundings before getting
+into the vehicle.
+Adjust seat position, seatback angle,
+cushion height, headrest height, and
+the steering wheel angle and height.
+
+●
+
+Predictive driving:
+●
+
+Adjust the rearview mirror and side
+mirrors.
+
+●
+
+Close all doors.
+
+●
+
+Fasten the seat belts.
+●
+
+Fuel consumption and driving range are
+influenced by various factors. Taking
+appropriate measures, such as good
+driving habits and regular maintenance,
+can not only improve the driving range
+and reduce fuel consumption, but also
+contribute to environmental protection.
+●
+
+Try to drive in ECO mode.
+
+●
+
+Keep the vehicle in good conditions.
+●
+
+●
+
+●
+
+Maintenance: Regular maintenance
+of the vehicle can ensure a longer
+lifespan and optimal economic
+performance.
+Regularly check tire pressure: Check
+the tire pressure at least twice
+a month and before long trips.
+Adjust the tire pressure as necessary.
+Low tire pressure increases rolling
+resistance, which can increase
+both power consumption and fuel
+consumption, and accelerate tire
+wear.
+
+Use the economic speed as much as
+possible:
+●
+
+Maintaining an economical driving
+speed can effectively increase the
+
+●
+
+●
+
+When approaching a red light,
+release the accelerator pedal to allow
+the vehicle to coast to a stop.
+Try to maintain a constant speed.
+
+Under the premise of ensuring safety,
+choose an appropriate braking
+strength based on different road
+conditions to match the vehicle's
+driving state. To fully utilize the
+energy recovery system, try to gently
+apply the brakes to slow down and
+avoid sudden deceleration.
+
+Reduce unnecessary items inside the
+vehicle.
+●
+
+●
+
+Always keep a safe distance from the
+vehicle ahead.
+
+Use the energy recovery system
+appropriately.
+●
+
+●
+
+Avoid unnecessary parking or
+braking.
+
+Additional weight will increase
+energy consumption.
+
+Use the air conditioning system
+properly
+●
+
+Heating and cooling processes
+are very energy-intensive and can
+significantly reduce the driving range
+and increase fuel consumption.
+Proper use of the air conditioning
+system can effectively reduce
+electricity and fuel consumption.
+
+115
+
+04
+USING AND DRIVING
+
+Fuel-Efficient Driving
+
+On the premise of ensuring driving
+safety:
+
+●
+
+Disable functions that are not currently
+needed.
+●
+
+WARNING
+
+Interior heating consumes a huge
+amount of electrical energy (e.g.
+seat heating* etc.) and should be
+switched off when not required.
+REMINDER
+
+●
+
+●
+
+During the break-in period, do
+not drive the vehicle under heavy
+loads or at a speed that exceeds
+the maximum allowed speed.
+To reduce wear and tear on
+the vehicle, it is recommended
+to accelerate gently instead of
+pressing the accelerator abruptly.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Gear Shift Controls
+●
+
+●
+
+●
+
+The gear position of the gear shift
+controls is marked on the gearshift
+lever. Pull the lever up or down to
+switch between "R", "N" and "D" and
+press the button on the end of the
+lever to switch to the "P" position.
+After starting the vehicle, press the
+brake pedal and pull the lever up or
+down, and you may shift from "P" to
+another position.
+
+●
+
+●
+
+"R": Reverse, used only when the
+vehicle has come to a complete stop.
+"N": Neutral, used for temporary stop.
+Under all circumstances, always shift
+to Park before the driver gets out.
+"D": Drive. Shift to D position to drive
+the vehicle normally.
+Turn the ignition on before shifting
+into "D".
+Shifting out of Park or into a driving
+gear requires pressing the brake pedal.
+For details, see the prompt message on
+the instrument cluster.
+To prevent unintended vehicle
+movement, press the "P" button once
+the vehicle has stopped completely.
+The electronic parking brake (EPB) is
+automatically applied and the EPB
+indicator lights up.
+If the shift is successful, the
+lever returns to its middle position
+automatically after it is released.
+
+"P" gear is for parking. Press the
+button to park the vehicle.
+
+WARNING
+●
+
+●
+
+116
+
+To prevent damaging the
+transmission, press the "P"
+button only after the vehicle has
+completely stopped.
+
+Transmission may be seriously
+damaged due to lack of
+lubrication if the vehicle is
+allowed to move for too long after
+the motor is turned off and "N"
+gear is engaged.
+When the motor is running and
+the vehicle is in the "R"/"D"
+gear, always stop the vehicle by
+stepping on the brake pedal, as
+there is still force transmitted
+from the actuator and the vehicle
+
+CAUTION
+
+WARNING
+can travel slowly even in its idle
+condition.
+●
+
+●
+
+●
+
+If you want to shift a gear while
+driving forward, do not step on
+the accelerator pedal to prevent
+accidents.
+Never shift to "R" or press the
+"P" button while the vehicle
+is moving, in order to prevent
+accidents.
+It is not recommended to allow
+the vehicle to go down a ramp
+when it is in the "N" or "P" gear,
+even if the vehicle is not started.
+If the EPB indicator fails to turn
+on after the vehicle is shifted
+into "P" go to the infotainment
+touchscreen to enable the EPB.
+In that case, contact a BYD
+authorized dealer or service
+provider for vehicle inspection as
+soon as possible.
+
+Engaging EPB Automatically
+Engaging EPB automatically is designed
+to improve vehicle safety. Excessive
+reliance on or frequent use of the
+function is not recommended. For safety
+reasons, make sure that the vehicle is
+shifted into Park and the EPB is engaged
+before getting off.
+Switching the ignition off
+●
+
+●
+
+Be sure to engage the EPB every time
+before parking and leaving the vehicle.
+●
+
+Drop down the shortcut menu to activate
+EPB. When the vehicle is not in Park and
+EPB is released, pressing the brake pedal
+engages EPB to apply an appropriate
+parking brake force. The indicator on
+the instrument cluster flashes and then
+becomes steady on to indicate that EPB is
+engaged. The "EPB activated" message is
+also displayed.
+
+When the ignition is switched off, EPB
+engages automatically and
+lights
+up on the instrument cluster.
+
+Shifting into Park
+
+Electronic Parking Brake
+(EPB)
+
+Engaging EPB Manually
+
+When
+flashes, EPB is working.
+If the vehicle is on a slope, do not
+is
+release the brake pedal until
+steady on. Otherwise the vehicle
+may move down.
+
+Press the brake pedal to stop the
+vehicle steadily and shift into Park.
+EPB is engaged automatically. Do not
+release the brake pedal until
+on the
+instrument cluster stops flashing and
+becomes steady on and the "EPB ON"
+message is displayed.
+Press the brake pedal to bring the
+vehicle to a complete stop. If the
+driver's door is opened while the gear
+is in Drive or Reverse, the vehicle
+will be automatically shifted to Park
+and the EPB will be engaged. Do
+not release the brake pedal until the
+indicator
+on the instrument cluster
+stops flashing and becomes steady
+on and the "EPB ON" message is
+displayed.
+
+117
+
+04
+USING AND DRIVING
+
+●
+
+●
+
+WARNING
+●
+
+●
+
+Refrain from excessively utilizing
+the automatic EPB engagement
+triggered by opening the driver's
+door, as it may result in
+the EPB not engaging properly
+or insufficient clamping force,
+leading to rollaway risks. For
+safety, make sure that the vehicle
+is shifted into Park and the EPB is
+engaged before getting off.
+Do not release the brake pedal
+early in the process, especially
+when the vehicle is stopped on a
+slope; otherwise the vehicle may
+slip back.
+
+Automatic EPB Release upon Vehicle
+Start
+
+●
+
+When the vehicle has been started and
+the gear is in a driving gear such as
+"D" or "R", engage EPB manually, then
+simply press the accelerator pedal
+slowly to a certain degree. EPB is
+released automatically and
+turns
+off with the message "EPB released"
+displayed.
+
+Emergency Braking When Brake Pedal
+Fails
+●
+
+During driving, if the braking fails or
+is blocked, continue to press the P
+gear switch for over two seconds for
+emergency braking.
+WARNING
+●
+
+Releasing by shifting gear
+●
+
+With the vehicle parked, start the
+vehicle, press and hold the brake
+pedal, and shift from "P" or "N" into
+a driving gear such as "D" or "R". EPB
+is released automatically, the indicator
+goes off, and the "EPB released"
+message is displayed.
+
+●
+
+CAUTION
+●
+
+●
+
+Be sure to always press and hold
+the brake pedal when shifting
+gears. Release the pedal only after
+the intended gear is displayed on
+the instrument cluster.
+Within several seconds after the
+vehicle is started, the EPB system
+performs a power-on self-test
+(POST). In this process, the EPB
+system does not respond to any
+function.
+
+Releasing by pressing the accelerator
+pedal
+
+118
+
+For safety considerations, refrain
+from using EPB for braking in
+normal driving. It is preferred to
+be used when the brake pedal
+fails or is blocked.
+As the EPB cannot go beyond the
+physical limit of road adhesion,
+activating the emergency brake
+function may result in vehicle
+drift, sideslip or deflection when
+the vehicle passes through bends
+or dangerous/heavy-traffic road
+sections, or when the vehicle
+is driven under severe weather
+conditions. Be careful to avoid any
+possible accident.
+CAUTION
+
+●
+
+For safety considerations, refrain
+from using the EPB for braking
+in normal driving. If the brake
+pedal fails or is blocked, use the
+emergency braking function while
+you can always keep the vehicle
+under control and drive normally.
+
+EPB Trailer Mode
+The EPB trailer mode is designed for
+the situation when EPB is automatically
+engaged with the ignition off. When the
+vehicle needs to be powered off for
+towing, or when it malfunctions, you can
+switch on the trailer mode to exit parking
+with EPB.
+●
+
+●
+
+On the infotainment touchscreen, tap
+→ Drive → Overhaul → to enable
+EPB Trailer Mode.
+EPB trailer mode can be activated
+when all the following conditions are
+met:
+The vehicle is in Park.
+
+●
+
+Press the brake pedal.
+
+●
+
+●
+
+●
+
+●
+
+When the activating conditions of
+EPB trailer mode are not met,
+a corresponding prompt message
+displays on the infotainment
+touchscreen.
+After activating the EPB
+trailer mode, the corresponding
+screen always displays on the
+infotainment touchscreen unless
+you tap to exit the EPB trailer
+mode.
+When the vehicle is on a slope and
+you need to enable the EPB trailer
+mode, do not release the brake
+pedal during the process to avoid
+vehicle slipping.
+
+EPB trailer mode can exit when any of
+the following conditions is met:
+●
+
+Disable the EPB trailer mode on the
+infotainment touchscreen.
+
+Charging starts after the charging
+connector is connected.
+
+EPB System Indicator
+●
+
+●
+
+●
+
+The charging connector is not
+connected, and the vehicle is not
+being charged.
+CAUTION
+
+●
+
+●
+
+Press the "P" button.
+
+When the vehicle is powered on, if the
+is solid on on the
+EPB is engaged,
+instrument cluster.
+When the vehicle is powered off, if the
+EPB is engaged,
+on the instrument
+cluster turns on and then turns off in
+several seconds.
+When the vehicle is powered on, the
+EPB system starts self-check. The
+indicator on the instrument cluster
+turns on and then turns off in several
+seconds. If it does not, the EPB or
+braking system may be faulty. In this
+case, contact a BYD authorized dealer
+or service provider immediately.
+
+EPB Operating Sound
+●
+
+●
+
+EPB motor noises can be heard while
+the EPB is being engaged or released.
+If there is a burning smell or unusual
+noises after emergency braking is
+activated, contact a BYD authorized
+dealer or service provider immediately.
+WARNING
+●
+
+●
+
+●
+
+To prevent the vehicle from
+moving, the vehicle must be in "P"
+gear and make sure that EPB is
+engaged before getting off.
+The EPB switch must not be
+operated when the vehicle is
+moving.
+When the EPB switch is pulled
+or released, the brake pedal
+must be pressed to prevent
+the vehicle from moving, and
+
+119
+
+04
+USING AND DRIVING
+
+●
+
+●
+
+CAUTION
+
+WARNING
+the subsequent locking of the
+gearshift that occurs because
+EPB cannot provide a sufficient
+parking force.
+
+●
+
+●
+
+Automatic Vehicle Hold
+(AVH)
+
+●
+
+●
+
+Automatic vehicle hold (AVH): The
+automatic vehicle hold (AVH) is activated
+automatically when the moving vehicle
+needs to be stationary for longer periods
+of time, such as in traffic jams on a slope
+or waiting at traffic lights.
+AVH standby
+
+●
+
+●
+
+When the ignition is on, press the AVH
+switch to enable the function. The AVH
+standby indicator
+is displayed on
+the instrument cluster.
+Press the AVH switch again to disable
+AVH.
+
+The driver's seat belt is fastened
+and the doors are closed.
+Intelligent power braking system
+and electronic park brake (EPB)
+systems are normal.
+
+Pressing the accelerator pedal,
+shifting into Park, or engaging the
+EPB manually can make AVH exit
+to the standby status.
+The AVH is off by factory default.
+
+AVH running
+●
+
+●
+
+For AVH to be activated, all of the
+follow conditions must be met:
+
+●
+
+The AVH runs normally when it is
+activated, brake lights and the highmount brake light are on, and the AVH
+indicator
+on the instrument cluster
+is solid on.
+The AVH function exits to the standby
+mode after the vehicle stops for
+10 minutes, with the AVH standby
+indicator
+lighting up and gear
+shifted into Park.
+●
+
+Shift into "D", drive the vehicle
+normally, then press and hold the
+brake pedal until the vehicle stops
+(vehicle speed reduces to zero) to
+activate AVH.
+
+AVH exits
+AVH activated
+●
+
+When the AVH standby indicator
+is solid on, press and hold the brake
+pedal until the vehicle stops (vehicle
+speed reduces to zero) to activate AVH.
+At this time, the vehicle is in AVH state
+with
+displayed on the instrument
+cluster.
+
+120
+
+●
+
+When the AVH function runs normally,
+the following actions make AVH exit
+and shift the vehicle from Drive to Park
+automatically:
+●
+
+Open the driver's door.
+
+●
+
+Unlock the driver's seat belt.
+
+●
+
+The gear status is in Drive when the
+vehicle stops, and EPB is enabled.
+
+●
+
+Press the AVH switch again to disable
+AVH when releasing the brake pedal.
+
+AVH suppressed
+●
+
+●
+
+WARNING
+●
+
+Shifting into Reverse, AVH goes into
+slow-moving condition. When the
+vehicle is reversing (R gear) or traveling
+(shift into D gear from R gear) at a
+low speed, AVH cannot be activated
+and stays in standby status to improve
+vehicle motion.
+To exit slow-moving mode, press the
+AVH switch or drive at a speed above
+10 km/h. The AVH function is on
+standby and can be activated normally.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Slow down when driving against
+strong winds.
+
+●
+
+Drive slowly and carefully along gravel
+roads. To prevent tire damage, do not
+drive over sharp-edged obstacles. Or it
+will severely damage the tires.
+Slow down on bumpy or uneven roads.
+Otherwise, the impact may seriously
+damage wheels.
+Cleaning the vehicle or driving through
+deep water may wet brakes. When
+checking if they are wet, first ensure
+the surroundings are safe, then gently
+press the brake pedal. If you do not
+feel normal braking force, the brakes
+may be wet and need to be dried.
+While driving carefully, lightly press the
+brake pedal with the EPB engaged.
+If the wheels are stuck, it is
+recommended to switch to the
+corresponding terrain mode (if
+equipped) to assist in freeing the
+vehicle. However, if the vehicle power
+is low, all four wheels slip, EV function
+is limited or ESC system fails, the
+vehicle may not be able to get out of
+trouble successfully.
+
+Make sure no occupant sticks
+their head or hands outside the
+window, especially when children
+are on board.
+
+04
+
+Be careful when accelerating or
+braking on slippery roads. Quick
+acceleration or sudden braking
+will cause the vehicle to skid or
+deviate.
+Do not leave the vehicle when the
+drive motor is running.
+CAUTION
+
+●
+
+When driving, do not press the
+Start/Stop button for more than
+3 seconds. This operation will cut
+off the power output and activate
+the emergency power off function.
+Therefore, unless it is absolutely
+necessary (such as when it is
+impossible to stop normally), do
+not use this method to stop, so as
+not to cause vehicle collision or
+serious personal injury.
+●
+
+●
+
+If the emergency power-off
+function is activated, the vehicle
+will be switched from "OK" to
+"ON", and the vehicle will lose
+power and cannot run normally.
+At this time, it is recommended
+that you turn on the hazard
+warning lamp.
+Emergency power off during
+driving will not cause the
+
+121
+
+USING AND DRIVING
+
+Driving Precautions
+
+The driver shall ensure the riding
+safety of all passengers in the
+vehicle, guide them to correctly
+use vehicle features, and prevent
+children and other passengers
+operating control switches such
+as window switches in a wrong
+way.
+
+●
+
+CAUTION
+steering system and braking
+system to be out of control, but
+the steering wheel and brake
+will lose power assistance. At
+this time, it is more laborious
+to turn the steering wheel
+and step on the brake pedal.
+Therefore, before emergency
+power withdrawal, the vehicle
+should be slowed down as much
+as possible, or parked on the
+roadside as far as possible on
+the premise of safety.
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Before driving, make sure that
+EPB is fully released and that the
+EPB indicator light is off.
+
+●
+
+Slow down when driving down
+steep slopes, and avoid braking
+too frequently to prevent disc
+overheating, which affects brake
+performance.
+
+Spray some deicing agent or glycerin
+in the lock hole to prevent freezing.
+
+Use anti-freeze washer fluid.
+●
+
+●
+
+These can be found in the BYD
+authorized dealer or service provider
+and the auto parts stores.
+The water and anti-freeze ratio
+must conform to manufacturer
+instructions.
+CAUTION
+
+●
+
+●
+
+●
+
+●
+
+Use special washer fluid to
+prevent paint damage.
+
+Prevent ice and snow from going under
+the fender.
+
+Avoid driving through flooded
+areas as much as possible.
+Large amounts of water entering
+the engine compartment can
+cause damage to the engine
+power system or electrical
+components.
+
+The low-voltage battery's capacity is
+lower in cold weather, so they must
+be fully charged when winter comes.
+
+Avoid door frost.
+●
+
+●
+
+Improper coolant damages the
+cooling system.
+
+Check batteries and cables conditions.
+●
+
+Avoid resting your foot on the
+brake pedal when there is no
+braking demand, as this can cause
+overheating, wear and power
+waste.
+
+Make sure the coolant is freeze-proof.
+
+122
+
+●
+
+Under normal driving conditions,
+do not press the accelerator pedal
+and brake pedal at the same time,
+otherwise the power output may
+be limited.
+
+Winter Driving Precautions
+●
+
+●
+
+Use coolant of the same type as the
+one used originally. Fill up coolant
+into the cooling system based on
+ambient temperature.
+
+Steering is difficult with ice or snow
+accumulating under the fenders.
+When driving in cold weather, stop
+from time to time and check for snow
+and ice under the fenders.
+
+It is recommended to carry emergency
+tools or items for different road
+conditions.
+●
+
+It is advisable to have snow chains,
+window scraper, bags of sand and
+salt, flashing signal, a shovel and
+connecting cables in the vehicle.
+
+Winter Tires
+●
+
+Winter tires provide better traction
+on snowy roads. The special rubber
+mixture and tread pattern makes
+the tires less affected by low
+temperatures and delivers excellent
+braking performance to improve
+driving safety.
+
+Usage tips
+●
+
+●
+
+●
+
+●
+
+●
+
+Winter tires must be the same size,
+load index, and speed rating as those
+originally provided by BYD.
+Winter tires must have adequate tread
+depth. Tires with a tread depth less
+than 4 mm do not perform well in
+winter conditions.
+Winter or summer tires are designed
+for specific acceleration conditions.
+Use them in the corresponding
+seasons to avoid poor traction or
+braking performance.
+
+●
+
+●
+
+●
+
+Read the component assembly
+drawings and other instructions
+provided by the snow chain
+manufacturer carefully.
+Before purchasing and installing snow
+chains, consult a BYD authorized
+dealer or service provider where your
+vehicle was purchased.
+In order to minimize wear of tires and
+snow chains, do not travel with snow
+chains on roads without snow.
+REMINDER
+●
+
+●
+
+●
+
+Do not exceed the speed rating of
+winter tires, which is relatively low.
+After installing winter tires, inflate
+them to the design pressures.
+
+●
+
+Snow Chain Instructions
+●
+
+●
+
+●
+
+Snow chains are only for emergencies
+or areas where they are permitted by
+laws.
+Snow chains should be installed on
+front wheels. Be careful when driving
+the vehicle installed with snow chains
+on snow-covered roads. Some snow
+chains may damage the tires, wheels,
+suspension, or vehicle body. It is
+recommended to use thin snow chains
+
+●
+
+Driving speed must not exceed 30
+km/h or the speed limit specified
+by the snow chain manufacturer.
+Drive carefully, paying attention
+to bumps, potholes, and sharp
+turns that can cause the vehicle to
+bounce.
+For vehicles with snow chains,
+avoid sharp turns or braking with
+locked wheels, and slow down the
+vehicle before entering a curve
+to avoid accidents due to loss of
+control.
+Install the chains symmetrically
+and remove them once you are on
+snowy or muddy roads.
+If abnormal noise is heard from
+the snow chain, it indicates that
+the chain may contact vehicle
+components such as suspension,
+body or brake lines. In this case,
+stop the vehicle immediately for
+inspection.
+When installing the snow chain,
+park the vehicle on a flat surface
+away from traffic, turn on the
+
+123
+
+04
+USING AND DRIVING
+
+●
+
+It is recommended to use winter
+tires in snow or ice conditions or
+at temperatures below 7℃. When
+temperatures rise to above 7℃, install
+summer or all-season tires instead for
+driving safety and better performance.
+
+with a thickness or diameter no greater
+than 10 mm to ensure adequate
+clearance between the tires and other
+components inside the wheel well.
+
+

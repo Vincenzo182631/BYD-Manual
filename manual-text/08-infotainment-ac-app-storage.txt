@@ -1,0 +1,2449 @@
+Infotainment
+System
+Infotainment Touchscreen
+When the ignition is on, the initial screen
+is displayed for several seconds and the
+infotainment system starts to work. To
+better experience infotainment functions,
+such as intelligent voice control, apps and
+video call, the system must be used after
+network connection.
+① Infotainment touchscreen
+
+●
+
+This function factory resets the
+infotainment system.
+●
+
+●
+
+During the process, do not touch any
+infotainment button or turn off the
+power supply, or errors may occur.
+The process takes two to five
+minutes.
+WARNING
+
+●
+
+●
+
+② Scroll button
+
+Do not use a high-power inverter
+in the vehicle, as this may cause
+infotainment system malfunction.
+Do not format or root the device,
+as this may cause infotainment
+system or vehicle malfunction.
+CAUTION
+
+●
+
+To prevent damage to the
+touchscreen:
+●
+
+●
+
+●
+
+●
+
+●
+
+Scroll up to turn volume up or down to
+turn volume down.
+With the infotainment system on, press
+the scroll button to mute the system
+and go to the screen saver interface
+or turn off the screen (set in the
+infotainment touchscreen →
+→
+Audio & Display → Screen). Press the
+scroll button again to unmute and turn
+on the screen.
+
+●
+
+●
+
+●
+
+Press and hold the scroll button
+for three seconds to restart the
+infotainment system.
+
+To factory reset the infotainment
+system, tap Application
+→
+→
+System → Reset options.
+
+●
+
+180
+
+●
+
+Clean the screen with a soft
+cloth. Do not use any cleaning
+product.
+
+Using the touchscreen
+●
+
+Factory reset
+
+Touch the screen gently. If there
+is no response, remove fingers
+from the screen, then touch it
+again.
+
+When the screen temperature is
+low, the image displayed may be
+darker or the system may work
+slightly slower than normal.
+The screen may be dark or
+difficult to see when you are
+wearing sunglasses. In that case,
+change the viewing angle or take
+off the sunglasses.
+Touchscreen buttons that are
+grayed out cannot be operated.
+
+The touchscreen interface shown
+here is for reference only.
+
+Tap and hold this button to
+switch between wallpaper and map
+desktops views, depending on your
+preference.
+
+CAUTION
+●
+
+It is recommended to contact a
+BYD authorized dealer or service
+provider in the event of a failure.
+
+●
+
+Infotainment System
+Screen
+●
+
+●
+
+●
+
+When the infotainment system is
+started for the first time, a warning
+message will appear. Tap Agree to
+enter the system.
+After the system starts, the home
+screen is displayed automatically. The
+home screen consists of status bar,
+navigation bar, and desktop widgets.
+
+●
+
+●
+
+●
+
+Navigation bar:
+Press and hold the navigation bar
+to open the control menu and
+applications*. You can customize the
+navigation bar according to your
+preferences.
+●
+
+●
+
+: returns to the previous screen or
+exits the program.
+: returns to the homepage.
+
+●
+
+The availability of applications
+depends on the vehicle's actual
+configuration.
+
+Settings
+The settings include the following
+modules: Bluetooth, Network & internet,
+Notifications, Profiles & Accounts,
+Location, Privacy, Accessibility, Security,
+Apps, Assistant & Voice, System, and
+Google Account.
+●
+
+●
+
+Bluetooth: manages Bluetooth device
+pairing and connections, supporting
+wireless audio transmission and
+peripheral control.
+Network & internet: configure WiFi, mobile network, VPN, and
+hotspot sharing to optimize network
+connectivity.
+
+181
+
+05
+IN-VEHICLE DEVICES
+
+●
+
+Desktop widget*:
+
+REMINDER
+
+These icons fall into two categories:
+interactive icons* that can be tapped
+to perform specific functions and
+status-only icons that display related
+information.
+
+Swipe down from the top of the
+touchscreen to open the shortcut
+menu. The shortcut menu includes
+modules for quick operations,
+brightness and volume adjustments.
+
+Task management center*:
+
+The default desktop layout displays
+pre-installed widgets. You can add,
+remove, or reposition widgets based
+on your preferences. Some widgets are
+fixed and cannot be replaced.
+
+Top status bar:
+
+Shortcut menu:
+
+: goes to the application list
+screen*.
+
+Swiping up from the bottom of
+the touchscreen opens the task
+management center.
+
+The top status bar displays various
+status icons.
+
+●
+
+: goes to the vehicle setting
+screen.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Notifications: customize notification
+priority, display style, and Do Not
+Disturb mode for individual apps.
+Profiles & accounts: sync or remove
+account data, and manage crossdevice sign-ins and cloud service
+permissions.
+Location: control app location
+permissions and view recent location
+access history.
+Privacy: manage app permissions, ad
+preferences, and access records for
+sensitive data such as the camera and
+microphone.
+
+BYD Assistant
+Google Assistant*
+The vehicle is equipped with Google
+Assistant, which uses natural language
+processing technology to allow intuitive
+and convenient control. It supports
+various entertainment interactions such
+as music and podcasts.
+●
+
+●
+
+Accessibility: enable assistive features
+such as screen readers, captions,
+and magnification to support special
+accessibility needs.
+Security: set profile lock types, enable
+Google Play Protect, and manage
+emergency security responses.
+
+●
+
+●
+
+●
+
+Apps: view app storage usage,
+permission status, and default app
+settings.
+Assistant & voice: Adjust Google
+Assistant wake words, voice match,
+and smart home integration.
+System: perform system update,
+backup and restore operations, multidevice connectivity, and system-level
+power-saving strategies.
+
+●
+
+Google Account: manage accountlinked Google services such as Search,
+Maps, and Ads.
+
+Trademark statement
+●
+
+Google, Android, Google Play, and
+Google Maps are trademarks of Google
+LLC.
+
+By saying the wake words "Hey
+Google".
+By briefly pressing the steering wheel
+voice button.
+By tapping the Google Assistant app
+icon.
+
+You can ask Google Assistant general
+questions, such as "What's on my
+calendar?", or interact with it to access
+communication, media, navigation,
+and vehicle control functions, such
+as "Read my messages", "Play some
+music", "Navigate home", or "Turn
+on the heater". Once a command is
+recognized, the system executes the
+corresponding action.
+If Google Assistant is not set as the
+default voice assistant, wake words
+and the steering wheel button cannot
+be used to activate it. In this case, you
+can either long-press the voice icon or
+navigate to Application
+→
+→
+Assistant & voice → Digital assistant
+app → Default digital assistant
+app to select the preferred default
+assistant.
+
+BYD Assistant*
+●
+
+182
+
+When Google Assistant is set as
+the default voice assistant, you can
+activate it in three ways:
+
+BYD Assistant is an intelligent
+voice assistant that responds to
+your voice commands, such as
+
+requesting navigation, playing music/
+radio making phone calls, and
+controlling in-vehicle devices.
+●
+
+When BYD Assistant is set as the
+default voice assistant, you can
+activate it by saying the wake word
+"Hi, BYD", by briefly pressing the voice
+button
+
+Your voice commands can be
+recognized after system wake-up. Then
+you can give voice commands such
+as "Go home" (set a quick location
+first), "Play music", "Make a call
+(requires access to the contact list
+and connection to the phone via
+Bluetooth)", "Set the temperature to
+23 degrees". Once a command is
+recognized, the system executes the
+corresponding action.
+If BYD Assistant is not set as the default
+voice assistant, wake words and the
+steering wheel button cannot be used
+to activate it. In this case, you can
+either long-press the voice icon or
+navigate to Application
+→
+→
+Assistant & voice → Digital assistant
+app → Default digital assistant
+app to select the preferred default
+assistant.
+
+Gestures and Responses
+Gestures and associated system
+responses are:
+●
+
+●
+
+Tapping: opens applications, selects
+functions, clicks icons on the
+touchscreen, or types characters.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Dragging: touching and dragging an
+icon, thumbnail, or preview to the
+target position to change its location.
+
+Spreading/Pinching: zooms in or out
+an image with two fingers.
+Swiping left/right with three fingers:
+regulates A/C fan speed.
+Swiping up/down with three fingers:
+regulates A/C temperature.
+Swiping down from the top of
+the touchscreen: opens the shortcut
+menu.
+Swiping up from the bottom of
+the touchscreen: opens the task
+management center.
+Sliding from the left/right of the
+touchscreen: returns to the last screen.
+
+Bluetooth
+Bluetooth connection
+1. On Bluetooth Call screen, tap Connect.
+2. Tap Available devices to search.
+3. Pair an available device, and make
+sure the paring code displayed on your
+phone is consistent with the code on
+the touchscreen.
+4. Set Bluetooth when connection is
+complete.
+Bluetooth call
+Go to the dialing screen when Bluetooth
+is connected.
+●
+
+●
+●
+
+Double-tapping: zooms in or displays
+the image in full-screen mode. Doubletap again to return.
+
+Tap Contacts, Call log, and Missed
+calls, or use dial keypad to make a call.
+Slide the call card upwards or tap any
+empty space to minimize the dialing
+screen.
+
+Swiping: operational on homepage
+and app screens.
+
+183
+
+05
+IN-VEHICLE DEVICES
+
+●
+
+●
+
+on the steering wheel, or
+
+by tapping
+on the infotainment
+touchscreen.
+●
+
+●
+
+OTA Update*
+●
+
+CAUTION
+light, ABS fault warning light
+and ESC fault warning light are
+on at the same time, Do not
+drive the vehicle and contact a
+BYD authorized dealer or service
+provider as soon as possible to
+check the vehicle status.
+
+The vehicle supports over-the-air (OTA)
+updates. When available, new updates
+are prompted on the infotainment
+touchscreen. You can update your
+software to the latest immediately
+or schedule an update through
+infotainment touchscreen or BYD App
+based on your vehicle usage.
+●
+
+●
+
+REMINDER
+
+To update through infotainment
+→
+→
+touchscreen, tap
+Version.→ System update.
+
+●
+
+To update through BYD App, navigate
+to BYD App → App homepage→
+System update.
+
+●
+
+CAUTION
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+184
+
+Before the update, ensure that
+the vehicle is parked safely in
+Park gear with a stable network
+connection.
+Make sure the vehicle has enough
+battery power before the update,
+as it cannot be charged or
+discharged during the process.
+Do not install any third-party
+devices in the on-board
+diagnostics port before or during
+the update.
+During the OTA upgrade, all
+functions are not available except
+the unlocking/locking, interior
+lights, hazard warning light, and
+window controls.
+If the OTA upgrade fails, try it
+again. If it continues to fails,
+contact the official customer
+service or a BYD authorized dealer
+or service provider for handling.
+If the OTA upgrade fails, and
+the fault warning lights such as
+the parking system fault warning
+
+Upgrade paths may vary from the
+actual ones on the infotainment
+touchscreen and App. The actual
+paths shall prevail.
+Some functions may change
+after OTA update. Check the
+latest version number for update
+descriptions.
+
+My Car*
+My Car includes vehicle control which
+consists of shortcut control and 3D
+vehicle, model control*.
+●
+
+●
+
+●
+
+●
+
+Shortcut control: Operate vehicle
+functions via the side shortcut bar or
+the bottom card shortcut, enabling
+one-tap control.
+3D vehicle model control*: Tap hotspot
+areas on the vehicle model to
+operate vehicle functions, including
+sunshades, windows, trunk lid*, and
+other features. Actual vehicle control
+functions depend on the vehicle's
+configuration.
+Body color change: Switch the body
+color by tapping the corresponding
+icon.
+The availability of applications
+depends on the vehicle's actual
+configuration.
+
+Phone Projection*
+
+REMINDER
+
+Phone projection* allows you to connect
+a smartphone to the vehicle and
+interact with certain mobile apps on the
+infotainment touchscreen.
+WARNING
+●
+
+Drive safely. Avoid any possible
+distractions, or accidents could
+result.
+
+●
+
+Apple CarPlay
+Connecting with a cable*
+●
+
+REMINDER
+●
+
+●
+
+●
+
+●
+
+●
+
+The initial setup process is to
+be completed on the phone
+or the infotainment touchscreen:
+check prompts on the phone
+for security information, accept
+privacy policies, and grant
+necessary permissions.
+
+●
+
+For the connection to be stable,
+it is better to change the vehicle
+hotspot name to avoid namerelated issues.
+Ensure your phone is in range of
+your mobile data network and has
+an active data plan.
+
+To deactivate the connection, unplug
+the iPhone USB cable to stop Apple
+CarPlay. If you have chosen to enable
+wireless CarPlay, the phone and the
+vehicle pair automatically to allow for
+future wireless connections.
+
+Connecting wirelessly*
+●
+
+To activate the connection, do as
+follows.
+1. On the infotainment touchscreen,
+tap the Apple CarPlay icon
+, and
+pair your iPhone to the vehicle as
+prompted.
+
+Wired connections require a
+connection between a certified
+USB cable to the USB data
+transfer port on the vehicle.
+When connecting wirelessly, pair
+your phone and the vehicle via
+Bluetooth. It is better to keep
+your phone's Bluetooth, Wi-Fi,
+and Location Services turned on
+in this process.
+
+To activate the connection, plug an
+iPhone to a USB data transfer port on
+the vehicle with a certified USB cable.
+Apple CarPlay is then connected. The
+phone projected is shown on the
+device list.
+
+2. After that, follow on-screen
+instructions to connect Apple
+CarPlay.
+●
+
+To deactivate the connection, choose
+any of the following ways.
+●
+
+●
+
+●
+
+On the vehicle, turn off the vehicle
+hotspot.
+Turn on vehicle Wi-Fi to let the
+vehicle hotspot off.
+In the connected device list, tap
+Delete or Disconnect to disconnect
+the current device.
+
+185
+
+05
+IN-VEHICLE DEVICES
+
+●
+
+Make sure the vehicle is in Park
+with the infotainment system
+turned on, and allow time to
+set up the phone projection app
+before you start your drive.
+
+Availability of services shown
+varies by country and language,
+and subscriptions for services
+may be required.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+In the Bluetooth list, delete the
+device projected.
+
+Switching between devices
+●
+
+Connect the Bluetooth of the current
+device.
+Turn off the vehicle.
+On your phone, delete this CarPlay
+device.
+
+●
+
+Turn off your phone Wi-Fi.
+REMINDER
+
+●
+
+Note that stopping the current
+connection will not have
+other CarPlay devices connected
+automatically.
+
+Reconnecting
+●
+
+●
+
+Disconnected wired Apple CarPlay will
+not automatically restore. You have to
+unplug and replug the USB cable for
+this purpose.
+
+●
+
+To access the connected device list,
+tap the connected device icon on
+the shortcut menu or tap Application
+→
+→ Network & internet →
+Connected Devices.
+Switching using the connected device
+list supports wireless devices only. This
+means you get a prompt if selecting
+another wireless device, but you will
+need to unplug and replug the USB
+cable to switch to a wired device.
+Connecting the USB port of the phone
+being connected wirelessly—which
+starts charging only—will not trigger
+the switching prompt, but connecting
+that of another phone will.
+
+Possible issues
+●
+
+Checking your phone
+●
+
+Wireless Apple CarPlay, if abnormally
+disconnected, automatically try to
+reconnect.
+
+●
+
+Switching between Apple CarPlay and
+built-in infotainment system
+●
+
+●
+
+●
+
+●
+
+To exit the Apple CarPlay user
+interface, tap the BYD icon
+Apple CarPlay's home screen.
+
+●
+
+on
+
+To access the Apple CarPlay user
+interface, tap the Apple CarPlay
+icon
+on the built-in infotainment
+system's application screen.
+When the connected device list has
+only one Apple CarPlay history,
+tapping the icon automatically
+activates the connection.
+When there are multiple device
+histories suitable for projection,
+tapping the Apple CarPlay icon
+navigates to the device list. Select the
+one you want to use.
+
+186
+
+●
+
+Use a phone that is in proper
+conditions. Apple CarPlay may often
+freeze on older iPhone models or
+earlier iOS versions.
+A smooth cellular network
+is necessary. Sluggish network
+connections could cause apps to lag.
+Apple CarPlay may disconnect by
+signal interference in a complex
+network environment.
+
+Checking connections with the
+vehicle
+●
+
+●
+
+For wired connections, be sure to use
+the data transfer port, and preferably
+a MFi-certified or genuine iPhone
+cable.
+For wireless connections, verify your
+phone settings:
+●
+
+●
+
+Bluetooth has been turned on.
+Wi-Fi has been turned on and
+Auto-Join of the vehicle hotspot
+toggled on.
+
+●
+
+●
+
+●
+
+In the event of MFi authentication
+chip issue or reading error, delete
+histories and reconnect. If the issue
+persist, contact a BYD authorized
+dealer or service provider.
+The name of the vehicle's Bluetooth
+or hotspot must be unique.
+●
+
+●
+
+Search on your phone for nearby
+Bluetooth and hotspots. Make
+sure that no other devices have
+the same name as the vehicle to
+prevent interference.
+You can change the device name
+on the infotainment touchscreen
+by tapping →
+→
+→ Bluetooth or Network &
+internet.
+
+●
+
+●
+
+If the wireless connection fails after
+you end a wired connection by
+unplugging the USB cable, clear
+CarPlay device information on your
+iPhone or restart the phone.
+
+For available regions of Apple CarPlay,
+visit https://www.apple.com/ios/
+feature-availability/#apple-carplay.
+
+05
+
+Android Auto
+Connecting with a cable
+●
+
+●
+
+Make sure Apple CarPlay is not
+restricted.
+
+If Apple CarPlay is disconnected
+by turning the vehicle hotspot off,
+wireless reconnection cannot be
+performed within 10 minutes. Try
+after that.
+
+You can restart by forgetting history
+settings:
+On your iPhone, navigate to Settings
+→ General → Carplay, select the
+vehicle you want to reset, then tap
+Forget This Car. In the meantime,
+delete this phone from the vehicle's
+device list.
+
+Make sure Siri is on.
+
+If your iPhone is not detected by
+Apple CarPlay, navigate on the phone
+to Settings → Screen Time →
+Content & Privacy Restrictions. If
+Content & Privacy Restrictions is
+on, tap Allowed Apps & Features
+to make sure that Apple CarPlay is
+enabled.
+●
+
+●
+
+To activate the connection, plug an
+Android Auto-compatible phone to one
+of the vehicle's USB data transfer port
+with a certified USB cable and set up
+as prompted.
+To deactivate the connection, unplug
+the USB cable or. Alternatively, you
+can end the connection or delete
+the projected phone in Connected
+Devices.
+1. Plug a smartphone to a USB data
+transfer port on the vehicle with a
+certified USB cable.
+2. Follow the on-screen instructions to
+set up Android Auto.
+
+Connecting wirelessly
+●
+
+To activate the connection, do as
+follows.
+1. On the infotainment touchscreen,
+tap the Android Auto icon
+, and
+pair your smartphone to the vehicle
+as prompted.
+
+187
+
+IN-VEHICLE DEVICES
+
+●
+
+●
+
+Wireless Carplay has been
+selected at the very first Apple
+CarPlay connection. In case you
+do not know, navigate on your
+iPhone to Settings → General
+→ Carplay, select the vehicle
+you want to reset, then tap
+Forget This Car. Delete your
+iPhone from the device list on
+the vehicle. Then reset Apple
+CarPlay.
+
+2. After that, follow on-screen
+instructions to connect Android
+Auto.
+●
+
+be given if projection conditions are
+not met.
+●
+
+To deactivate the connection, choose
+any of the following ways.
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+On the vehicle, turn off the vehicle
+hotspot.
+Turn on vehicle Wi-Fi to let the
+vehicle hotspot off.
+
+Switching between devices
+●
+
+In the connected device list, tap
+Delete or Disconnect to disconnect
+the current device.
+●
+
+In the Bluetooth list, delete the
+device projected.
+Turning Bluetooth on the vehicle or
+Wi-Fi on the phone off may stop
+projection.
+
+●
+
+Turn off the vehicle.
+On your phone, delete this Android
+Auto device.
+
+Reconnecting
+
+●
+
+Disconnected wired Android Auto will
+not automatically restore. You have to
+unplug and replug the USB cable for
+this purpose.
+
+You can switch between wireless
+Android Auto devices in the connected
+device list and get a switching prompt
+after selecting another device.
+However, this step does not work for
+switching to a wired device, which
+requires unplugging and replugging
+the USB cable.
+Connecting the USB port of the phone
+being connected wirelessly—which
+starts charging only—will not trigger
+the switching prompt, but connecting
+that of another phone will.
+
+Possible issues
+●
+
+●
+
+When there are multiple device
+histories suitable for projection,
+tapping the Android Auto icon
+navigates to the device list. Select the
+one you want to use.
+
+Android Auto not working
+●
+
+●
+
+Wireless Android Auto, if abnormally
+disconnected, automatically try to
+reconnect.
+
+Make sure your phone supports
+Google service.
+Check if the phone operation system
+supports Android Auto.
+●
+
+Switching between Android Auto and
+in-vehicle infotainment system
+●
+
+●
+
+To exit from Android Auto, tap
+Android Auto interface.
+
+on
+
+To go back to Android Auto, tap the
+Android Auto icon
+on the builtin infotainment system's application
+screen.
+
+●
+
+●
+
+When the connected device list has
+only one Android Auto history, tapping
+the icon automatically activates the
+connection. Connection prompts will
+
+188
+
+Android Auto is not supported
+on phones running Android (Go
+edition).
+
+Verify that your phones has the latest
+version of Android Auto app.
+●
+
+●
+
+Common Android Auto
+compatible devices are Android
+phones running Android 11.0
+or later versions. Consult your
+phone maker for compatibility.
+
+Search for Android Auto in phone
+Settings, then go to the Android
+Auto screen to view the version.
+
+●
+
+●
+
+& internet → Connected Devices,
+and then delete the device you
+want.
+
+Check if the connection between
+your phone and the vehicle is
+working normally.
+●
+
+●
+
+●
+
+If Android Auto cannot be found,
+search for it in Google Play to
+download or update.
+
+For wired connections, use a
+good USB cable to connect the
+phone and the data transfer port.
+For wireless connections, make
+sure Bluetooth and Wi-Fi are
+enabled on your phone and so
+do the vehicle Bluetooth and
+hotspot.
+
+4. Delete your phone from Bluetooth
+Settings.
+5. Reactivate the connection between
+the phone and the vehicle.
+●
+
+Causes to unstable Android Auto
+connections
+●
+
+For wired Android Auto, typical
+causes are:
+●
+
+Unable to reconnect Android Auto
+
+●
+
+Try the following steps:
+●
+
+●
+
+●
+
+●
+
+●
+
+For a wireless connection, change
+→
+the vehicle hotspot name (
+Bluetooth or Network & internet) or
+turn off the Bluetooth and Wi-Fi on
+the phone and the vehicle, then turn
+them back on.
+Restart your phone and the vehicle
+infotainment system.
+Delete and reconnect your phone as
+follows:
+1. Forget previously connected
+devices on the phone: Go to
+your Android phone's settings,
+then navigate to or search for
+Android Auto settings (on Google
+phones for example, Settings →
+Connected devices → Connection
+preferences → Android Auto).
+
+●
+
+●
+
+●
+
+Data transmission failure of USB
+port on the side of the vehicle
+Data transmission failure of USB
+port on the side of the phone
+Unstable connections due to
+BC1.2 incompatibility of the
+vehicle USB port
+Unstable connections due to an
+old version of Android Auto on
+the phone
+Strong vehicle vibration caused
+by rugged roads
+
+For wireless Android Auto, they
+include:
+●
+
+●
+
+2. Tap Previously connected cars,
+then the three-dot menu button,
+and select Forget all cars.
+
+●
+
+3. On the vehicle infotainment
+touchscreen, go to
+→ Network
+
+●
+
+Hotspot turned off on the vehicle
+or Wi-Fi off on the phone
+Complex network environments
+or weak signals (for example,
+when multiple Wi-Fi transmitters
+are operating simultaneously,
+frequency interference may occur
+with the vehicle hotspot).
+Poor cellular reception (for
+example, in a basement or
+mountainous area)
+Too old version of Android Auto
+on the phone (the latest version
+recommend)
+
+189
+
+05
+IN-VEHICLE DEVICES
+
+●
+
+If you are using a wired connection,
+change to a genuine USB cable of the
+phone.
+
+Unstable data transmission due
+to low-quality USB cable
+
+●
+
+●
+
+●
+
+Multiple BYD vehicles nearby with
+identical hotspot names
+
+REMINDER
+
+Faulty or malfunctioning
+Bluetooth or Wi-Fi module on the
+phone or the vehicle
+
+interrupt Wi-Fi connections on
+your phone.
+●
+
+Apps not available on Android Auto
+●
+
+●
+
+●
+
+Not all apps on your phone are
+compatible with Android Auto, so
+some of them may not be displayed
+on the user interface.
+Mobile network influences app
+presence or usage on Android
+Auto. Some apps cannot be
+opened without mobile network
+connections.
+Given the feature or permission
+differences of apps between Android
+Auto and the phone, please consult
+the app providers if you have
+questions on app usage.
+
+●
+
+●
+
+●
+
+●
+
+190
+
+Android Auto is integrated into
+phones with Android 10 and
+above. You do not need to
+download it.
+For wired or wireless connection,
+your phone might ask you to
+update Android Auto before you
+continue.
+Android Auto connections require
+the use of Bluetooth on both
+your phone and the vehicle, which
+could disconnect other already
+connected Bluetooth devices.
+Wireless Android Auto
+connections reply on the use of
+Wi-Fi on your phone, which could
+
+For Android Auto compatibility,
+visit Google website: http://
+www.android.com/auto/
+
+Trademark statement
+●
+
+●
+
+REMINDER
+●
+
+Wireless Android Auto
+connections reply on the use
+of vehicle hotspot, which could
+interrupt Wi-Fi connections on the
+vehicle. If Wi-Fi remains needed,
+turn on Wi-Fi again and reconnect
+it (performance may vary across
+systems).
+
+Apple CarPlay is a trademark of Apple
+Inc.
+Android and Android Auto are
+trademarks of Google LLC.
+
+A/C System
+A/C Buttons
+●
+
+Front windshield defroster
+
+A/C Operation Interface
+Front A/C Operation Interface
+
+05
+
+Front windshield defroster
+
+9
+
+Defroster for rear window & side
+mirrors*
+
+A/C ON/OFF
+
+10
+
+Max cooling
+
+4
+
+Auto mode
+
+11
+
+Driver's temperature control
+
+5
+
+A/C button
+
+12
+
+Air distribution
+
+6
+
+Ventilation
+
+13
+
+Fan speed control
+
+7
+
+Circulation mode
+
+14
+
+Front passenger's temperature
+control
+
+A/C operation interface
+
+2
+
+A/C settings
+
+3
+
+A/C Settings
+●
+
+A/C Auto Mode
+●
+
+●
+
+Two options are available: Economic
+and Comfort.
+
+Remote A/C Schedule
+●
+
+●
+
+●
+
+Tap this button to set the time for
+remote A/C running.
+
+Auto internal circulation upon parking
+
+●
+
+●
+
+Tap this button to enable this setting.
+Tap this button a second time to
+disable it.
+
+Auto Fan Speed Reduction During
+Bluetooth Calls
+●
+
+●
+
+Tap this button to enable this setting.
+Tap this button a second time to
+disable it.
+
+191
+
+IN-VEHICLE DEVICES
+
+8
+
+1
+
+Function Definition
+
+●
+
+A/C ON/OFF
+●
+
+●
+
+Tap this button to disable the A/C if it is
+ON.
+Tap this button to enable the A/C if it is
+OFF.
+
+Defroster for rear window & side
+mirrors*
+●
+
+Auto mode
+●
+
+Tap the auto button, and its indicator
+lights up on the front A/C panel.
+The auto mode is activated with the
+fan speed and air distribution being
+adjusted automatically.
+●
+
+●
+
+The vehicle exits auto control if fan
+speed or air distribution is set, and
+other functions remain in auto mode
+except for those that have been
+operated.
+
+Tap this button again to deactivate
+and exit the front windshield defroster
+control mode. The corresponding
+indicator on the front A/C panel turns
+off.
+
+●
+
+Tap this button, the electric heating
+elements inside the rear window and
+side mirrors will make the window
+and mirrors clear. The function is
+automatically deactivated after 15minute inactivity of the associated
+button.
+Tap this button a second time to
+disable the function.
+This function is not to be used to dry
+raindrops or melt snow.
+WARNING
+
+A/C button (cooling/heating button)
+●
+
+Tap this button to turn on the A/C
+(cooling/heating). The icon lights up
+and cooling or heating begins. Tap
+this button again to turn off the A/C
+compressor. The icon goes out and the
+compressor stops working.
+
+●
+
+●
+
+Max cooling
+●
+
+Tap this button to switch the A/C to
+the maximum cooling control mode.
+The compressor is turned on, the
+temperature is set to "Lo", the fan
+speed is set to the maximum, the
+recirculation mode is activated, and air
+is directed to face level. Tap this button
+again to deactivate A/C ventilation
+control and enter AUTO mode.
+
+Front windshield defroster
+●
+
+Tap this button to enter the front
+windshield defrost mode, distributing
+air to the front windshield. The
+corresponding indicator on the front
+A/C panel lights up.
+
+192
+
+Do not touch the side mirrors
+when the rear defroster is
+activated, because their surfaces
+will be hot.
+When cleaning the inside of the
+rear windshield, do not scratch or
+damage electric heating wires or
+junctions.
+
+Ventilator
+●
+
+●
+
+Tap this button to activate A/C
+ventilation control. The outlet air is
+natural air, and the fan speed is 1 by
+default without cooling or heating.
+Tap this button again to exit.
+
+Temperature controls
+●
+
+●
+
+Tap the upside arrow or slide it down
+to increase the temperature. Tap the
+downside arrow or slide it up to lower
+the temperature.
+"Lo"/"Hi" is displayed when the
+temperature is set to the lowest/
+highest value.
+
+activate the AUTO mode. In this mode,
+the system automatically adjusts the
+temperature, air distribution, and fan
+speed to maintain passenger comfort.
+
+Fan speed control
+Tap the suitable blower speed level
+button to set the blower speed at a
+desired level. A higher blower speed level
+indicates a higher air volume.
+
+●
+
+Circulation mode
+●
+
+Tap this button.
+
+is displayed, and
+
+●
+
+the circulation mode is recirculation.
+●
+
+Tap this button for the second time.
+is displayed, and the circulation
+
+●
+
+mode is fresh air mode.
+Blowing mode
+●
+
+A/C blowing mode
+●
+
+Tap the corresponding icon on the
+infotainment system to select the
+corresponding blowing mode.
+
+●
+
+You can turn on multiple air
+distribution modes at a time (up to
+three).
+
+Adjustments can be made according to
+the air supply illustration.
+
+●
+
+: Air flows to the face level.
+: Air flows to the foot level.
+
+●
+
+: Air flows to the front windshield and
+side windows.
+●
+
+Usage Precautions
+●
+
+●
+
+●
+
+To quickly cool down the interior after
+long exposure to sunlight, drive for a
+few minutes with the windows open
+to exhaust hot air and speed up A/C
+cooling.
+To speed up cooling, adjust the
+temperature to "Lo" and use the
+recirculation mode for a few minutes.
+If the A/C performance does not meet
+expectations, it is recommended to
+
+Avoid blowing cool air onto the
+windshield in humid weather. The
+inner and outer temperature difference
+can cause glass fogging.
+Keep the space under the front seats
+clear to improve air circulation.
+In cold weather, run the fan at high
+speed for one minute to remove snow
+or moisture from the intake passage
+and reduce fogging.
+Use recirculation mode for a few
+minutes for quick heating in cold
+weather, and switch to fresh air mode
+to prevent fogging after cabin is heated
+up.
+In dusty or windy driving conditions,
+close all windows, switch on the
+recirculation mode, and turn on the
+A/C.
+In heating mode, press the compressor
+control button to light up the button
+(turning on the compressor), which
+can reduce airflow moisture.
+In the ventilation mode, the system
+introduces the natural wind from the
+outside, which is suitable for spring
+and autumn.
+REMINDER
+●
+
+A/C odor:
+●
+
+It is normal that there may
+be a damp or musty smell
+just after the A/C is turned
+on. This is because, during
+A/C operation, condensation
+
+193
+
+05
+IN-VEHICLE DEVICES
+
+●
+
+●
+
+●
+
+Make sure that the air intake grille in
+front of the windshield is not blocked
+by, for example, leaves or snow.
+
+REMINDER
+tends to accumulate on the
+evaporator, which can easily
+absorb unfiltered substances
+such as body sweat and
+smoke inside the vehicle. The
+moisture on the evaporator
+surface provides a favorable
+environment for bacterial
+growth, which may lead to
+unpleasant odors over time.
+●
+
+How to prevent A/C odors:
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Inspect, clean, or replace the
+filter regularly.
+Keep the cabin clean and fresh.
+
+If the odor does not reduce
+after the above operations, it
+is recommended to contact a
+BYD authorized dealer or service
+provider.
+To reduce A/C odors, if the A/C
+was on before the vehicle was
+powered off and locked, the A/C
+blower may automatically run
+for a while after locking. This
+is a normal condition designed
+to dry the condensation on the
+evaporator surface and prevent
+mold growth that can cause
+odors.
+
+Toggle the slat up or down to adjust
+the outlet angle of air flow.
+Slide the slat left or right to adjust the
+outlet angle of air flow or open/close
+the vent.
+
+194
+
+Rear vents
+
+Turn off the A/C and ventilate
+with natural air before parking
+to keep the air inside the vehicle
+relatively dry.
+
+Vents
+●
+
+Front vents
+
+BYD App
+About BYD App*
+●
+
+●
+
+BYD app is a mobile application of
+Internet of Vehicle (IoV) independently
+developed by BYD. It allows you to
+control the vehicle remotely and check
+vehicle conditions, delivering cloud era
+experience of IoV.
+You can search for "BYD" in application
+markets such as Google Play and App
+Store to download and install BYD app.
+
+Account Registration*
+Once the app is installed, follow the onscreen instructions or the steps below to
+sign up and log in.
+
+1. Open the app, and then tap Sign up to
+go to the registration screen.
+2. Enter email address registered in BYD
+authorized dealer, tap Send email to
+receive verification code, and then
+enter the code in app.
+
+or tires to go to the associated screen
+and check their status.
+●
+
+3. Set your password in password setting
+screen to complete the registration,
+and then the homepage is displayed.
+
+CAUTION
+●
+
+CAUTION
+●
+
+●
+
+Provide the email address
+registered at the BYD authorized
+dealer, or registration will fail.
+
+Vehicle Condition and
+Control*
+
+Individual Center and
+Vehicle Management*
+In BYD App screen, tap My Account to go
+to the individual center.
+●
+
+●
+
+●
+
+The BYD App homepage provides
+information and control items of the
+vehicle.
+●
+
+●
+
+●
+
+●
+
+The homepage shows remaining
+driving range, SOC, vehicle error
+information, and status of vehicle
+driving, charging, A/C system, seat
+heater, seat ventilator, and tire
+pressure.
+Tap lock, unlock, light flashing &
+honking, or light flashing button to
+activate the corresponding function.
+Turn on or off A/C on the app
+homepage, or tap the A/C card to
+perform other settings.
+
+The control function of the app
+is mainly for remote use. To use
+this function, ensure your phone
+and vehicle are connected to the
+Internet.
+
+●
+
+Tap the icon on the top right corner
+of the vehicle card to edit the vehicle
+name and license plate number.
+Account and Security: recovers or
+changes your password.
+Settings: sets message reception,
+automatic login, and other items.
+About Us: includes privacy policy and
+information to contact us and give
+feedback.
+
+Storage
+Door Bins
+●
+
+There is a door bin on each door for
+storage of beverage bottles or small
+items.
+
+At the bottom of the homepage, tap
+the icon of seats, doors and windows,
+
+195
+
+05
+IN-VEHICLE DEVICES
+
+In the app, select a country or
+region on upper right corner of
+the screen. The default setting
+depends on your phone setting.
+If it is not where you make the
+purchase, choose the right one,
+otherwise your data will not be
+accessible.
+
+If you have multiple vehicles on an
+account, tap the vehicle name in the
+upper left corner of the screen to
+switch between vehicles.
+
+REMINDER
+braking, keep the glove box closed
+while driving.
+
+Center Console Cubby
+●
+
+Eyeglass Case*
+●
+
+●
+
+Pull up the lid of the center console
+cubby in the direction shown in the
+illustration to open it.
+Snap down the lid to close it.
+
+The magnetic glasses case is located
+above the driver's seat.
+
+REMINDER
+●
+
+Glove Box
+●
+
+Tap the lid to open the glove box.
+
+●
+
+Push the lid up to close it.
+
+Seatback Pockets
+●
+
+REMINDER
+●
+
+196
+
+To reduce risk of injury in the
+event of an accident or emergency
+
+To reduce risk of injury in the
+event of an accident or emergency
+braking, keep the center console
+cubby closed while driving.
+
+There are seatback pockets at the
+back of the front seats for storing
+magazines, newspapers, or similar
+objects.
+
+Cup Holders
+
+② Vanity mirror
+●
+
+Front Cup Holder
+●
+
+Flip down the sun visor and slide the
+mirror cover for use.
+REMINDER
+
+The front cup holder is located inside
+the centre console cubby.
+
+●
+
+Correct use of the sun visor
+improves driving safety and
+comfort.
+
+05
+
+●
+
+Pull the grab handle down for use. The
+handle returns to its original position
+when released.
+
+Other Devices
+Sun Visor
+① Sun visor
+●
+
+●
+
+To block sunlight from the front, pull
+the sun visor down.
+To block sunlight from a side, remove
+the swivel sleeve from the fixed
+support and turn the visor towards the
+side window.
+
+CAUTION
+●
+
+Do not hang any heavy objects
+from the grab handles.
+
+197
+
+IN-VEHICLE DEVICES
+
+Grab Handles
+
+USB Ports
+Front-Row USB Ports
+●
+
+There are two ports installed in the
+lower layer of the auxiliary console.
+
+① Type-C charge port
+② Type-C data transmission/charge port
+●
+
+The USB ports can be used only when
+the ignition is on.
+
+●
+
+The USB ports can be used only when
+the ignition is on.
+
+SD Card Slot
+●
+
+●
+
+●
+
+The infotainment system is compatible
+with USB storage devices up to 128GB.
+It is not compatible with all USB
+devices on the market.
+
+The lower layer of the auxiliary
+dashboard is equipped with a
+dedicated SD card slot.
+The infotainment system supports
+TF card (also called Micro-SD card)
+ranging from 32 to 128GB with a Class
+10 speed rating or higher and FAT32
+format.
+
+CAUTION
+●
+
+●
+
+It is recommended to use USB
+storage devices up to 128GB with
+FAT32 format.
+Do not use substandard or
+special USB storage devices to
+avoid damaging the infotainment
+system or data in the USB device.
+
+Rear-Row USB Ports
+
+CAUTION
+●
+
+●
+
+●
+
+The rear USB ports are located behind
+the center console cubby.
+
+①② Type-C charge port
+
+198
+
+Insert the card correctly.
+When the card is inserted,
+a red flashing dot on the
+driving recorder's interface*
+indicates successful recognition
+and normal operation. Any issue
+with card recognition or video
+recording prompts corresponding
+
+CAUTION
+notifications on the infotainment
+touchscreen.
+●
+
+●
+
+●
+
+●
+
+Wireless Phone Charger*
+●
+
+Incompatible TF cards may result
+in failure to write and save files.
+It is recommended to use a USB
+storage device with a partition
+format of FAT32 and a memory of
+32G.
+
+●
+
+Format non-FAT32 cards before
+using them, or the system may fail
+to recocogize them.
+Before removing the TF card,
+stop recording or shut down the
+infotainment system, or video files
+may be damaged.
+
+The mobile phone wireless charging
+area is located on the center
+console. To activate/deactivate
+wireless charging, tap the wireless
+charging icon on the shortcut page
+after sliding down the top status bar on
+the infotainment touchscreen.
+After starting the vehicle, put the
+phone in the wireless charging
+area with the phone screen facing
+up. The phone automatically begins
+wireless charging, and a charging
+icon is displayed on the infotainment
+touchscreen.
+
+05
+
+●
+
+●
+
+●
+
+The standby power supply can be used
+for accessories with a working current
+of less than 10 A and electrical power
+of less than 120 W.
+The 12 V auxiliary power supplies
+power to vehicle accessories.
+The 12 V auxiliary power is available
+only when the ignition is on. Lift the
+cover to use it.
+
+●
+
+Wireless phone charging uses a coil to
+transmit electrical energy to a phone
+battery through electromagnetic wave
+induction so that the phone can be
+charged without a cable connection.
+CAUTION
+●
+
+●
+
+●
+
+To use the vehicle wireless
+charger, your phone must have
+wireless charging function.
+Ensure your smart key is more
+than 25 cm away from the
+wireless charger area when
+the wireless charger system is
+working.
+To avoid wireless charger
+dysfunction or even accidents,
+do not place coins, metal keys,
+
+199
+
+IN-VEHICLE DEVICES
+
+12 V Auxiliary Power
+
+CAUTION
+
+CAUTION
+metal rings, or other articles
+containing metal (for example, the
+metal phone case) in the wireless
+charger area together with the
+phone.
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+To avoid damage to the charger
+area, do not place heavy objects
+on it.
+If the phone wireless charger
+system is faulty and does not work
+properly, it is recommended to
+contact a BYD authorized dealer
+or service provider.
+BYD will not assume any
+responsibility for any problems
+caused by improper use. If
+the product is disassembled or
+modified, the free warranty will be
+terminated.
+For safety reasons, do not leave an
+unattended phone being charged
+in the vehicle.
+For safety reasons, refrain from
+checking phone charging status
+while driving.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+If a metal item is found between
+the device and the charger
+during charging, remove the
+mobile phone immediately and
+wait for the metal item to cool
+down before removing to prevent
+burning.
+While charging, align the bottom
+of the phone with the vents of the
+wireless charging area to ensure a
+better charging experience.
+
+200
+
+Prevent any fluid from coming
+into contact with the charger
+area. The wireless charger will
+malfunction if water enters the
+wireless charger.
+
+Do not cover the wireless charging
+area with fabrics or objects while
+charging.
+Charging may stop at high
+temperatures, and will resume
+once the temperature drops.
+BYD makes no commitments for
+problems caused by external
+wireless charging coils (for
+example, magnetic charging
+coils). Please use with caution.
+To avoid burning cards with chips,
+such as NFC cards and bank cards,
+do not place them between the
+wireless charging area and the
+phone during charging.
+Before charging, placing an
+NFC-enabled phone on the NFCintegrated wireless charging area
+may activate the phone's digital
+wallet.
+When the ignition is switched
+on, activating the digital key
+will pause the phone's wireless
+charging. The wireless charging
+automatically resumes when
+activation is finished.
+REMINDER
+
+●
+
+●
+
+●
+
+Do not use flammable solvents
+such as oil, grease, or alcohol to
+clean the wireless charging area.
+
+●
+
+Only one phone can be charged at
+a time.
+A phone case that is too thick may
+prevent charging.
+On bumpy roads, the
+wireless phone charging may
+intermittently stop and then
+resume.
+
+REMINDER
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+If the phone cannot be charged
+properly, ensure that there are
+no foreign objects in the wireless
+charger area, or wait for the
+wireless charger area to cool
+down before trying again. If it
+is still impossible to charge the
+phone, contact a BYD authorized
+dealer or service provider.
+
+05
+
+After power-off, if the phone is
+still charging and a front door is
+opened, the message "Please take
+your cell phone with you" is on
+the instrument cluster.
+
+IN-VEHICLE DEVICES
+
+●
+
+Try to ensure that the surface on
+which a mobile phone is placed is
+parallel to the charging module.
+If the phone moves from the
+wireless charger area and stops
+charging, move it back.
+
+The setting icon for wireless
+phone charging can be added or
+removed on the shortcut page of
+the infotainment touchscreen.
+For the purpose of compatibility,
+the in-vehicle wireless fast
+charging* module may be slower
+than the original charger provided
+by your phone's manufacturer.
+The wireless fast charging* power
+of your phone depends on that
+supported by the phone, while
+the in-vehicle fast charging* only
+supports up to 50 W.
+Some phones may carry outdated
+charging programs that are not
+capable of fast charging*.
+
+201
+
+202
+
+06
+
+MAINTENANCE
+Maintenance Precautions.............. 204
+Regular Maintenance......................207
+Self-Maintenance............................212
+
+

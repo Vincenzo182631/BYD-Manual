@@ -1,0 +1,484 @@
+Foreword
+Thank you for choosing BYD. To better use and maintain the vehicle, please read this
+manual carefully and keep it for future reference.
+Special instructions: BYD recommends that you choose genuine spare parts and use,
+maintain, and repair the vehicle in accordance with this manual. The use of non-genuine
+spare parts to replace or modify the vehicle will affect the performance of the entire vehicle,
+especially its safety and durability. Vehicle damage and performance issues caused thereby
+will not be covered by the warranty. In addition, vehicle modifications may also violate
+national laws and regulations and local government regulations.
+Thank you again for choosing BYD. Your valuable comments and suggestions are welcome.
+To enjoy better services, please provide your accurate contact information. If there is any
+change to the information, contact a BYD authorized dealer or service provider in a timely
+manner to update the information in the system. You are also advised to pay attention to
+the relevant national laws and regulations and local policies, and register the vehicle as
+soon as possible; otherwise vehicle registration may fail.
+The descriptions marked with the asterisk (*) in this manual are specific to only some
+model configurations, and applicable only when the vehicle has these configurations. If
+there is any difference with the vehicle you purchased, the configuration of the actual
+vehicle shall prevail.
+Pay attention to the "WARNING", "CAUTION", and "REMINDER" symbols in this manual, and
+follow the instructions carefully to avoid injury or damage. These symbols are defined as
+follows:
+
+WARNING
+Items that must be observed to ensure personal safety.
+CAUTION
+Items that must be observed to avoid damage to the vehicle.
+REMINDER
+Items that must be observed to facilitate maintenance.
+is a safety mark to indicate an operation that should not be performed or an event that
+should not happen.
+
+1
+
+This manual is expected to help you use the product correctly, and does not provide any
+description of the configuration and software version of this product. For details about the
+product configuration and software version, please refer to the contract (if any) related to
+this product, or consult the dealer who sold the product to you.
+Sustainability
+As a new energy passenger vehicle, BYD ATTO 2 DM-i is an environmentally friendly product.
+Please visit https://reach.bydeurope.com for environmental protection information about
+the vehicle.
+Everyone has the responsibility to protect the environment. Please use this vehicle properly
+and dispose of any waste and cleaning materials according to the corresponding local laws
+and regulations.
+Contact Us
+If you require assistance or clarification on policies or procedures, please contact the
+customer relationship center.
+E-mail: Autoservice.contact@byd.com
+Call 00800-10203000 for 24/7 roadside assistance or customer service center (9:00–18:00
+Monday–Saturday).
+
+Copyright © BYD Auto Industry Co., Ltd. All rights reserved.
+No part of this document may be reproduced, copied, stored, translated, or
+transmitted electronically or in any other form without prior written consent and
+authorization of BYD Auto Industry Co., Ltd.
+All rights reserved
+
+2
+
+Illustration Index
+Exterior..............................................7
+Dashboard......................................... 8
+Interior.............................................. 9
+Doors............................................... 10
+
+Safety
+Seat Belts.........................................12
+Seat Belt Overview.................................. 12
+Using Seat Belts.......................................12
+Airbags............................................ 14
+Airbag Overview...................................... 14
+Airbag Types............................................ 16
+Airbag Triggering Conditions.................. 17
+
+Keys..........................................................50
+Locking/Unlocking Doors....................... 54
+Smart Access and Start System.............. 59
+Child Protection Lock..............................60
+Seats................................................61
+Seat Precautions..................................... 61
+Adjusting Front Seats.............................. 62
+Folding Rear Seats...................................63
+Head Supports.........................................64
+Steering Wheel................................. 65
+Steering Wheel Switches.........................65
+Adjusting the Steering Wheel..................67
+Wipers............................................. 68
+Wiper Switch............................................68
+Replacing Wiper Blades.......................... 70
+
+Child Restraint System......................21
+
+Mirrors............................................. 71
+
+Child Restraint System............................ 21
+
+Interior Rearview Mirrors........................ 71
+
+Dual-Mode System Working Mode..... 26
+
+Side Mirrors..............................................71
+
+Introduction of Dual-Mode System
+Working Mode..........................................26
+
+Light Switches......................................... 72
+
+Selecting Working Mode of the
+Dual-Mode System.................................. 27
+
+Switches.......................................... 72
+Driver's Door Switches............................ 75
+
+Anti-theft Alarm System....................30
+
+Window Control Switch on
+Passenger's Side......................................77
+
+Anti-theft Alarm System..........................30
+
+Front Passenger Airbag Switch............... 77
+
+Data Collection and Processing......... 31
+
+Hazard Warning Light Switch..................78
+
+Data Collection and Processing..............31
+
+Emergency Call (E-Call)...........................78
+Panoramic Glass Roof*............................79
+
+Instrument Cluster
+Instrument Cluster........................... 38
+Instrument Cluster View..........................38
+Instrument Cluster Indicators.................39
+
+Interior Light Switches............................ 80
+
+Using and Driving
+Charging/Discharging Instructions.... 84
+Charging Instructions..............................84
+
+Controller Operation
+Doors and Keys.................................50
+
+Charging...................................................88
+Discharging Instructions*........................92
+
+3
+
+Target SOC Setting*................................. 95
+Charging Port Immobilizer System.........96
+Driving Range Display*............................97
+Batteries.......................................... 98
+High-Voltage Battery............................... 98
+Low-Voltage Battery.............................. 100
+Usage Precautions.......................... 101
+
+Direct Tire Pressure Monitoring
+System................................................... 164
+Acoustic Vehicle Alerting System
+(AVAS).....................................................166
+Around View Monitor (AVM)*.................166
+Parking Assist........................................ 169
+Driving Safety Systems..........................172
+Other Main Functions............................176
+
+Break-in Period...................................... 101
+Trailer Towing*...................................... 102
+Driving Safety Precautions....................103
+Vehicle Use Suggestions....................... 103
+
+In-Vehicle Devices
+Infotainment System...................... 180
+
+Fuel........................................................ 104
+
+Infotainment Touchscreen....................180
+
+Saving Fuel and Extending Vehicle
+Service Life.............................................105
+
+Infotainment System Screen................ 181
+Settings.................................................. 181
+
+Carrying Luggage.................................. 107
+
+BYD Assistant......................................... 182
+
+Risk of Carbon Monoxide (CO)
+Poisoning............................................... 108
+
+Gestures and Responses....................... 183
+
+Wading into Water................................. 108
+Fire Prevention...................................... 110
+Starting and Driving........................111
+Starting the Vehicle............................... 111
+Auto Power On/Off*...............................112
+Driving....................................................113
+Fuel-Efficient Driving.............................115
+Gear Shift Controls................................ 116
+Electronic Parking Brake (EPB).............117
+Automatic Vehicle Hold (AVH)...............120
+Driving Precautions...............................121
+Driver Assistance............................ 124
+Driver Assistance System...................... 124
+
+Bluetooth............................................... 183
+OTA Update*.......................................... 184
+My Car*...................................................184
+Phone Projection*................................. 185
+A/C System..................................... 190
+A/C Buttons............................................190
+A/C Operation Interface........................ 191
+Function Definition............................... 192
+Vents...................................................... 194
+BYD App......................................... 194
+About BYD App*..................................... 194
+Account Registration*............................194
+Vehicle Condition and Control*............195
+
+Driving Assist......................................... 130
+
+Individual Center and Vehicle
+Management*........................................ 195
+
+Forward Safety Assist............................ 141
+
+Storage.......................................... 195
+
+Side Safety Assist...................................150
+
+Door Bins............................................... 195
+
+Rear Safety Assist*.................................158
+Driver Monitoring System (DMS).......... 163
+
+4
+
+Eyeglass Case*....................................... 196
+Glove Box............................................... 196
+
+Center Console Cubby...........................196
+Seatback Pockets.................................. 196
+Cup Holders........................................... 197
+Other Devices................................. 197
+Sun Visor................................................ 197
+Grab Handles......................................... 197
+USB Ports............................................... 198
+
+When Faults Occur
+When Faults Occur.......................... 226
+Reflective Vest....................................... 226
+If Smart Key Battery Is Exhausted.........226
+If a High Voltage Fault Occurs............... 226
+If the Vehicle Cannot Be Powered On...226
+
+SD Card Slot...........................................198
+
+If the Engine Fails to Start While
+Driving....................................................227
+
+12 V Auxiliary Power.............................. 199
+
+If the Engine Is Overheated...................228
+
+Wireless Phone Charger*...................... 199
+
+If the Vehicle Needs Towing.................. 228
+If a Tire Goes Flat................................... 230
+
+Maintenance
+Maintenance Precautions................204
+
+Technical Data
+
+Maintenance Cycle and Items...............204
+
+Vehicle Data................................... 236
+
+Regular Maintenance...................... 207
+
+Specifications........................................ 236
+
+Regular Maintenance............................ 207
+
+Other Information.......................... 240
+
+Vehicle Corrosion Prevention............... 208
+
+Vehicle Identification............................ 240
+
+Paint Maintenance Tips.........................208
+
+Warning Labels...................................... 241
+
+Exterior Cleaning................................... 209
+
+Transponder Mounting Position...........243
+
+Interior Cleaning....................................211
+
+Declarations of Conformity............. 243
+
+Self-Maintenance............................212
+
+Declarations of Conformity...................243
+
+Self-Maintenance.................................. 212
+Vehicle Storage...................................... 214
+Hood...................................................... 215
+Engine.................................................... 216
+
+Abbreviations
+Abbreviations................................. 251
+
+Cooling System......................................217
+Braking System......................................218
+Windshield Washer................................218
+A/C System.............................................219
+Wiper Blades..........................................219
+Tires....................................................... 220
+Fuses...................................................... 222
+
+5
+
+6
+
+Illustration Index
+Exterior
+
+1
+
+Trunk P57
+
+If a Tire Goes Flat P230
+
+2
+
+Side Mirrors P71
+
+6
+
+Combination Light P72
+
+3
+
+Using Mode 2 Charging Cable P88
+
+7
+
+Opening the Hood P215
+
+Using AC Charging Piles* P90
+
+Coolant P217
+
+4
+
+Doors P54
+
+Brake Fluid P218
+
+5
+
+Tires P220
+
+Washer P218
+
+7
+
+Dashboard
+
+8
+
+1
+
+Instrument Cluster P38
+
+6
+
+Hazard Warning Light Switch P78
+
+2
+
+Infotainment Touchscreen P180
+
+7
+
+Adjusting the Steering Wheel P67
+
+3
+
+Glove Box P196
+
+4
+
+A/C Buttons P190
+
+8
+
+Front Vents P194
+
+5
+
+START/STOP Button P111
+
+9
+
+Gear Shift Controls P116
+
+Steering Wheel Switches P65
+
+Interior
+
+1
+
+Light Switches P72
+
+5
+
+Using Seat Belt P12
+
+Wiper Switches P68
+
+6
+
+Dual-Mode System Working Mode
+Button P27
+
+7
+
+Front-Row USB Ports P198
+
+8
+
+Fuel Door Release Button P104
+
+2
+
+Wireless Phone Charger* P199
+
+3
+
+Cup Holder P197
+
+4
+
+Center Console Cubby P196
+
+9
+
+Doors
+
+1
+
+Opening with Interior Door Handle
+P54
+
+2
+
+Power Window Switches P75
+Window Lock Button P76
+Central Locking P77
+
+10
+
+Side Mirror Switches P71
+3
+
+Emergency Vehicle
+Mechanical Key P58
+
+Locking
+
+4
+
+Opening the Hood P215
+
+with
+
+

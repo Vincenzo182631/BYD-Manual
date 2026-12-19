@@ -1,0 +1,2255 @@
+Maintenance
+Precautions
+
+If the vehicle is operated primarily
+under one or more of the following
+special conditions, certain maintenance
+items may need to be performed more
+frequently.
+
+Maintenance Cycle and
+Items
+
+●
+
+Maintenance Plan
+●
+
+●
+
+●
+
+●
+
+●
+
+The maintenance plan is designed to
+ensure stable driving, failure reduction,
+safe and economical driving.
+The maintenance schedule lists all the
+maintenance items that are necessary
+to keep the vehicle in optimum
+running condition at all times.
+The items in the maintenance schedule
+are important and need to be
+maintained according to the time
+interval.
+Hoses with any degradation or damage
+should be replaced immediately.
+Rubber hoses (for systems such
+as cooling, heating, and braking
+systems) must be checked by
+professional technicians according to
+the maintenance schedule.
+
+Road conditions
+●
+
+Muddy, sandy, or snowy roads.
+
+●
+
+Dusty roads
+
+Driving conditions
+●
+
+●
+
+●
+
+Use of towed trailer, camping trailer,
+or roof rack
+Within 8 km, repeated short
+distances are driven and the outside
+temperature is below freezing.
+Long idling and/or long distance
+driving at low speed, for example,
+using the vehicle as a police car, taxis
+or using it for transporting goods.
+
+Maintenance Schedule
+Maintain your vehicle based on the
+following time and mileage (total
+mileage) intervals, whichever comes first.
+
+Maintenance Schedule Requirements
+The vehicle must be maintained
+according to the regular maintenance
+schedule.
+Maintenance Item
+
+Time/Mileage Interval
+
+Cooling pipe damage and
+connecting part tightness
+
+Check every 12 months or 10,000 miles (15,000
+km).
+
+Brake friction block and brake discs
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+Brake piping and hoses
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+204
+
+Maintenance Item
+
+Time/Mileage Interval
+
+Steering wheel and tie rod
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+Drive shaft boot
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+Ball pin and dust boot
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+Front and rear suspensions
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+Check during maintenance and rotate when
+Tire wear (check front and rear wheel necessary.
+alignment when tire uneven wear is
+In severe driving conditions, check more
+greater than 2 mm)
+frequently and rotate the tires when necessary.
+EPS corrosion and foreign materials
+on or ablation of connectors,
+including wiring harness GND point
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+Coolant level in expansion tank
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+Brake fluid
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+Bumps or deformation of the
+high-voltage battery tray, impact
+bar, shield, battery heat shield*,
+and explosion-proof valve*, and
+powertrain leaks
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+A/C filter*
+
+Check every 24 months or 20,000 miles (30,000
+km); in case of harsh environment or reduced air
+outlet, check in a timely manner and replace the
+A/C filter when necessary.
+
+Air leakage of exhaust pipe joint
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+Fuel tank cap, fuel lines, and
+connections
+
+Check every 24 months or 20,000 miles (30,000
+km).
+
+Engine coolant and drive motor
+coolant
+
+Replace the long-acting organic acid coolant every
+six years or 60,000 miles (90,000 km).
+
+Brake fluid
+
+Check during maintenance and replace every two
+years or 20,000 miles (30,000 km)
+
+06
+MAINTENANCE
+205
+
+Maintenance Item
+
+Time/Mileage Interval
+
+Engine oil and oil filter
+
+Replace every 12 months or 10,000 miles (15,000
+km).
+
+Spark plug
+
+Replace every 30,000 miles (45,000 km).
+
+Air filter element
+
+Replace every 24 months or 20,000 miles (30,000
+km); in severe working conditions, check more
+frequently and replace if necessary.
+
+REMINDER
+●
+
+●
+
+To keep the high-voltage battery
+in optimal condition, fully
+charge and discharge the vehicle
+regularly (at least every six
+months or 72,000 km) for battery
+self-calibration. You can also
+contact a BYD authorized dealer
+or service provider for capacity
+testing and calibration.
+In following severe working
+conditions, it is recommended
+to shorten the routine mileage
+interval based on the actual
+situations to protect the vehicle.
+●
+
+●
+
+The vehicle travels at
+low temperatures (ambient
+temperature <5°C) with short
+continuous driving time (less
+than 15 minutes) in HEV mode or
+often creeps (vehicle speed <10
+km/h) for a long time.
+
+Check the amount of EHS gear
+oil during maintenance; replace
+the gear oil every 180,000
+miles (300,000 km); under severe
+working conditions, replace it
+every five years or 50,000 miles
+(80,000 km).
+
+Note:
+●
+
+The maintenance intervals in the
+table are calculated starting from the
+purchase date.
+
+206
+
+●
+
+To keep the vehicle in the optimum
+state, follow the instructions below to
+operate the vehicle correctly.
+●
+
+●
+
+●
+
+●
+
+Before the first maintenance, break
+in the vehicle in ECO mode with the
+use ratio of HEV mode not less than
+50%.
+After the first maintenance, the use
+ratio of HEV mode should not be less
+than 10%.
+
+The replacement time interval of the
+oil filter can be shortened according to
+the degree of fouling of the gasoline
+engine.
+Severe driving conditions refer to:
+●
+
+●
+
+Frequent driving in dusty areas or
+frequent exposure to salt-laden air.
+Frequent driving on bumpy, puddled,
+or mountain roads.
+
+●
+
+Driving in cold weather.
+
+●
+
+Frequent and sudden braking.
+
+●
+
+Frequent use of a towed trailer.
+
+●
+
+Used as a taxi.
+
+●
+
+●
+
+●
+
+Driving in congested urban areas at
+temperatures above 32°C for more
+than 50% of total travel time.
+Driving at speeds over 120 km/h at
+temperatures above 30°C for more
+than 50% of total travel time.
+Frequent overloading.
+
+Regular
+Maintenance
+Regular Maintenance
+●
+
+●
+
+●
+
+●
+
+Drivers can refer to the maintenance
+plan for scheduled maintenance
+intervals, depending on the odometer
+reading or time interval, whichever
+comes first.
+For overdue maintenance items, the
+same time interval should be used for
+maintenance.
+It is recommended that maintenance
+be performed in accordance with the
+standards and specifications of BYD
+Auto Co., Ltd., and by a local BYD
+authorized dealer or service provider.
+The maintenance schedule lists the
+maintenance items and travel time or
+distance based on the assumption that
+the vehicle is used as a normal means
+of transportation to carry passengers
+and goods and and is not driven with
+the load over maximum.
+
+●
+
+●
+
+●
+
+●
+
+Pay attention to vehicle performance,
+sound changes, and visual evidence
+that indicates service is required.
+Under any of the following
+
+The motor runs with excessive
+vibration.
+The motor fails to get started.
+Electric assembly leaks oil.
+
+●
+
+Electric assembly emits odors.
+
+●
+
+Power declines significantly.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Vehicle Servicing
+●
+
+Motor jams and produces
+unexpected noise.
+
+●
+
+●
+
+Please maintain the vehicle
+regularly according to the
+requirements in the Warranty and
+Maintenance Service Manual of
+BYD.
+
+Coolant remains overheated, is
+stagnated or leaks.
+
+●
+
+CAUTION
+●
+
+Motor start produces unusual noises.
+
+●
+
+●
+
+Water leaks from under the vehicle
+(A/C condensate is normal).
+
+06
+
+Tire deflates; tires make excessive
+noises at turns; tire wear is uneven.
+
+MAINTENANCE
+
+●
+
+Be sure to maintain the vehicle as per
+the maintenance schedule to allow it
+serve in the best working efficiency
+and reduce fault occurrence.
+
+circumstances, the vehicle may need
+to be checked or repaired, and it is
+recommended to send the vehicle to
+a BYD authorized dealer or service
+provider as soon as possible:
+
+Vehicle leads to one side when
+driving straight on a flat surface.
+Suspension unit movement leads to
+unusual noises.
+Loss of braking effect; sponge feeling
+on the brake pedal; pedal almost
+contacts the floor; vehicle leads to
+one side when braking.
+Motor coolant temperature remains
+high.
+Battery capacity decreases
+significantly.
+High battery temperature or overheat
+protection persists, or there is no
+power output.
+"Please check the engine system" is
+displayed on the instrument cluster.
+There is obvious abnormal vibration
+or noise in the engine compartment.
+
+207
+
+●
+
+●
+
+●
+
+surface, it is recommended to go to
+a BYD authorized dealer or service
+provider for repair.
+
+The engine leaks oil or water.
+The vehicle exhausts blue smoke or
+thick black smoke.
+A/C system fails to blow cold or hot
+air during refrigeration or heating.
+
+●
+
+Check cabin interior.
+●
+
+WARNING
+Do not continue driving a vehicle
+that has not been inspected, as
+this may result in serious vehicle
+damage and personal injuries.
+
+●
+
+●
+
+Vehicle Corrosion
+Prevention
+The most common causes of vehicle
+corrosion are:
+●
+
+●
+
+●
+
+The vehicle or some of its parts are
+exposed to high humidity and high
+temperature for a long time.
+The paint layer or underlayer is
+scratched by minor collision or by
+stones and gravel.
+
+If driving on saline roads in winter
+or living in coastal areas, wash
+the landing area of the vehicle
+at least once a month, and clean
+the chassis and hubcap with a
+high-pressure water jet or steam to
+reduce corrosion. Wash the chassis
+thoroughly after winter.
+
+●
+
+●
+
+●
+
+●
+
+Check vehicle paint and trims.
+●
+
+Any chip or crack found on the
+paint must be repaired immediately
+to prevent corrosion. If fragments
+or cracks peel off from the metal
+
+208
+
+Fenders protect vehicles in saline
+areas or on gravel roads. The bigger
+and closer to the ground the fender,
+the better.
+
+Park in a well-ventilated and dry area.
+
+Paint Maintenance Tips
+
+Wash the vehicle frequently.
+●
+
+●
+
+●
+
+Special care should be taken when
+the vehicle is transporting chemicals,
+detergents, fertilizers, salt, and other
+substances. Such substances should
+be kept in appropriate containers for
+transportation. If spillage or leakage
+is found, clean immediately and keep
+dry.
+
+Use fenders.
+●
+
+The underbody of the vehicle is
+covered in salt, dust, or moisture.
+
+The following rules should be observed
+to prevent vehicle corrosion:
+●
+
+●
+
+Moisture and dust buildup under the
+carpet can cause corrosion. Check
+the undersides of carpets frequently
+to make sure these areas are dry.
+
+●
+
+Clean the vehicle in time.
+Do not perform secondary painting if
+there are no obvious scratches on the
+finish, so as to prevent mismatch or
+colour incompatibility.
+When the vehicle is not used for a
+long period, it should be parked in
+a garage or a well-ventilated place,
+and special body cover should be used
+in winter. Choose a shady place for
+parking temporarily.
+Prevent strong impacts, knocks, or
+scratches on the paint. If the paint
+is scratched, dented or if it peels, it
+should be repaired in time, preferably
+by professional auto beauty provider.
+Do not touch the paint with a greasy
+hand or cloth. Do not place greasy
+
+tools or rub with organic solvents
+on the vehicle body so as to avoid
+chemical reactions.
+●
+
+●
+
+●
+
+●
+
+The vehicle must be waxed once a
+month or whenever water resistance
+performance of the vehicle degrades
+and be taken to an auto beauty
+provider for maintenance once every
+three months.
+High quality polish and wax must
+be used. If body finish is severely
+weathered, use a car cleaning polish
+in addition to the wax. Carefully follow
+the manufacturer's instructions and
+precautions. Chrome finish should be
+polished and waxed as well as painted
+finish.
+
+●
+
+●
+
+●
+
+●
+
+Driving along the coast.
+
+●
+
+Driving on a road with anti-freeze.
+
+●
+
+●
+
+●
+
+Driving on roads covered with coal
+tar.
+Resin, bird droppings, or insect
+carcasses are stuck on the vehicle.
+Driving in areas with a large amount
+of smoke, soot, dust, iron filings, or
+chemicals.
+
+●
+
+Hose off loose dirt, including all mud
+or road salts at the bottom of the
+vehicle and on wheel pits.
+Wash the vehicle with neutral agents,
+the mixing of which should be carried
+out according to the manufacturer's
+instructions. Soak a soft cloth with
+cleaning solution and gently wipe it
+down along the direction of the water
+flow. Do not wipe in a circular motion
+or horizontally.
+Rinse well—Dried washing agent forms
+markings. After washing the vehicle in
+hot weather, rinse all parts properly.
+Dry the vehicle with a clean soft towel
+to prevent stay water marks. In order
+to prevent scratching, do not rub or
+apply excessive force on the paint.
+
+Washing vehicle with high-pressure
+washer
+●
+
+When using high-pressure washer
+to wash the vehicle, follow the
+instructions:
+●
+
+The distance between the highpressure water jet nozzle and the
+vehicle surface being cleaned should
+be greater than 30 cm.
+
+209
+
+06
+MAINTENANCE
+
+●
+
+The vehicle must be cleaned in time
+under the following circumstances,
+which can cause peeling of paint layer
+or corrosion of the vehicle body and
+parts:
+
+Do not wash the vehicle in hot and
+direct sunlight conditions.
+
+Before washing the vehicle, park it in the
+shade, and wait for the vehicle to cool
+down sufficiently.
+
+Exterior Cleaning
+●
+
+Do not open the access panels to
+clean the interior.
+
+Manual Vehicle Washing
+
+●
+
+When the vehicle is repainted
+and placed in a high-temperature
+paint waxing workshop, the
+vehicle's plastic bumper must be
+removed to avoid damage caused
+by high temperatures.
+
+After raining.
+CAUTION
+
+CAUTION
+●
+
+The vehicle is visibly soiled by dust or
+mud.
+
+●
+
+●
+
+●
+
+The recommended pressure for the
+high-pressure water jet is less than 60
+bar, and the maximum pressure is up
+to 100 bar.
+
+REMINDER
+●
+
+Use a fan-shaped or mist spray
+pattern when cleaning with a water
+jet. Do not use a direct high-pressure
+jet.
+Keep the nozzle in constant
+motion during rinsing. Avoid staying
+stationary in one spot.
+CAUTION
+
+●
+
+●
+
+Comply with the above
+instructions during washing, as
+failure to do so may result in
+damage to the vehicle and its
+components.
+Do not aim them directly at the
+sealing strips, to prevent high
+pressure from distorting even
+damaging the strips and water
+from leaking into the vehicle.
+REMINDER
+
+●
+
+●
+
+●
+
+210
+
+Do not use any alkaline washing
+powder, soapy water, detergents,
+de-waxing detergents or volatile
+substance (gasoline, kerosene, or
+solvent).
+When cleaning the lights, avoid
+using alcohol-based products (like
+alcohol and windshield washer
+fluid), ketones (such as lacquer
+thinner and insect remover), or
+other chemical solvents (including
+gasoline, thinner, and carbon
+tetrachloride), as these can cause
+the light casings to crack.
+It is recommended that vehicles
+traveling in coastal or heavily
+polluted areas be washed once a
+day.
+
+●
+
+●
+
+●
+
+Do not use blades or gasoline to
+remove hard dirt from the vehicle
+body. The plastic wheel trim is
+easily damaged by organic matter.
+If any organic matter splashes on
+the vehicle trim, remove it with
+water and check whether the trim
+is damaged. Replace any seriously
+damaged plastic wheel trim in
+a timely manner. Otherwise, the
+trim may fall from the wheel
+during vehicle movement and
+cause an accident.
+Do not use abrasive cleaning
+agents to scrub the bumper.
+Clean polished metal parts with
+carbon cleaner and wax them
+regularly for protection.
+Be careful when cleaning the
+chassis to avoid cutting hands.
+
+Automatic Vehicle Washing
+When choosing an automated car wash
+service, be aware of certain types of
+brushes, unfiltered rinsing water, or
+machine-specific rinsing procedures that
+may scratch the paint and affect its gloss
+and durability, especially darker colors.
+Before washing the vehicle, consulting
+the service provider or check equipment
+instructions to understand which washing
+procedures are the safest for the paint
+finish.
+CAUTION
+●
+
+●
+
+Disabling AVH function before
+using the automated wash
+equipment to wash the vehicle.
+Folding side mirrors before
+washing the vehicle. Unfolding
+side mirrors before driving.
+
+Interior Cleaning
+
+●
+
+REMINDER
+●
+
+●
+
+●
+
+●
+
+CAUTION
+
+Prevent direct water splash onto
+the dashboard or floor when
+washing the vehicle, as these may
+cause electrical faults.
+
+●
+
+Do not wash the vehicle's floor to
+prevent corrosion.
+
+Carpet
+●
+
+Vacuum the carpet regularly.
+Clean the carpet regularly by scrubbing
+in a circular motion with a sponge
+or soft brush soaked in the suitable
+foaming detergent.
+
+●
+
+●
+
+Wipe dust off gently with a clean soft
+cloth soaked in lukewarm water.
+
+Do not dilute the foam detergent and
+keep the carpet as dry as possible.
+●
+
+The seat belts can be cleaned with
+neutral soapy water or lukewarm
+water.
+Scrub the seat belts with a sponge
+or soft cloth. Check the seat belts for
+excessive wear, tear, or cut marks.
+
+●
+
+●
+
+●
+
+●
+
+Do not clean the seat belt
+with colorant or bleach. These
+substances may decrease the seat
+belt's strength.
+Do not use any seat belt that is not
+dry.
+
+Doors and Windows
+Doors and windows can be cleaned
+with any ordinary detergent.
+
+06
+
+CAUTION
+
+CAUTION
+
+●
+
+Clean the A/C control panel, car
+speakers, dashboard, control panel
+and switches with a wet soft cloth.
+
+Do not use organic substances
+(for example, solvents, kerosene,
+alcohol, and gasoline) or acid or
+alkali solutions. These chemicals
+can cause discoloration, staining,
+or flaking.
+Please confirm that the detergent
+or polishing agent to be used does
+not contain the above substances.
+If a new liquid washing agent is
+used, do not splash it onto the
+interior surface of the vehicle,
+because it may contain the above
+substances. If there is any spillage,
+immediately clean it thoroughly.
+
+Leather
+●
+
+●
+
+Leather trimmings can be cleaned with
+a neutral detergent for woolen.
+Use a soft cloth with a neutral
+detergent solution to wipe off the dust,
+
+211
+
+MAINTENANCE
+
+●
+
+When cleaning the inside of the
+rear windows, take care not to
+scratch or damage electric heating
+wires or junctions.
+
+A/C Control Panel, Car Speakers,
+Dashboard, Control Panel and Switches
+
+Seat Belts
+●
+
+Check the door brakes regularly. If a
+door brake lever is found with visible
+dust accumulation, wipe it with a wet
+soft cloth.
+
+●
+
+●
+
+and then use a clean, wet cloth to wipe
+the remaining detergent thoroughly.
+
+Self-Maintenance
+
+If leather gets wet, wipe it with a clean
+soft cloth and air dry it in a cool,
+ventilated place.
+
+Self-Maintenance
+
+For any questions about vehicle
+cleaning, please consult a local BYD
+authorized dealer or service provider.
+
+Self-Maintenance Precautions
+●
+
+CAUTION
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+212
+
+If dirt cannot be cleaned off using
+a neutral detergent, clean it with
+a detergent that does not contain
+organic solvents.
+
+●
+
+●
+
+Do not clean leather with any
+organic material such as volatile
+oil, alcohol, gasoline, or acid-base
+solution, as these will cause
+discoloration.
+Do not clean leather with a nylon
+brush or synthetic fiber cloth,
+as these may scratch the fine
+patterns on the leather surface.
+Mold may grow on dirty leather
+trimmings. Special care must be
+taken to avoid oil stains, and
+trimmings must always be kept
+clean.
+Prolonged exposure to sunlight
+will cause leather to harden or
+shrink, so the vehicle should be
+parked in a shady and cool place,
+especially in the summer.
+
+●
+
+If maintenance is to be carried out by
+the owner, be sure to follow the correct
+steps specified in this section.
+Note that improper and incomplete
+maintenance will affect the
+performance of the vehicle.
+This section only lists instructions on
+simple maintenance items that can be
+done by the owner. However, there
+are many items that must be done
+by qualified technicians with special
+tools.
+Special care must be taken in
+maintaining vehicles to prevent
+accidental injuries. Make sure to obey
+the followings:
+CAUTION
+●
+
+●
+
+●
+
+In hot weather, avoid placing vinyl
+or waxy items on the trimmings,
+as these may stick to leather in
+high temperatures.
+Improper cleaning of leather
+trimmings may cause
+discoloration or spots.
+
+●
+
+Beware of short circuits, as some
+circuits and vehicle components
+carry high current or voltage.
+If coolant overflows, wipe it with
+a dry cloth or tissue to prevent
+damage to components or vehicle
+paint and add coolant in time.
+Only specified spark plug can
+be used. The use of other
+spark plug may result in engine
+performance loss or damage, or
+radio interference to other electric
+products.
+Do not reuse the spark plug by
+cleaning it or adjusting the spark
+plug gap.
+
+CAUTION
+
+CAUTION
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Do not drive the vehicle with the
+air filter removed, otherwise, the
+engine will be excessively worn.
+When replacing wiper blades, do
+not allow the wipers to scratch the
+glass surface.
+Before closing the engine cover,
+check whether any tool or wipe
+cloth is left in the engine
+compartment.
+When the engine is running, keep
+hands, clothes and tools at a
+certain distance from the rotating
+fan. It is recommended to take off
+the watch, ring, or tie.
+The engine, radiator, exhaust
+manifold and spark plug cover are
+hot after driving. Do not touch
+them and be careful to operate.
+The engine oil and other fluid may
+be hot too.
+To prevent burns, do not remove
+or loosen the expansion tank cap
+or remove the water pump, if the
+engine is very hot.
+Do not smoke in or near the
+vehicle to avoid sparks or open
+flames that may cause fire.
+Ensure the vehicle is turned off
+when working around the electric
+fan or radiator grill. If the engine
+coolant is hot or the A/C System
+is on with the vehicle powered on,
+the electric fan may automatically
+start.
+Whether working inside or under
+the vehicle, always wear goggles
+to prevent objects or liquids from
+falling into eyes.
+
+As brake fluid may damage
+the skin or eyes, be careful
+when filling it. If your
+skin or eyes are exposed
+to brake fluid, immediately
+flush with clean water. Seek
+medical attention immediately if
+discomfort persists.
+
+Checks
+The following items should be checked
+according to usage or specified mileage:
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Coolant level - Check the expansion
+tank coolant level at each charge.
+Windshield washer fluid - Check the
+residual amount of washer liquid in
+the tank monthly. When washer liquid
+is frequently used, check the residual
+amount at each charge.
+Windshield wiper - Check wiper
+conditions monthly. If the wiper does
+not work, check it for wear, cracking, or
+other damage.
+Brake fluid level - Check the level
+monthly.
+Brake pedal - Check whether the brake
+pedal is operating properly.
+EPB switch - Check whether the switch
+is functional.
+Low-voltage battery - Check battery
+conditions and check for terminal
+corrosion monthly.
+A/C system - Check the operation of
+A/C units weekly.
+Tires - Check tire pressure monthly.
+Check tread wear and whether there
+are foreign bodies embedded.
+Windshield defrosters - Check the
+defroster vent monthly.
+
+213
+
+06
+MAINTENANCE
+
+●
+
+If brake fluid overflows, rinse it
+with water to prevent damage to
+components or vehicle paint.
+
+●
+
+●
+
+●
+
+the temperature difference is, the more
+active the convection is. During the
+convection, the moisture in the air
+inevitably enters a lamp. Factors such
+as exposure to sunlight, convection,
+and bulb heating can cause the
+moisture in the air to condense into
+fog or water beads easily on the lamp
+surface at low temperatures. This is
+called fogging of lights.
+
+Lights - Check the condition of
+headlights, position lights, tail lights,
+high mount brake light, turn signals,
+rear fog lights, brake lights and license
+plate light monthly.
+Doors - Check whether the trunk lid
+and all other doors (including rear
+doors) can be opened freely and
+locked securely.
+Horn - Check whether the horn is
+functioning properly.
+
+●
+
+REMINDER
+●
+
+Do not continue driving a vehicle
+that has not been inspected, as
+this may result in serious vehicle
+damage and personal injury.
+
+Combination Lights
+
+●
+
+Front combination lights
+●
+
+Front combination lights are aligned
+before vehicle delivery. If the vehicle
+carries heavy load frequently, front
+combination lights may need to be
+realigned. It is recommended to have
+the front combination lights aligned
+by a BYD authorized dealer or service
+provider.
+
+●
+
+Combination lights, tail lights, and
+turn signals on the side mirrors
+may become foggy after heavy
+rain or cleaning. This is similar to
+condensation on the side window
+during rain. It does not mean any
+problem with your vehicle.
+The lights are a relatively enclosed
+and narrow space. The temperature
+is very high when they light up
+(the mask and reflector could be
+burned and deformed easily), so
+they need heat dissipation. There are
+heat dissipation holes on the lamp
+housing for convection. The greater
+
+214
+
+If there is a noticeable amount of water
+inside the lights, it is recommended
+to drive the vehicle to a BYD
+authorized dealer or service provider
+for maintenance.
+
+Vehicle Storage
+●
+
+Fogging of lights
+●
+
+If fog presents inside the combination
+lights and inside the turn signal on
+the side mirror, it may be due to high
+air humidity or significant temperature
+difference between the vehicle and its
+surroundings. In that case, turn on the
+combination lights or turn signal while
+driving. The fog will evaporate after a
+short period of driving.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+If the vehicle needs to be parked for
+a long time (more than a month),
+the following preparations should
+be made. Proper preparation helps
+prevent degradation and ensure easy
+use of the vehicle. If possible, park the
+vehicle indoors.
+Add fuel.
+Thoroughly clean and dry the body
+surface.
+Clean the interior of the vehicle to
+ensure that carpets and mats are
+completely dry.
+Put the vehicle in Park.
+If the vehicle needs to be stored for a
+long time, jack up the vehicle body to
+keep the tires off the ground.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Open one window slightly (if the
+vehicle is stored indoors).
+Disconnect the negative terminal of
+the low-voltage battery.
+Pad the front wiper arm with a folded
+towel or cloth to keep it out of contact
+with the windshield.
+To reduce adhesion, apply silicone
+lubricant to all door and trunk lid seals
+and apply body wax to the painted
+surface where they contact the seals.
+
+3. Lift up the hood and support it with
+the with a stay bar.
+
+Cover the vehicle body with a
+breathable covering made of a "porous
+material", such as cotton. Non-porous
+materials, such as plastic sheeting, can
+build up moisture and damage the
+paint.
+
+Hood
+Opening and Closing the Hood
+Open the hood
+1. Do not open the hood when the
+wiper arms are pulled up, as this may
+damage the hood’s paint.
+2. Pull the handle on the left under the
+dashboard twice. The hood unlocks
+and opens slightly.
+
+06
+Close the hood
+1. Remove the stay bar. Lower the hood
+to about 30 centimeters above the
+front grille and release it, so that the
+fall locks it. Do not press the hood with
+hands to close it.
+2. After closing the hood, check whether
+the latch is securely locked. If the hood
+can still be lifted slightly, it indicates
+that it is not locked correctly. Open the
+hood again and then close it correctly
+according to the above steps.
+WARNING
+●
+
+●
+
+When closing the hood, confirm
+that nobody is within the range of
+the falling hood.
+Ensure that the hood is closed
+and locked firmly before driving.
+If the hood is not closed properly,
+it may suddenly open during
+
+215
+
+MAINTENANCE
+
+If possible, start the engine for a
+while regularly (preferably once every
+month). If the vehicle has been parked
+for a year or more, go to a BYD
+authorized dealer or service provider
+for comprehensive maintenance.
+
+2. Engage EPB, press the brake and
+accelerator pedals to the deepest
+positions at the same time, and
+wait for several seconds to activate
+cylinder cleaning.
+
+WARNING
+driving, resulting in accidents and
+personal injuries.
+●
+
+●
+
+The correctly closed hood is
+level with the adjacent vehicle
+body.
+If the hood is not closed tightly
+when driving, stop immediately
+and close the hood to prevent
+accidents.
+
+Engine Oil
+●
+
+●
+
+CAUTION
+●
+
+●
+
+Do not press the front of the hood.
+Heavy pressure may damage the
+hood, causing dents in the surface
+or bending the edges.
+
+●
+
+●
+
+If the engine do not be started for
+a long time, the canister may be in
+saturation. The canister desorption
+should be regularly completed to avoid
+the risk of fuel leakage.
+If the vehicle is driven in EV mode for
+a long time, this function starts the
+engine and exits until the carbon tank
+load meets the requirements.
+
+Engine Cylinder Cleaning
+●
+
+In severe cold areas, failure to start
+the engine may cause engine cylinder
+flooding, so it is necessary to carry out
+cylinder cleaning:
+1. When the OK indicator stays on, the
+working mode is EV, the vehicle is
+in ECO mode, and the engine is not
+running, switch from Park to Neutral.
+
+216
+
+When purchasing engine oil, check
+the specifications indicated on the
+package to ensure that they meet the
+vehicle's requirements.
+
+Recommended engine oil
+●
+
+Do not force down the hood or
+release it from a high position.
+
+Engine
+
+Be sure to use engine oil that meets
+the specified standards for this vehicle.
+
+●
+
+Engine oil plays a crucial role in
+ensuring engine performance and
+service life, so always use high-quality,
+well-refined engine oil to ensure
+reliable operation. It is recommended
+to use BYD genuine engine oil.
+Engine oil consumption may vary
+depending on driving habits, weather
+conditions, and road conditions. A new
+engine may consume more oil during
+the break-in period.
+
+Check engine oil
+1. Park the vehicle on a level surface.
+Start the engine and allow it to reach
+normal operating temperature, then
+turn it off.
+2. After shutdown for 10 minutes, remove
+the right cover plate, pull out the oil
+dipstick, and check whether the oil
+level is between markers ① and ②.
+Add or replace engine oil as needed.
+3. Reinsert the oil dipstick.
+
+●
+
+When the low oil pressure warning
+light is on, add engine oil promptly.
+
+●
+
+Motor and motor controller
+expansion tank
+
+WARNING
+●
+
+●
+
+Engine oil, engine components,
+and the exhaust system become
+extremely hot during operation
+and may cause burns. Always
+wear protective clothing and
+handle components carefully
+when working in the engine
+compartment.
+Prolonged or repeated contact
+with used engine oil may cause
+skin disorders. If oil comes into
+contact with your skin, wash
+thoroughly with soap and clean
+water.
+
+06
+●
+
+●
+
+Refill coolant to the MAX line if the
+level is below the MIN line. Check the
+cooling system for leakage.
+The coolant must always be of the
+same specification as the original,
+without adding any mixture. Different
+brands and types of coolant should not
+be mixed.
+REMINDER
+
+Cooling System
+●
+
+●
+
+It is required that the liquid level
+should be between the maximum
+(MAX) and minimum (MIN) marker lines
+of the expansion tank.
+●
+
+Engine expansion tank
+
+●
+
+Do not add any rust inhibitor
+or other additives to the
+cooling system for they may be
+incompatible with the coolant or
+the motor components.
+Before opening the expansion
+tank, make sure that the engine,
+motor, high-voltage electronic
+control assembly, expansion tank
+cap, and radiator are all cooled
+down.
+
+217
+
+MAINTENANCE
+
+●
+
+Be careful not to spill engine oil
+onto any vehicle components.
+
+to illuminate. Before driving
+light
+in high-altitude areas, have the
+intelligent power braking system
+properly bled at a BYD authorized
+dealer or service provider.
+
+REMINDER
+Do not open the top cover of the
+under-hood PDB when adding the
+coolant.
+
+●
+
+CAUTION
+
+Fill the coolant with professional
+tools to prevent the liquid from
+flowing into the PDB.
+
+●
+
+●
+
+Braking System
+●
+
+●
+
+●
+
+●
+
+●
+
+Check the level in the fluid tank
+monthly, and change the brake fluid
+according to the travel time and
+mileage specified in Maintenance
+Schedule.
+Be sure to use the brake fluid of the
+same specifications as the original
+brake fluid, and different types of
+brake fluid must not be mixed.
+It is required that the level in the
+fluid tank should be between "MAX"
+(maximum level) and "MIN" (minimum
+level) marks.
+If the level is below the MIN mark,
+check if the braking system leaks and
+the brake friction blocks are worn.
+
+Effects of high-altitude environments
+on brake fluid:
+●
+
+Atmospheric pressure decreases
+as altitude increases, which may
+increase the air content in the brake
+fluid and cause the brake warning
+
+218
+
+If the braking system is not bled
+before driving in high-altitude
+areas, the brake pedal may feel
+soft and braking distance may
+increase during driving. In severe
+cases, vehicle power may be
+limited. Drive with caution.
+
+Windshield Washer
+●
+
+●
+
+●
+
+●
+
+During normal use, check the liquid
+level of the windshield washer
+reservoir at least monthly.
+If the windshield washer is used
+frequently, the level of the washer
+reservoir should be checked more
+frequently.
+High quality windshield washer fluid
+should be added to improve stain
+removal and prevent freezing in cold
+weather.
+
+When you add washer fluid to the fluid
+reservoir again, use a piece of clean
+cloth dipped with windshield washer
+fluid to clean the windshield wiper
+blade, which helps keep the blade
+edge in good condition.
+
+●
+
+●
+
+CAUTION
+
+CAUTION
+
+Do not inject vinegar-water
+solution or acid solution into the
+windshield washer fluid reservoir.
+
+by directly discharging the
+refrigerant.
+
+It is recommended to use certified
+windshield washer fluid.
+
+A/C System
+●
+
+●
+
+The A/C system is a closed system,
+and any important maintenance work
+should be performed by professionals
+from a BYD authorized dealer or
+service provider.
+
+The blade strip, made of synthetic rubber,
+is a vulnerable part. Various service
+environment of the vehicle and usage
+habits of drivers can damage the blades.
+Therefore, please observe the following
+to ensure the service life of blades and
+driving safety:
+●
+
+The following practices help ensure
+that the A/C system works effectively.
+●
+
+Check the radiator and A/C
+condenser regularly. Remove leaves,
+insects, and dust from the front
+surface. These deposits will hinder
+the air flow and reduce the cooling
+effect. It is recommended to contact
+a BYD authorized dealer or service
+provider.
+
+●
+
+●
+
+●
+
+In cold months, turn the A/C on once
+a week for at least 10 minutes to
+circulate the lubricating oil in the
+refrigerant unit.
+
+If A/C cooling efficiency decreases, go
+to a BYD authorized dealer or service
+provider for maintenance.
+CAUTION
+●
+
+●
+
+Whenever the A/C system is
+maintained, the maintenance
+station should use a refrigerant
+recycling system.
+The system can recycle
+refrigerants to avoid
+environmental pollution caused
+
+●
+
+Do not use a blade to remove ice
+from the windshield surface. Use a
+customized ice scraper.
+Do not scrape the windshield surface if
+it is dirty, greasy or waxy.
+Keep the windshield surface clean.
+Do not scrape dust, sand, insects,
+or foreign bodies on the windshield
+surface.
+Do not wax the windshield when
+washing the vehicle and maintaining
+the body paint, as the wax
+layer reflects light in poor light,
+consequently affecting the sight and
+driving safety. After washing the
+vehicle, rinse the blade with plain
+water, and use special windscreen wax
+cleaner to remove the wax layer on the
+windshield.
+To prevent excessive water pressure
+from damaging the blades, do not
+wash the blades directly with a water
+jet.
+
+Maintenance Rules
+●
+
+Clean windshield and blade regularly
+(preferably once a week or once every
+two weeks).
+
+219
+
+06
+MAINTENANCE
+
+●
+
+●
+
+Wiper Blades
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Wipe the wiper regularly (preferably
+once a day or once every two days).
+When using a blade to wipe the
+windshield, keep the windshield fully
+wet. (When there is no rain, the washer
+liquid must be sprayed in advance).
+Clean the windshield with a special
+windshield washer fluid.
+Promptly clean mud and insect
+carcasses stuck to the windshield with
+a rag.
+When there are marks on the
+windshield caused by gravel,
+maintenance must be carried out
+timely. It is recommended to use
+windshield repair resin products and
+replace the windshield if marks are too
+large or too many.
+
+WARNING
+●
+
+Tire Inflation
+●
+
+●
+
+●
+
+Replace the wiper blades regularly,
+preferably once every six months.
+When cleaning the windshield, raise
+the wiper arm in advance. The specific
+operation method is as follows:
+1. Go to the infotainment touchscreen
+→
+→ Drive → Overhaul to
+enable wiper check and then the
+wipers move to the service position.
+2. Grasp the upper end of the wiper
+arm and carefully lift the wiper arm
+and blade assembly.
+
+●
+
+●
+
+Tires
+●
+
+For safe driving, tires must be made
+and sized to fit the vehicle, with good
+tread and standard tire pressure.
+WARNING
+●
+
+220
+
+Using tires with excessive wear
+or insufficient/excessive pressure
+can result in accidents, severe
+injury, or death.
+
+Please follow all instructions
+in this manual regarding tire
+inflation and maintenance.
+
+●
+
+Keep tires properly inflated to
+provide the best combination of
+maneuverability, tread life, and driving
+comfort.
+Under-inflated tires can cause uneven
+tire wear, affect steerability and energy
+consumption, and are prone to leakage
+due to overheating.
+Over-inflated tires reduce riding
+comfort and are prone to damage from
+uneven roads. In severe cases, the risk
+of tire bursting poses severe threats to
+the safety of the entire vehicle. Overinflation will also cause uneven wear
+and tear of tires, affecting tire service
+life.
+When tires are cold, you can decide
+whether to replenish tire pressure
+according to the tire pressure values
+displayed on the instrument cluster.
+Tire pressure should be measured
+while tires are at ambient
+temperatures. This means that it
+should be measured at least three
+hours after stop. If you must drive
+the vehicle before the tire pressure is
+measured, tires can still be considered
+at ambient temperatures as long as the
+traveled distance is not more than 1.6
+km.
+It is normal that tire pressure reading
+measured while tires are hot (after
+travel of several kilometers) is 30-40
+kPa (0.3~0.4 bar) higher than when
+tires are cold. In that case, do not
+deflate tires in order to achieve the
+specified cold tire pressure reading;
+
+otherwise, the tire pressure will be
+insufficient.
+REMINDER
+●
+
+●
+
+The recommended cold tire
+pressure is indicated on the label
+affixed to the driver's door frame.
+Tubeless tires have a selfsealing function when they are
+punctured. However, because in
+fact usually there is a very slow
+air leak, as soon as the tire begins
+to depressurize, carefully look for
+the leak location.
+
+●
+
+Maintenance
+●
+
+●
+
+●
+
+Tire Inspection
+●
+
+Whenever checking tire inflation,
+check tires for damage, foreign body
+piercing and wear.
+●
+
+●
+
+●
+
+Replace the tire if there are cracks on
+its side or if its fabric or cord can be
+seen.
+
+●
+
+●
+
+●
+
+Replace tires with excessive tread
+wear.
+
+In addition to proper inflation, proper
+wheel alignment also helps reduce
+tread wear.
+If uneven tire wear is found, go
+to a BYD authorized dealer or
+service provider and check the wheel
+alignment.
+Although the vehicle has been
+balanced in the factory, it needs to be
+re-balanced after running for a period
+of time.
+If there is some kind of continuous
+vibration at high vehicle speeds (above
+80 km/h), but not at low vehicle
+speeds, go to a BYD authorized dealer
+or service provider for tire checks.
+If a tire has been repaired, be sure to
+re-balance it.
+After installing a new tire or replacing
+a new wheel, always perform tire
+balancing.
+CAUTION
+
+Tire treads are cast with wear bars.
+When the tread is even with the wear
+bar, its thickness is less than 1.6 mm.
+The adhesion of tires worn to this
+extent is very small on wet roads.
+
+●
+
+●
+
+Improper wheel balancers can
+become loose and fall off,
+which damages the vehicle
+or surrounding objects during
+vehicle travel.
+Improper wheel balancers
+damage the aluminium rims
+of the vehicle. Therefore, it is
+recommended to use original
+wheel balancers.
+
+Tire Rotation
+●
+
+In order to make tires wear the same
+and prolong their service life, it is
+
+221
+
+06
+MAINTENANCE
+
+●
+
+Replace the tire if bumps, or tread or
+side damage are found. Tires must be
+replaced if any of the cases happens.
+
+Tires with exposed wear bars are
+experiencing serious performance loss
+and therefore must be replaced.
+
+recommended to check the wear of the
+tire inner and outer tread every 10,000
+km and conduct four-wheel alignment,
+inspection and adjustment as well.
+Rotate the tires if necessary.
+●
+
+●
+
+Do not rotate tires when a spare tire* is
+used for the vehicle.
+After tire replacement, contact a BYD
+authorized dealer or service provider
+for tire pressure matching.
+
+maximum cold pressures (marked on
+the tire side) or mixed use of radial
+tires and diagonal tires can reduce
+braking ability, driving force (ground
+adhesion) and steering accuracy.
+●
+
+●
+
+Directional tires and wheels
+●
+
+●
+
+When purchasing replacement tires,
+you may find that some tires are
+"directional", which can only be
+rotated in one direction. If directional
+tires are used, only the front and rear
+wheels can be swapped in tire rotation.
+Tire rotation is as shown:
+
+① Non-directional tires and wheels
+② Directional tires and wheels.
+
+●
+
+●
+
+Unsuitable tires affect the
+maneuverability and stability of the
+vehicle, and may lead to accidents.
+Do not replace only one tire;
+otherwise it will severely affect the
+maneuverability of the vehicle.
+ABS works by comparing wheel speed.
+When replacing a tire, use a tire of the
+same size as the original tire. The size
+and structure of the tire affect wheel
+speed and may lead to uncoordinated
+system operation.
+If the wheel needs to be replaced,
+ensure that the specifications of the
+new wheel match those of the original
+wheel. New wheels are available for
+purchase at BYD authorized dealer or
+service providers. Please consult a BYD
+authorized dealer or service provider
+before replacing the wheels.
+WARNING
+●
+
+Please observe the following
+precautions to ensure proper
+vehicle maneuverability and
+control.
+●
+
+Replacing Tires and Wheels
+●
+
+●
+
+●
+
+Original tires maximize performance,
+while providing the best combination
+of maneuverability, driving comfort
+and service life.
+It is recommended to replace with
+original tires at a BYD authorized
+dealer or service provider.
+Replacement of tires with different
+sizes, road ranges, rated speeds and
+
+222
+
+●
+
+Do not mix radial tires, bias
+belted tires, or diagonal ply tires
+on the vehicle.
+Do not use tires with dimensions
+other than those recommended
+by the manufacturer.
+
+Fuses
+All vehicle circuits are provided with fuses
+to prevent short circuit or overloading.
+These fuses are mounted in the under-
+
+hood power distribution box (PDB) and
+the dashboard PDB, respectively.
+●
+
+The under-hood PDB is located
+beside the left fender of the engine
+compartment.
+●
+
+●
+
+●
+
+●
+
+●
+
+Remove the upper cover of the
+under-hood fuse box, and turn over
+it to view the fuse box label.
+
+The dashboard PDB is located in the
+shield under the dashboard.
+The anode fuse box is located above
+the low-voltage battery.
+Replacement of blown fuses with ones
+of higher amperage can significantly
+increase the likelihood of damage to
+the electrical system.
+If there is no spare fuse of the same
+amperage, use a fuse with lower
+amperage instead.
+
+06
+
+●
+
+MAINTENANCE
+
+REMINDER
+Do not use fuses with amperage
+higher than the rated ampere
+value or any other solution to
+replace the fuses, as this can
+cause serious damage or even a
+fire.
+
+223
+
+224
+
+07
+
+WHEN FAULTS
+OCCUR
+When Faults Occur..........................226
+
+

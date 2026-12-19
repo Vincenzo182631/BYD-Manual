@@ -1,0 +1,1170 @@
+CAUTION
+electrical risks in the under-hood
+PDB area.
+●
+
+●
+
+If the vehicle cannot be woken up
+and started by the above steps, it
+is recommended to contact a BYD
+authorized dealer or service provider
+immediately.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Never jump start another vehicle
+with this vehicle, because this
+may damage your low-voltage
+battery.
+Before jump starting, check the
+battery conditions. Do not jump
+start the vehicle with freezing
+electrolyte.
+
+Usage Precautions
+Break-in Period
+●
+
+●
+
+Make sure the environment is
+well-ventilated and free from any
+fire sources.
+
+●
+
+The low-voltage battery contains
+an intelligent control module.
+To prevent battery damage,
+do not disassemble or damage
+this battery without permission,
+except in an emergency.
+
+●
+
+Disconnect the negative terminal
+of the low-voltage battery before
+performing parts replacement and
+vehicle repairs.
+
+If the powertrain is hard to start or
+frequently stops turning, inspect the
+vehicle immediately.
+If the powertrain makes any abnormal
+sounds, stop the vehicle for inspection.
+If the powertrain has severe coolant
+and oil leakage, stop the vehicle for
+inspection.
+The powertrain needs break-in. It is
+recommended that this be done within
+the first 2,000 km in HEV-ECO mode by
+smooth driving, instead of high-speed
+driving. The following practices can
+effectively prolong vehicle service life:
+●
+
+●
+
+●
+
+CAUTION
+●
+
+It is recommended that jump
+starting be performed under
+professional guidance due to
+the limited operating space and
+
+Do not clean the low-voltage
+battery with liquids, and take
+caution to prevent liquid ingress.
+
+●
+
+●
+
+Avoid flooring the accelerator pedal
+when starting and driving the
+vehicle.
+Avoid speeding.
+Avoid emergency braking within the
+first 300 km.
+Do not maintain a high or low speed
+for too long.
+During the break-in period, the
+proportion of HEV mode (with the
+
+101
+
+04
+USING AND DRIVING
+
+WARNING
+
+●
+
+Use a 12–14.2 V jump-starting
+power supply and limit each
+jump-starting attempt to one
+minute, or the low-voltage battery
+may be damaged.
+
+engine involved in working) must
+not be less than 50% of the driving
+mileage.
+
+●
+
+Trailer Towing*
+●
+
+●
+
+The vehicle can tow a trailer only when
+equipped with towing function.
+
+Do not make non-approved
+modifications. Contact a BYD
+authorized dealer or service provider
+to install the towing kit and related
+software updates. BYD does not
+assume any responsibility for injuries
+or damage caused by non-approved
+modifications.
+
+Do not use the vehicle to tow other
+vehicles within the first 2,000 km of
+mileage.
+
+The towing capacity depends on various factors such as vehicle specifications, loads, road
+conditions, and trailer specifications. The total towing weight must not exceed the limits
+below:
+
+●
+
+●
+
+●
+
+●
+
+Item
+
+Parameter
+
+Note
+
+Maximum towing capacity
+
+750 kg
+
+Maximum total towing
+capacity allowed
+
+Maximum vertical load
+
+75 kg
+
+Maximum vertical load on
+ball joint
+
+To tow a trailer, adjust the tire pressure
+to accommodate additional loads.
+Keep front tires inflated to 250 kPa and
+rear tires to 270 kPa.
+
+economic driving or power
+consumption.
+●
+
+Observe applicable local laws and
+regulations regarding towing. For
+driving safety, avoid speeding and
+overloading.
+For towing, the technically permissible
+maximum mass on the rear axle may
+be exceeded by no more than 15%
+and the technically permissible laden
+mass of the vehicle may be exceeded
+by no more than 100 kg. In such
+cases, the vehicle speed must not
+exceed 100 km/h, and the rear tire
+pressure must be at least 20 kPa above
+the pressure recommended for normal
+driving conditions.
+Towing other vehicles will have
+an adverse impact on the
+vehicle, including maneuverability,
+performance, braking, endurance,
+
+102
+
+●
+
+BYD does not assume any
+responsibility for damage or injuries
+resulting from towing a trailer due to
+failure to comply with trailer towing
+guidelines. Damage caused by towing
+a trailer is not covered by the warranty.
+For detailed towing instructions,
+contact a BYD authorized dealer or
+service provider.
+WARNING
+●
+
+The tow bar is for towing trailers
+only. Do not use it to get
+unstuck or tow trapped vehicles
+to prevent vehicle damage and
+even personal injuries.
+
+Driving Safety
+Precautions
+
+●
+
+No Drunk Driving
+Even a small amount of alcohol can
+reduce a driver's ability to respond to
+traffic condition changes. The higher the
+level of alcohol, the less responsive the
+driver will be. Therefore, never drive
+while under the influence.
+
+●
+
+No Speeding
+●
+
+Keeping the Vehicle Safe for Driving
+Tire bursts and mechanical faults are
+extremely dangerous. To reduce the
+possibility of such faults, frequently check
+the vehicle's condition, and regularly
+complete the specified inspections.
+
+●
+
+CAUTION
+●
+
+●
+
+●
+
+●
+
+●
+
+Any driver must possess a driver's
+license before driving a vehicle.
+Do not drive when fatigued.
+Always follow the traffic
+regulations when driving a
+vehicle.
+During driving, please focus
+on driving, and avoid activity
+unrelated to driving (such as
+making / receiving phone calls
+and adjusting buttons).
+
+●
+
+●
+
+●
+
+Vehicle Use Suggestions
+Suggestions for prolong the battery
+usage:
+
+When the vehicle is not to be operated
+for over three months, the high-voltage
+battery must be fully charged and then
+discharged to 40%-60%. Otherwise,
+over-discharge may lead to battery
+performance degradation or even
+damage. Any vehicle fault or damage
+so caused will not be warranted.
+During operation of the vehicle, if the
+instrument cluster displays the driving
+mileage as 0, it indicates the battery
+SOC is low. In this case, charge the
+high-voltage battery in time and avoid
+operating the vehicle with low SOC for
+a long time.
+For optimal battery performance,
+use a charging connector to fully
+charge the battery regularly, and the
+recommended frequency is once a
+week at least.
+To maintain long-term performance,
+avoid continuously exposing the
+vehicle to an environment with a
+temperature above 60°C or below
+-30°C for over 24 hours.
+If the tray dented inward or there is
+scarification under the battery package
+tray, it is suggested to check at a BYD
+authorized dealer or service provider.
+During operation of the vehicle,
+avoid repeated rapid acceleration or
+deceleration whenever possible.
+During operation of the vehicle, avoid
+operating the vehicle continuously
+for a long time whenever possible;
+otherwise, the excessively high
+battery temperature will affect vehicle
+performance.
+
+103
+
+04
+USING AND DRIVING
+
+Speeding is a major cause of fatal
+accidents. Faster speeds generally entail
+higher risk. Therefore, maintain a speed
+safe for the road traffic conditions.
+
+When the vehicle is not to be
+operated for an extended period (over
+seven days), it is recommended that
+the battery SOC should be kept at
+40%-60%, or it will reduce high-voltage
+battery service life.
+
+●
+
+●
+
+If the instrument cluster mulfunctions
+when driving, it is recommended to
+contact a BYD authorized dealer or
+service provider for inspection as soon
+as possible.
+
+CAUTION
+●
+
+When the high-voltage battery
+temperature is high, the vehicle
+performance will be limited to some
+extent. In this case, stop the vehicle
+and wait until the temperature drops
+before operating.
+
+●
+
+REMINDER
+●
+
+●
+
+If the meter drops to 0, the
+battery must be recharged. If it
+is not recharged within 7 days,
+the battery may suffer permanent
+damage. Such damage is not
+covered by BYD warranty terms.
+Driving range depends on many
+factors, such as the vehicle's
+available power, vehicle age
+(current battery life), weather,
+temperature, road conditions
+and driving habits. Compared
+with under normal temperatures,
+the driving range is somewhat
+reduced and power performance
+will also be affected in low or high
+temperature environments.
+
+●
+
+Do not use leaded gasoline. The
+use of leaded gasoline leads to the
+failure of the three-way catalytic
+converter and the malfunction of
+the control device for exhaust
+pollution, as well as the increase
+in maintenance costs.
+The engine damage or excessive
+emission caused by the use of
+improper fuel is not covered by
+the warranty.
+The use of low-grade or inferior
+gasoline reduces the service life of
+the engine.
+
+Refueling
+●
+
+●
+
+The fuel door is located on the left side
+of the vehicle. Park with the left side
+close to the fuel pump.
+Turn off the vehicle before refueling.
+
+1. Press the refueling button. The
+Fuel
+instrument cluster prompts "
+tank pressure is being released. Please
+wait." When the pressure release is
+complete, it prompts "
+Fuel tank
+pressure released. Please refuel."
+
+Fuel
+Fuel Selection
+●
+
+●
+
+The use of correct fuel is the basis
+for realizing the best performance
+of the engine, and also the key to
+controlling emissions and protecting
+relevant components.
+Please use unleaded gasoline as per
+your local standards.
+
+104
+
+2. Press the fuel door, and it
+automatically pops open slightly.
+
+WARNING
+●
+
+●
+
+3. Open the fuel door and turn the fuel
+cap counterclockwise to remove it.
+
+After refueling, immediately
+wipe off any spilled fuel.
+Refueling and charging must not
+be performed at the same time.
+Do not refuel while the charging
+connector is plugged in. Keep
+a safe distance from flammable
+materials to avoid equipment
+damage or injury caused by fuel
+combustion.
+
+CAUTION
+●
+
+●
+
+The fuel cap is attached to the vehicle
+with a tether to prevent loss. While
+refueling, place the fuel cap on the
+holder inside the fuel door.
+
+●
+
+4. After refueling, tighten the fuel cap
+clockwise, then close the fuel door.
+
+●
+
+WARNING
+●
+
+Fuel is highly flammable. Observe
+the following precautions during
+refueling:
+●
+
+●
+
+●
+
+Refuel outdoors whenever
+possible.
+Do not smoke while refueling to
+prevent fire or explosion.
+Do not remove the fuel cap
+immediately after opening the
+fuel door. In hot weather, if the
+fuel cap is removed too quickly,
+pressurized fuel may spray out
+and cause injury.
+
+After refueling, check that the fuel
+cap and fuel door are properly
+closed.
+If the fuel cap is not tightened
+properly,
+will display on the
+instrument.
+If refueling is not completed
+within 15 minutes after opening
+the fuel door, close it and reopen
+before refueling again. Otherwise,
+fuel may splash back.
+
+Saving Fuel and Extending
+Vehicle Service Life
+●
+
+Saving fuel is simple and easy, and it
+helps prolong the vehicle's service life.
+Here are some tips for saving fuel and
+repair costs:
+●
+
+Constant speeds save fuel.
+Sudden acceleration, sharp turns
+and emergency braking increase
+consumption.
+
+105
+
+USING AND DRIVING
+
+●
+
+04
+
+Stop refueling after the nozzle
+automatically clicks off. Do not
+overfill the fuel tank. Leave
+space for fuel expansion due to
+temperature changes.
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Speeds should be kept constant
+according to traffic conditions. Each
+deceleration or acceleration of the
+vehicle consumes additional fuel.
+Using the A/C adds extra load to
+the engine, which increases fuel
+consumption. Turn off the A/C when
+it is not needed to help reduce fuel
+usage. When outside temperatures
+are moderate, use fresh air mode.
+Make sure tire pressure is correct.
+Insufficient tire pressure causes tire
+wear and fuel waste.
+Avoid long-term idling of the engine.
+If you are in a low-traffic area and
+have to wait for a long time, it is
+better to turn off the engine and start
+it later.
+Do not stop the vehicle to warm
+up the engine. Instead, drive slowly
+immediately after starting the vehicle
+to let the engine reach the working
+temperature as soon as possible
+and reduce the emission of harmful
+substances. In special environments
+at extremely low temperatures, you
+can keep a higher idle speed by
+slightly stepping on the accelerator
+pedal when the vehicle is in Neutral
+under "HEV-SPORT" mode, and then
+start driving slowly after the warmup.
+
+safe distance from the vehicle ahead
+to avoid sudden braking, which also
+helps reduce brake wear.
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Cold start: When the engine is
+cold, avoid high engine speeds or
+hard acceleration immediately after
+starting. It is recommended to drive
+gently until the engine reaches
+normal operating temperature.
+Avoid continuous acceleration and
+deceleration. Frequent stop and start
+cause fuel waste.
+Avoid unnecessary parking or
+braking. Maintain a steady speed and
+follow traffic lights to minimize the
+number of stops. When driving on
+roads without traffic lights, keep a
+
+106
+
+Do not drive on roads with heavy
+traffic or traffic jams as much as
+possible.
+Avoid resting your foot on the brake
+pedal when there is no braking
+demand, as this can cause wear,
+overheating, and fuel waste.
+Keep moderate speeds in
+motorways. Higher vehicle speed
+consumes more fuel. Maintaining
+vehicle speed within the economical
+speed range can save fuel.
+Keep front wheels properly aligned,
+avoid driving into curbstones, and
+drive slowly in rough terrain. An
+inaccurate front wheel alignment
+causes excessive tire wear and
+increases the engine load and fuel
+consumption.
+Keep the bottom of the vehicle clean
+and mud free. This reduces vehicle
+weight and prevents corrosion.
+Adjust the vehicle to keep it
+at its best working status. Such
+conditions as dirty air filters,
+much carbon deposit in spark
+plugs, dirty, deteriorated or viscous
+engine oil and lubricating oil,
+and unadjusted brakes worsen the
+engine performance and waste fuel.
+Regular maintenance must be carried
+out to ensure a long service life
+of all components and reduce
+operating costs. If the vehicle is
+often driven under severe conditions,
+the maintenance interval shall be
+shortened.
+REMINDER
+
+●
+
+Do not coast in Neutral gear.
+
+Carrying Luggage
+●
+
+●
+
+●
+
+The glove box, storage boxes on
+interior trim panels and seatback
+pockets are designed for small and
+light objects, while the trunk for large
+and heavy objects.
+
+●
+
+●
+
+Long items can be loaded by folding
+the rear seat backrests. Overloading or
+improper accommodation may affect
+maneuverability, stability and normal
+operation of the vehicle, and reduce its
+safety.
+
+●
+
+●
+
+●
+
+Overloading and improper
+accommodation may affect
+stability and vehicle control,
+which may lead to accidents.
+Observe the maximum weight
+limit and other loading guidelines
+in this manual.
+Do not carry highly magnetic
+items, as they might interfere in
+the vehicle's operating functions.
+
+Make sure the glove box is always
+closed while driving. If the glove box
+is open, the occupant's knees may be
+injured in case of a collision or an
+emergency stop.
+REMINDER
+●
+
+Make sure the vehicle's total load
+(vehicle + passengers + luggage)
+remains within the specified maximum
+weight.
+WARNING
+
+Ensure that items placed on the floor
+behind the front seat do not roll under
+the seat, so as to avoid affecting the
+driver's ability to control the pedals or
+normal seat adjustment. Do not stack
+items to a height taller than the front
+seats' seatbacks.
+
+Do not pile up toys in the vehicle,
+as this may affect driving safety
+and present a hazard to the
+children, especially in case of
+emergency braking or collision.
+
+Loading the Trunk
+●
+
+●
+
+●
+
+Place luggage evenly in the trunk. Put
+heavier items at the bottom and as far
+in as possible.
+Secure items with ropes or straps so
+that they will not move while driving.
+Do not stack items to a height taller
+than seatbacks.
+The side panels of the trunk are
+equipped with luggage anchors.
+
+Carrying Items in the Passenger Area
+●
+
+●
+
+All items that could be thrown inwards
+and thus injure occupants in case of a
+collision must be properly placed and
+secured.
+Do not place any objects on the inner
+side of rear windshield. Otherwise,
+
+107
+
+04
+USING AND DRIVING
+
+●
+
+This vehicle has multiple
+storage spaces. Overloading or
+improper accommodation may affect
+maneuverability, stability and normal
+operation of the vehicle, and reduce its
+safety.
+
+these objects will block the driver's
+line of sight and will be thrown here
+and there inside the vehicle in case of
+collision.
+
+Roof Rack*
+●
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Storing luggage on the roof rack will
+increase overall energy consumption
+and change the way the vehicle drives
+and handles.
+
+WARNING
+●
+
+When installing the roof rack, please
+read and follow the manufacturer's
+instructions.
+Try to load the roof beam evenly
+and keep the center of gravity low.
+Loads on the roof rack may elevate the
+overall center of gravity, which might
+alter your driving experience.
+
+●
+
+When driving a heavily loaded vehicle,
+take extra precautions, drive slowly,
+and increase your following distance.
+The maximum recommended load
+evenly distributed over the beam is:
+75kg.
+●
+
+CAUTION
+Luggage must not be put on the
+roof metal sheet directly. The roof
+metal sheet is not designed for
+loading.
+
+●
+
+Use the roof rack properly and
+fasten the luggage on the beam.
+
+●
+
+The vehicle has been involved in an
+accident that may have damaged the
+underside of the vehicle.
+
+Inhalation of CO, which is toxic,
+may cause loss of consciousness
+and can be life-threatening. Avoid
+any enclosed spaces or activities
+that may lead to CO poisoning.
+High-concentration carbon
+monoxide gas will quickly
+concentrate in closed areas, such
+as garages. Do not start the engine
+when the garage door is closed.
+Even if the garage door is open,
+the running time of the engine
+shall be limited to the time when
+the vehicle can be driven out of
+the garage.
+When the trunk is opened, airflow
+will bring the exhaust into the
+vehicle, creating a dangerous
+environment. If the vehicle must
+be started with the trunk open,
+all windows should be lowered
+and the interior air control system
+should be adjusted according to
+the following prompts:
+●
+
+Make sure the luggage is securely
+fastened on the roof rack before
+driving and during parking.
+
+●
+
+●
+
+●
+
+Risk of Carbon Monoxide
+(CO) Poisoning
+●
+
+●
+
+The engine exhaust contains CO gas.
+If the vehicle is properly maintained,
+CO may not enter inside during normal
+driving.
+Check the exhaust system for leakage
+under the following conditions:
+●
+
+The exhaust sound is abnormal.
+
+108
+
+Choose "fresh air mode" mode.
+Select the "face/foot level"
+mode.
+Set the fan speed to "High".
+
+Wading into Water
+●
+
+●
+
+Before driving into flooded areas,
+check the water depth and make sure
+it does not exceed the vehicle's lower
+edge.
+If crossing a flooded area is necessary,
+turn off the air conditioner and keep
+acceleration steady to slowly cross
+over.
+
+WARNING
+automotive electric system may
+also be damaged seriously. Such
+damage is not covered by the
+vehicle's warranty either.
+●
+
+●
+
+●
+
+●
+
+Be careful when driving through deep
+water, as brakes may get wet.
+After crossing over, press the brake
+pedal several times to dry out the disks
+and recover brake performance.
+
+●
+
+Do not wade into water unless
+necessary.
+WARNING
+●
+
+●
+
+●
+
+●
+
+●
+
+Drive carefully to avoid accidents
+when there is any water or slurry
+in the braking system, as this
+may increase the brake response
+time, thus extending the braking
+distance.
+Carefully apply any wet brake, and
+remove ice or water on it.
+
+After the vehicle drives through
+waterlogged road sections,
+vehicle components, such as
+drive system, driving system and
+
+Do not drive the vehicle on
+the road where the depth of
+accumulated water exceeds half
+of the tires.
+
+Influence of water ingress in highvoltage components:
+●
+
+●
+
+Avoid emergency braking as far as
+possible after driving through any
+waterlogged road section.
+If the vehicle drives on
+the waterlogged road, prevent
+water from entering the motor,
+otherwise the motor will
+be damaged seriously. Such
+damaged is not covered by the
+vehicle's warranty
+
+04
+
+●
+
+Water getting into high-voltage
+components, which are electronic
+devices, may not be fully dried out by
+any means.
+Water ingress seriously compromises
+insulation of high-voltage
+components, and conductive
+substances in water may lead to short
+circuit of high-voltage components or
+such risk in the entire high-voltage
+system. This significantly affects the
+safety and service performance of the
+vehicle.
+The reduced ingress protection
+rating and voltage withstanding
+performance due to water in highvoltage components pose a high safety
+risk.
+
+109
+
+USING AND DRIVING
+
+●
+
+Never stop, back up, or turn off the
+vehicle in flooded areas.
+
+Be sure to find a sheltered
+place when charging the vehicle
+on rainy days. If the vehicle
+is immersed in water or
+wades through water over
+the doorsill, which may cause
+water ingress in high-voltage
+components, promptly contact
+a BYD authorized dealer or
+service provider for testing and
+troubleshooting.
+
+Fire Prevention
+
+fire due to contact resistance and
+abnormal heating.
+
+To prevent vehicle fires in a timely and
+effective manner, pay attention to the
+following during use of the vehicle:
+●
+
+●
+
+Do not press the accelerator pedal
+continuously. Otherwise, the engine
+will always run at a high speed.
+
+●
+
+●
+
+●
+
+●
+
+Temperatures may reach 70°C in a
+vehicle exposed to direct sunlight in
+summer. Therefore, flammable and
+explosive items, such as lighters,
+cleaning agents and perfumes,
+stored in the vehicle can cause a fire
+or even explosion easily.
+●
+
+Smoking is harmful to your health
+and may cause a fire. Cigarettes that
+not thoroughly put out may cause a
+fire.
+
+It is recommended to contact a BYD
+authorized dealer or service provider
+for regular vehicle checks.
+Check oil leakage in the engine
+compartment regularly, and clean up
+the oil dirt and oil stain on the engine
+in time.
+
+●
+
+●
+
+Check vehicle wiring, connections,
+wiring harnesses, insulation, and
+fixed position regularly. Deal with
+identified problems promptly.
+
+The addition of extra electrical
+appliances, such as high-power
+audio systems, and light fixtures,
+may overload and overheat the
+wiring harness and increase the risk
+of fire. Improper refitting of electrical
+appliances or wiring may cause a
+
+110
+
+When the vehicle is parked,
+especially in summer, do check
+whether there are any flammables
+such as dry grasses, dead woods,
+leaves or wheat straws under the
+vehicle. If any, a fire may be caused
+as the temperature of the three-way
+catalytic converter rises after a longterm drive.
+When the vehicle is running, avoid
+driving on the road sections piled
+up with flammables such as dry
+leaves, wheat straws and grasses,
+or immediately stop the vehicle to
+check whether any flammables are
+carried along after passing such road
+sections. When parking the vehicle,
+try to avoid sun exposure.
+
+Keep a lightweight fire extinguisher in
+the vehicle and know how to use it.
+●
+
+●
+
+When parking the vehicle, try to
+avoid sun exposure.
+
+Disconnect the negative cable of the
+low-voltage battery when the vehicle is
+being serviced or repaired.
+
+Do not refit vehicle wiring or add any
+unauthorized electrical appliance.
+●
+
+Other replacement wires or fuses in
+excess of relevant electrical rating are
+strictly prohibited.
+
+Select a proper parking location.
+●
+
+Make sure cigarettes are thoroughly
+put out.
+●
+
+●
+
+●
+
+No flammable or explosive items are
+allowed in the vehicle.
+●
+
+●
+
+●
+
+In order to ensure vehicle safety, a
+fire extinguisher should be equipped
+in the vehicle, and be checked and
+replaced regularly. Also, you should
+familiarize yourself with use of the
+fire extinguisher and be prepared for
+any accidents.
+
+In the event of a fire in the vehicle,
+take effective measures in a timely and
+calm manner to minimize any losses.
+●
+
+Fires often show early warning signs,
+such as abnormal noises or odors
+from the vehicle. If any abnormalities
+
+
