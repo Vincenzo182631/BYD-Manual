@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BYD wallbox installation layout</title>
+<meta name="claude:search" content="Installation layout and single-line wiring diagram for a BYD home wallbox (7 kW, 32 A) fed from a house main panel through a 40 A RCBO, with wire sizes, heights, grounding and a commissioning checklist. Looks like an electrician's drawing sheet: a wall elevation, a wiring schematic and a spec table. Also called an EV charger wiring diagram or EVSE installation plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e6eef0);--mute:light-dark(#5b6168,#9aa7ab);--rule:light-dark(#d9dde1,#26343a);--teal:light-dark(#0b5d63,#4fc1c8);--fill:light-dark(#eef5f5,#13252a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:0 auto;padding:28px 16px 56px}
+h1{font:400 clamp(30px,5vw,48px)/1.05 "Libre Caslon Text",Georgia,serif;margin:0 0 10px}
+h2{font:400 26px/1.15 "Libre Caslon Text",Georgia,serif;margin:44px 0 6px;border-top:1px solid var(--rule);padding-top:22px}
+p.lead{max-width:70ch;color:var(--mute);margin:0 0 18px}
+figure{margin:0}
+svg{width:100%;height:auto;display:block;color:var(--ink)}
+figcaption{color:var(--mute);font-size:14px;margin-top:8px;max-width:80ch}
+.t{fill:currentColor;font:13px Inter,sans-serif}.s{font-size:11.5px;fill:var(--mute)}.b{font-weight:600}
+.k{stroke:currentColor;fill:none;stroke-width:1.6}.f{fill:var(--fill)}.a{stroke:var(--teal);fill:none;stroke-width:3}.ag{stroke:#2f9e44;fill:none;stroke-width:2;stroke-dasharray:6 4}
+.at{fill:var(--teal)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+td:first-child{font-weight:600;width:28%}
+ol{padding-left:22px;max-width:75ch}li{margin:6px 0}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<h1>BYD wallbox installation layout</h1>
+<p class="lead">A dedicated 40 A RCBO circuit runs about 10 m from the house main panel to a breaker box beside the BYD wallbox (7 kW, 32 A). The car parks within the cable's reach. Values are recommended practice for a 32 A wallbox; confirm them against the wallbox's own manual.</p>
+
+<figure>
+<svg viewBox="0 80 960 460" role="img" aria-label="Wall elevation: conduit from the main panel rises to an RCBO box, flexible conduit feeds the BYD wallbox, the cable hangs on a holster and reaches the car's charge port.">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<!-- floor -->
+<line x1="20" y1="500" x2="940" y2="500" class="k"/>
+<text x="24" y="522" class="t s">Floor / carport slab</text>
+<!-- main panel -->
+<rect x="40" y="170" width="110" height="150" rx="4" class="k f"/>
+<rect x="58" y="190" width="74" height="16" class="k"/><rect x="58" y="214" width="74" height="16" class="k"/><rect x="58" y="238" width="74" height="16" class="k"/>
+<rect x="58" y="262" width="74" height="16" class="k" style="stroke:var(--teal);stroke-width:2.4"/>
+<text x="95" y="142" class="t b" text-anchor="middle">Main panel</text>
+<text x="95" y="160" class="t s" text-anchor="middle">main breaker + ground bar</text>
+<!-- conduit run -->
+<polyline points="95,320 95,460 330,460 330,300" class="a"/>
+<text x="212" y="450" class="t" text-anchor="middle">uPVC conduit ≈ 10 m</text>
+<text x="212" y="480" class="t s" text-anchor="middle">2 × 8.0 mm² (L1, L2) + green ground</text>
+<!-- RCBO box -->
+<rect x="295" y="215" width="70" height="85" rx="3" class="k f"/>
+<rect x="312" y="238" width="36" height="40" class="k" style="stroke:var(--teal)"/>
+<line x1="330" y1="246" x2="330" y2="262" class="k"/>
+<text x="330" y="200" class="t b" text-anchor="middle">RCBO box</text>
+<text x="378" y="292" class="t s">40 A · 2P · 30 mA</text>
+<text x="378" y="308" class="t s">Type A (B if no DC detect)</text>
+<!-- flex conduit -->
+<path d="M365,255 C430,255 460,250 545,235" class="a"/>
+<text x="430" y="240" class="t s" text-anchor="middle">flexible conduit</text>
+<!-- wallbox -->
+<path d="M505,120 Q590,90 675,120 L662,200 Q590,252 518,200 Z" class="k f"/>
+<text x="590" y="160" class="t b" text-anchor="middle">BYD wallbox</text>
+<text x="590" y="178" class="t s" text-anchor="middle">7 kW · 32 A · RFID/NFC</text>
+<circle cx="590" cy="200" r="5" fill="#2f9e44"/>
+<!-- holster + coil -->
+<rect x="575" y="270" width="30" height="40" rx="10" class="k f"/>
+<text x="618" y="292" class="t s">holster</text>
+<circle cx="590" cy="370" r="52" class="k"/><circle cx="590" cy="370" r="40" class="k"/>
+<line x1="590" y1="235" x2="590" y2="318" class="k"/>
+<text x="655" y="340" class="t s">cable hung in loose loops</text>
+<!-- height dimension -->
+<line x1="525" y1="500" x2="525" y2="250" class="k" marker-start="url(#ar)" marker-end="url(#ar)"/>
+<text x="517" y="420" class="t s" text-anchor="end">≈ 1.2–1.5 m</text>
+<text x="517" y="436" class="t s" text-anchor="end">to RCBO / wallbox</text>
+<!-- car -->
+<path d="M760,470 L760,430 Q770,400 805,392 L860,390 Q905,392 925,430 L930,470 Z" class="k f"/>
+<circle cx="790" cy="474" r="20" class="k f"/><circle cx="900" cy="474" r="20" class="k f"/>
+<text x="845" y="430" class="t b" text-anchor="middle">ATTO 2 DM-i</text>
+<circle cx="770" cy="425" r="6" class="at"/>
+<text x="760" y="455" class="t s" text-anchor="end">charge port</text>
+<path d="M630,400 C690,440 720,430 764,425" class="k" style="stroke-dasharray:5 4"/>
+<text x="700" y="408" class="t s" text-anchor="middle">≤ cable reach</text>
+</svg>
+<figcaption>Wall elevation, as installed: the feed rises to the RCBO box, a short flexible conduit enters the wallbox from below, and the connector lives in its holster. Teal shows the new dedicated circuit.</figcaption>
+</figure>
+
+<h2>Single-line wiring diagram</h2>
+<figure>
+<svg viewBox="0 0 960 330" role="img" aria-label="Single-line diagram: utility meter, main panel, 40 A RCBO, 8.0 mm² cable, BYD wallbox, Type 2 connector to the car; ground from wallbox and RCBO to the panel ground bar and ground rod.">
+<defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+<g>
+<rect x="20" y="60" width="120" height="70" rx="4" class="k f"/><text x="80" y="92" class="t b" text-anchor="middle">Utility meter</text><text x="80" y="110" class="t s" text-anchor="middle">230 V, 60 Hz</text>
+<rect x="200" y="60" width="140" height="70" rx="4" class="k f"/><text x="270" y="92" class="t b" text-anchor="middle">Main panel</text><text x="270" y="110" class="t s" text-anchor="middle">main breaker</text>
+<rect x="400" y="60" width="140" height="70" rx="4" class="k f" style="stroke:var(--teal);stroke-width:2.4"/><text x="470" y="88" class="t b" text-anchor="middle">RCBO</text><text x="470" y="106" class="t s" text-anchor="middle">40 A · 2P · 30 mA</text><text x="470" y="121" class="t s" text-anchor="middle">Type A / B · ≥ 6 kA</text>
+<rect x="640" y="60" width="140" height="70" rx="4" class="k f"/><text x="710" y="92" class="t b" text-anchor="middle">BYD wallbox</text><text x="710" y="110" class="t s" text-anchor="middle">7 kW · 32 A</text>
+<rect x="840" y="60" width="100" height="70" rx="4" class="k f"/><text x="890" y="92" class="t b" text-anchor="middle">ATTO 2</text><text x="890" y="110" class="t s" text-anchor="middle">AC charge port</text>
+<line x1="140" y1="95" x2="198" y2="95" class="k" marker-end="url(#ar2)"/>
+<line x1="340" y1="95" x2="398" y2="95" class="a" marker-end="url(#ar2)"/>
+<line x1="540" y1="95" x2="638" y2="95" class="a" marker-end="url(#ar2)"/>
+<text x="589" y="82" class="t s" text-anchor="middle">2 × 8.0 mm²</text>
+<text x="589" y="118" class="t s" text-anchor="middle">≈ 10 m conduit</text>
+<line x1="780" y1="95" x2="838" y2="95" class="k" marker-end="url(#ar2)"/>
+<text x="809" y="82" class="t s" text-anchor="middle">Type 2</text>
+<!-- ground -->
+<polyline points="710,130 710,220 270,220 270,130" class="ag"/>
+<line x1="470" y1="130" x2="470" y2="220" class="ag"/>
+<text x="490" y="212" class="t s">green ground 5.5–8.0 mm²</text>
+<line x1="270" y1="220" x2="270" y2="270" class="ag"/>
+<line x1="250" y1="270" x2="290" y2="270" class="k"/><line x1="257" y1="278" x2="283" y2="278" class="k"/><line x1="264" y1="286" x2="276" y2="286" class="k"/>
+<text x="300" y="284" class="t">Ground rod 5/8" × 8 ft</text>
+<text x="300" y="302" class="t s">test the ground resistance and record it</text>
+</g>
+</svg>
+<figcaption>Power flows left to right through a dedicated RCBO; the green dashed line is the protective earth that bonds the wallbox and the RCBO box to the panel ground bar and the ground rod.</figcaption>
+</figure>
+
+<h2>Specification</h2>
+<table class="stack">
+<thead><tr><th>Part</th><th>Specification</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Protection</td><td>RCBO 40 A, 2-pole, 30 mA, ≥ 6 kA; Type A if the wallbox has 6 mA DC detection, otherwise Type B</td><td>125% of 32 A; overload and shock protection in one device</td></tr>
+<tr><td>Line conductors</td><td>THHN/THWN 8.0 mm² copper, two colours</td><td>Carries 32 A continuously over ≈ 10 m</td></tr>
+<tr><td>Ground</td><td>Green THHN 5.5–8.0 mm², bonded to the panel ground bar and a ground rod</td><td>Lets the RCBO and the wallbox detect faults</td></tr>
+<tr><td>Conduit</td><td>uPVC or EMT 25 mm (¾") main run; flexible conduit for the last metre</td><td>Room for 8.0 mm² wire; no exposed cable</td></tr>
+<tr><td>Wallbox height</td><td>Base ≈ 1.2–1.5 m above the floor, under the roof</td><td>Easy reach; cable stays off the ground</td></tr>
+<tr><td>Parking</td><td>Car's charge port within the cable's reach without stretching it</td><td>The car manual says not to pull or twist the charging cable (p. 86)</td></tr>
+</tbody>
+</table>
+
+<h2>Commissioning checklist</h2>
+<ol>
+<li>Press the RCBO's T (test) button: it must trip at once. Switch it back on.</li>
+<li>The installer measures the ground resistance and shows you the reading.</li>
+<li>The wallbox's current setting matches the 40 A circuit (32 A output).</li>
+<li>Test charge the ATTO 2: the cluster shows the charging connection icon and charging power.</li>
+<li>After 15–30 minutes, the RCBO box, wallbox and plug are at most warm, with no burning smell.</li>
+<li>Get a written receipt listing the inclusions and the workmanship warranty.</li>
+<li>Press the RCBO test button once a month afterwards.</li>
+</ol>
+<p class="note">Drawing is schematic and not to scale. Distances follow the owner's description (≈ 10 m to the main panel). Ratings assume a 7 kW, 32 A BYD wallbox; if the wallbox label shows 16 A, use a 20 A RCBO and 3.5 mm² wire instead.</p>
+</main>
+</body>
+</html>
