@@ -11,4 +11,5 @@ When answering any BYD / ATTO 2 DM-i question:
 ## Layout
 - `knowledge/00-quick-reference.md` — key specs and most-asked facts
 - `knowledge/01..11-*.md` — chapter notes (safety, cluster, controls, charging, precautions, driving, ADAS, infotainment, maintenance, faults, specs)
+- `knowledge/12-warranty-philippines.md` — PH warranty & maintenance booklet summary
 - `manual-text/NN-*.txt` — raw extracted text (PDF page = printed page + 1)
